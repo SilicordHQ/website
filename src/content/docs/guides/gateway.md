@@ -60,7 +60,7 @@ func observeMessages(token: String, channel: ChannelID) async throws {
 }
 ```
 
-Other typed message dispatches are `.messageUpdate`, `.messageDelete`, and `.messageDeleteBulk`. A reaction can produce `.messageReactionAdd`, `.messageReactionRemove`, `.messageReactionRemoveAll`, or `.messageReactionRemoveEmoji`. Add and remove payloads preserve the numeric reaction type and, when present, burst metadata. A reaction emoji is not necessarily a full custom emoji resource: Unicode has no ID and a custom emoji name can be missing.
+See [the partial edit example](/guides/examples/#observe-a-partial-message-edit) to inspect an update without treating it as a full message. Other typed message dispatches are `.messageUpdate`, `.messageDelete`, and `.messageDeleteBulk`. A reaction can produce `.messageReactionAdd`, `.messageReactionRemove`, `.messageReactionRemoveAll`, or `.messageReactionRemoveEmoji`. Add and remove payloads preserve the numeric reaction type and, when present, burst metadata. A reaction emoji is not necessarily a full custom emoji resource: Unicode has no ID and a custom emoji name can be missing.
 
 ## Partial and unknown payloads
 

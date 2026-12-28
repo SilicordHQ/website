@@ -35,7 +35,7 @@ export default defineConfig({
         },
         {
           label: 'Fundamentals',
-          items: [{ slug: 'concepts' }],
+          items: [{ slug: 'concepts' }, { slug: 'architecture' }],
         },
         {
           label: 'Guides',

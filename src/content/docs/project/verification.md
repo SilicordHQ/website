@@ -1,14 +1,45 @@
 ---
 title: Performance and verification
-description: Read Silicord v0.3.0 release evidence and the limits of its local and live tests.
+description: Interpret Silicord v0.3.0 fixture benchmarks, resource observations, and release checks.
 sidebar:
   order: 2
 ---
 
-The [v0.3.0 verification record](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#v030-verification) records offline correctness tests, sanitizer and stress runs, fixture measurements, and dedicated-guild checks. It describes the framework release, not tests run by this website.
+These results come from the [tagged v0.3.0 verification record](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#v030-verification). The website does not rerun framework benchmarks or live tests. The measurements describe the tested fixture workloads, not Discord network throughput or production latency.
 
-Fixture measurements describe local workloads, not Discord network throughput or production latency. Live checks did not cover global deployment or induced failures. See the linked record for workloads, results, and limitations.
+## Test environment and method
+
+The release record identifies an Apple M4 MacBook Air (16 GiB), macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. macOS 26.6 was verified as the deployment target, not as a running OS.
+
+The common workloads compared v0.2.0 and the v0.3.0 candidate on the same machine and toolchain. Prebuilt release test processes ran sequentially in control, candidate, candidate, control order, with five measurements after warm-up per process. The new interaction workloads used five release measurements after warm-up and synthetic HTTP and Gateway transports. No benchmark contacted Discord.
+
+## Fixture throughput and latency
+
+Rates below are in **thousands of operations per second**. The latency column preserves the recorded p50 and p95 in microseconds. Decode and prepared routing latencies are batch means; burst latencies measure injection to handler entry, not the completion of the handler or a live reply.
+
+| Interaction workload | Rate (observed range) | p50 / p95 (µs) |
+| --- | ---: | ---: |
+| Decode four typed envelope shapes | 55.35 (54.94 to 55.87) | 18.129 / 18.473 |
+| Prepared route lookup and argument validation | 2,536.38 (2,482.97 to 2,579.41) | 0.397 / 0.418 |
+| Interaction-only burst to handler entry | 30.06 (29.44 to 30.35) | 267.042 / 498.167 |
+| Mixed burst to handler entry | 16.39 (16.22 to 16.61) | 506.125 / 930.875 |
+
+Prepared routing starts with decoded inputs and bound IDs, and does not run handlers. The burst test injects 12 slash commands and four autocomplete requests. The mixed workload adds 16 message creates and 16 unknown dispatches to each burst, but its reported rate counts only interactions. Retained response state may fill before workers saturate under sustained traffic; the bursts do not model holding every response until token expiry.
+
+In the [paired comparison](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#contemporaneous-v020-comparison), rates for the common Snowflake, REST, and Gateway workloads changed by no more than 1.2% in the combined samples. Some changes varied in direction across process pairs. The ranges are observed extremes, not confidence intervals or equivalence bounds. Scheduling, temperature, and build layout can affect the readings; they do not establish a speedup or regression attributable to one change.
+
+## Resource and stress observations
+
+- In one 30-second paired Gateway soak, the candidate delivered 5,991,552 fixture dispatches with no drops and all six heartbeat responses. Peak whole-process RSS was 39.42 MiB, versus 38.27 MiB for the control. Separate resource workloads intentionally filled buffers and produced expected drops.
+- In three quiescent interaction windows of 10.01 to 10.66 seconds, whole-process CPU time was 0.45 to 0.86 ms and RSS was 38.28 to 38.66 MiB. No fixture heartbeat or callback was due. This is not a steady-state production memory or energy measurement.
+- Debug, release, AddressSanitizer, and ThreadSanitizer runs each executed 202 correctness tests. Six separate sanitizer resource runs reported no findings, including interaction stress runs that saturated the default queues. Short runs and sampled RSS do not establish leak freedom or absence of races.
+
+## Live integration coverage
+
+The release record reports dedicated-guild checks for guild command management, slash commands including grouped arguments, both context menus, autocomplete, immediate and deferred replies, and original and follow-up message operations. The first nested invocation check did not pass; the harness was corrected and the rerun verified it. The probe reconciled temporary resources. Guild permission listing worked, but the test command had no command-specific override and no permission writes were attempted.
+
+Global deployment, induced network failure or rate limiting, and a macOS 26.6 runtime were not checked live. See the [live evidence and limitations](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#live-command-and-interaction-verification) and [supported configurations](/project/releases/#support-limits).
 
 ## Website examples
 
-The Swift examples on this site were compiled in an independent SwiftPM consumer using Swift 6.4.4 on arm64 macOS 26.7.5. The consumer resolved the published v0.3.0 tag to `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3` and targeted macOS 26.6. Both tagged bot executables also built. These checks did not run the examples against Discord or test a macOS 26.6 runtime.
+The Swift examples on this site were compiled in an independent SwiftPM consumer using Swift 6.4.4 on arm64 macOS 26.7.5. The consumer resolved the published v0.3.0 tag to `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3` and targeted macOS 26.6. Both tagged bot executables also built during WEB-003. These checks did not run the examples against Discord or test a macOS 26.6 runtime.

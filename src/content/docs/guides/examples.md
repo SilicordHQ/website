@@ -51,6 +51,32 @@ This mode lists the guild commands and binds the existing registered IDs before 
 
 Stop the process with Ctrl-C. Stopping does not unregister the commands. See [command registration and routing](/guides/interactions/) before adapting this example, and [interaction responses](/guides/interaction-responses/) for autocomplete and deferral code.
 
+## Observe a partial message edit
+
+The [Gateway consumer](/guides/gateway/#observe-message-creation) shows how to open and cancel an event loop. Add this helper to that Swift target to inspect changes to the edit timestamp of a known test message. Call it for events from the same scoped consumer with a `ChannelID` and `MessageID`. Use the guild or direct message intent for the channel; this helper does not need Message Content.
+
+```swift
+import Silicord
+
+func reportEditTimestamp(
+    _ event: DiscordGatewayEvent, channel: ChannelID, message: MessageID
+) {
+    guard case .messageUpdate(let update) = event.payload,
+          update.channelID == channel, update.id == message else { return }
+
+    switch update.editedTimestamp {
+    case .omitted:
+        return
+    case .null:
+        print("Discord sent a null edit timestamp.")
+    case .value(let timestamp):
+        print("Edit timestamp: \(timestamp)")
+    }
+}
+```
+
+Edit the selected message in the Discord client. A dispatch that supplies the timestamp prints it; a dispatch that omits it prints nothing. This example does not write to Discord or keep a cache. If you use the same pattern to maintain state, keep an existing field on omission and [reload after a relevant gap](/guides/gateway/#detect-event-loss). Let the surrounding `withEvents` scope handle shutdown rather than starting another Gateway for this helper.
+
 ## Troubleshooting
 
 | Symptom | Check |
