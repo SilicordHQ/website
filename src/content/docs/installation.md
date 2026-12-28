@@ -26,4 +26,4 @@ Add the library product to your bot target's `dependencies` array:
 
 Add `import Silicord` to a Swift source file in that target and run `swift build` from your package root. Building does not require a Discord token.
 
-Next, read [Core concepts](/concepts/) or choose a [working example](/guides/examples/).
+To see the library work before writing your own bot, [run the tagged ping bot](/guides/examples/#ping-bot). For the client lifecycle and API boundaries, read [Core concepts](/concepts/).

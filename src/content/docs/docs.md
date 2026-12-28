@@ -1,11 +1,23 @@
 ---
 title: Documentation
-description: Find installation instructions, guides, and release resources for Silicord v0.3.0.
+description: Install Silicord v0.3.0, run a bot, or find guides and API source.
 ---
 
-These docs cover Silicord [v0.3.0](/project/releases/). Silicord is pre-1.0, so check the release notes before upgrading across minor releases.
+These docs cover Silicord [v0.3.0](/project/releases/). Silicord is pre-1.0; check the release notes before upgrading across minor versions.
 
-- [Install with SwiftPM](/installation/) and check the platform requirements.
-- [Learn the client model](/concepts/), then read the [REST](/guides/rest/) or [Gateway](/guides/gateway/) guide.
-- [Register commands and handle interactions](/guides/interactions/), or start from a [tagged example](/guides/examples/).
-- Find [API source and DocC articles](/reference/) or review the [release verification and limitations](/project/verification/).
+## Getting started
+
+- [Install with SwiftPM](/installation/) in your own package.
+- [Run the ping bot](/guides/examples/#ping-bot) from the tagged source without writing a bot first.
+
+## Fundamentals and guides
+
+- [Core concepts](/concepts/) explains identifiers, client responsibilities, and connection lifecycle.
+- [REST](/guides/rest/) covers requests and rate-limit coordination. [Gateway](/guides/gateway/) covers event streams and intents.
+- [Commands and interactions](/guides/interactions/) explains when to register commands and which entry point runs handlers. The [slash command example](/guides/examples/#slash-commands) shows deployment and execution separately.
+
+## API reference and project information
+
+- [API reference](/reference/) links to tagged source and DocC articles. Generated symbol pages are not published here.
+- [Versions and changelog](/project/releases/) and [release verification](/project/verification/) describe what shipped and how it was tested.
+- [Contributing](/project/contributing/) directs documentation and framework changes to the right repositories.

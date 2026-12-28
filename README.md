@@ -4,9 +4,12 @@ The documentation site for [Silicord](https://github.com/itssuross/silicord), a 
 
 ## Local development
 
-Use the Node.js version in `.node-version` and the npm version in `package.json`.
+The Node.js pin is `.node-version` (26.15.1). In a shell already initialized for fnm, select the repository pin and verify Node.js and npm before installing. The npm version is 11.21.3, pinned in `package.json` and `netlify.toml`.
 
 ```sh
+fnm use
+node --version
+npm --version
 npm ci
 export ASTRO_TELEMETRY_DISABLED=1
 npm run dev
@@ -17,18 +20,19 @@ Install Chromium once for the local browser checks, then run the full verificati
 ```sh
 npx playwright install chromium
 npm run verify
+npm audit
 ```
 
-Verification runs Astro type checking, a production build, internal page and fragment checks, automated accessibility scans in both themes, and a mobile navigation and search smoke test. Use `npm ls --depth=0` and `npm audit` to inspect dependencies, and `du -sh dist dist/pagefind dist/_astro` to inspect output. Browser checks do not replace a manual accessibility review.
+Verification runs Astro type checking, a production build, and Chromium checks for internal links, responsive layout, code wrapping, navigation, keyboard search, and both themes. Automated accessibility checks do not establish full compliance. See the [dependency audit](docs/dependency-audit.md) for the remaining findings. Use `du -sh dist dist/pagefind dist/_astro` to inspect output.
 
 ## Site structure
 
-`src/content/docs/` contains the homepage, documentation landing, and Markdown guides. The sidebar uses an explicit entry order for onboarding and auto-generated groups for guides and project information. `/reference/` is the stable entry point for API reference material. See [the DocC decision](docs/docc-integration.md) for the proposed generated reference layout.
+`src/content/docs/` contains the homepage, documentation landing, and Markdown guides. The sidebar separates getting started, fundamentals, guides, API reference, and project information. Guide order is explicit; add new guide entries in `astro.config.mjs` without changing existing routes. Project pages are generated from their directory. `/reference/` is the stable entry point for API reference material. See [the DocC decision](docs/docc-integration.md) for the proposed generated reference layout.
 
 Starlight provides navigation, Pagefind search, theme switching, and syntax-highlighted code blocks. The site uses system fonts and no analytics, runtime backend, or framework credentials.
 
 ## Static hosting
 
-[Astro](https://docs.astro.build/en/guides/deploy/netlify/) and [Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/astro/) support static Astro sites without a server adapter. `netlify.toml` builds with `npm run build` and publishes `dist/`. No Netlify site has been configured for WEB-001. When the production URL is known, set Astro's `site` option to enable a sitemap and absolute canonical and social URLs. The sitemap integration currently skips generation.
+[Astro](https://docs.astro.build/en/guides/deploy/netlify/) and [Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/astro/) support static Astro sites without a server adapter. `netlify.toml` builds with `npm run build` and publishes `dist/`. For Git-based deployment, [Netlify reads `.node-version` and `NPM_VERSION`](https://docs.netlify.com/build/configure-builds/manage-dependencies/) and uses npm with the committed `package-lock.json`. It does not need fnm. Once the owner connects the site, choose `main` as the production branch and retain these repository pins. When the production URL is known, set Astro's `site` option to enable a sitemap and absolute canonical and social URLs. The sitemap integration currently skips generation.
 
 The website is licensed under [MIT](LICENSE).

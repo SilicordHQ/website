@@ -6,6 +6,7 @@
   --sl-color-accent-high: #c8f0fa;
   --silicord-grid: #72d3ec18;
   --silicord-panel: #101e29;
+  --silicord-panel-edge: #345361;
 }
 
 :root[data-theme='light'] {
@@ -14,55 +15,106 @@
   --sl-color-accent-high: #10445a;
   --silicord-grid: #12628213;
   --silicord-panel: #f1f7fa;
+  --silicord-panel-edge: #a4bfcb;
 }
 
 .sl-markdown-content a:not(:where(.not-content *)) {
   text-underline-offset: 0.18em;
 }
 
+:where(a, button, summary, select):focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 3px;
+}
+
+[data-has-hero] .hero {
+  padding-block: clamp(2rem, 7vw, 6rem) clamp(2rem, 5vw, 4.5rem);
+}
+
 [data-has-hero] .hero h1 {
-  max-inline-size: 12ch;
-  letter-spacing: -0.055em;
+  max-inline-size: 16ch;
+  font-size: clamp(2.5rem, 5.4vw, 4.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
   text-wrap: balance;
 }
 
+[data-has-hero] .hero h1 span {
+  color: var(--sl-color-accent-high);
+}
+
 [data-has-hero] .hero .tagline {
-  max-inline-size: 42ch;
+  max-inline-size: 47ch;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.6;
+}
+
+[data-has-hero] .hero .actions {
+  gap: 0.75rem;
+}
+
+[data-has-hero] .hero .actions a {
+  border-radius: 0.5rem;
+}
+
+[data-has-hero] .hero > .hero-html {
+  display: block;
 }
 
 .protocol-map {
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  box-sizing: border-box;
-  min-block-size: 15rem;
-  padding: 2rem 1rem;
-  border: 1px solid var(--sl-color-hairline);
-  border-radius: 1rem;
-  background-color: var(--silicord-panel);
-  background-image:
-    linear-gradient(var(--silicord-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--silicord-grid) 1px, transparent 1px);
-  background-size: 1.25rem 1.25rem;
+  overflow: hidden;
+  border: 1px solid var(--silicord-panel-edge);
+  border-radius: 0.75rem;
   color: var(--sl-color-accent-high);
+  background: var(--silicord-panel);
   font: 0.875rem var(--sl-font-mono);
 }
 
+.protocol-map__label {
+  padding: 0.7rem 1rem;
+  border-block-end: 1px solid var(--silicord-panel-edge);
+}
+
+.protocol-map__diagram {
+  display: grid;
+  justify-items: center;
+  padding: 2rem 0.75rem;
+  background-image:
+    linear-gradient(var(--silicord-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--silicord-grid) 1px, transparent 1px);
+  background-size: 1rem 1rem;
+}
+
 .protocol-map__client,
-.protocol-map__branches span {
+.protocol-map__branches > div {
   position: relative;
-  padding: 0.6rem 0.85rem;
-  border: 1px solid var(--sl-color-accent);
+  padding: 0.55rem 0.35rem;
+  border: 1px solid var(--silicord-panel-edge);
   border-radius: 0.35rem;
   background: var(--silicord-panel);
   text-align: center;
 }
 
+.protocol-map__client {
+  border-color: var(--sl-color-accent);
+}
+
+.protocol-map__branches span {
+  font-size: clamp(0.6875rem, 1.15vw, 0.875rem);
+}
+
+.protocol-map__branches small {
+  display: block;
+  margin-block-start: 0.3rem;
+  color: var(--sl-color-gray-2);
+  font: 0.75rem var(--sl-font);
+}
+
 .protocol-map__client::after,
-.protocol-map__branches span::before {
+.protocol-map__branches > div::before {
   position: absolute;
   inset-inline-start: 50%;
-  block-size: 1rem;
+  block-size: 0.85rem;
   border-inline-start: 1px solid var(--sl-color-accent);
   content: '';
 }
@@ -74,29 +126,33 @@
 .protocol-map__branches {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-  margin-block-start: 2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  inline-size: min(100%, 19rem);
+  margin-block-start: 1.7rem;
 }
 
 .protocol-map__branches::before {
   position: absolute;
-  inset-block-start: -1rem;
-  inset-inline: 22% 22%;
+  inset-block-start: -0.85rem;
+  inset-inline: calc((100% - 0.75rem) / 4);
   border-block-start: 1px solid var(--sl-color-accent);
   content: '';
 }
 
-.protocol-map__branches span::before {
+.protocol-map__branches > div::before {
   inset-block-end: 100%;
 }
 
-.release-line {
+.release-line,
+.home-paths__intro {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.4rem 1rem;
-  margin-block-end: 2.5rem;
+  gap: 0.35rem 1rem;
+}
+
+.release-line {
   padding-block: 0.85rem;
   border-block: 1px solid var(--sl-color-hairline);
   color: var(--sl-color-gray-2);
@@ -107,8 +163,16 @@
   font-family: var(--sl-font-mono);
 }
 
-[data-has-hero] .hero > .hero-html {
-  display: block;
+.home-paths {
+  padding-block-start: clamp(1rem, 4vw, 2.5rem);
+}
+
+.home-paths__intro {
+  justify-content: space-between;
+}
+
+.sl-markdown-content .home-paths__intro > * {
+  margin-block: 0;
 }
 
 @media (max-width: 49.999rem) {

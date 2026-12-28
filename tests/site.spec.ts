@@ -39,7 +39,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
     test.use({ colorScheme });
 
     test('homepage and documentation pass basic automated accessibility checks', async ({ page }) => {
-      for (const path of ['/', '/docs/', '/installation/']) {
+      for (const path of ['/', '/docs/', '/installation/', '/guides/interactions/', '/reference/']) {
         await page.goto(path);
         await expect(page.locator('html')).toHaveAttribute('data-theme', colorScheme);
         // Expressive Code makes overflowing blocks focusable after layout settles.
@@ -60,9 +60,9 @@ test('mobile navigation and local search work', async ({ page }) => {
   await page.goto('/');
   await page.keyboard.press('Tab');
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
-  await page.getByRole('link', { name: 'Read the docs' }).click();
+  await page.getByRole('link', { name: 'Browse all sections' }).click();
   await page.getByRole('button', { name: 'Menu' }).click();
-  await page.getByRole('link', { name: 'Installation', exact: true }).first().click();
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Installation', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Installation' })).toBeVisible();
   expect(await page.locator('html').evaluate((root) => root.scrollWidth)).toBeLessThanOrEqual(375);
 
@@ -72,4 +72,59 @@ test('mobile navigation and local search work', async ({ page }) => {
   await expect(result).toHaveText('Core concepts');
   await result.click();
   await expect(page).toHaveURL('/concepts/');
+});
+
+test('desktop sidebar, theme selection, and keyboard search work', async ({ page }) => {
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await page.goto('/docs/');
+  const sidebar = page.getByRole('navigation', { name: 'Main' });
+  for (const group of ['Getting started', 'Fundamentals', 'Guides', 'API reference', 'Project information']) {
+    await expect(sidebar.getByText(group, { exact: true })).toBeVisible();
+  }
+
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL('/docs/#_top');
+
+  await page.getByRole('combobox', { name: 'Select theme' }).selectOption('dark');
+  await sidebar.getByRole('link', { name: 'Reference overview' }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+
+  const searchButton = page.getByRole('button', { name: 'Search', exact: true });
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Tab');
+  await expect(searchButton).toBeFocused();
+  await page.keyboard.press('Enter');
+  const search = page.getByRole('dialog', { name: 'Search' });
+  await expect(search).toBeVisible();
+  const input = search.locator('input');
+  await expect(input).toBeFocused();
+  await page.keyboard.type('Snowflake');
+  await expect(search.locator('a[href="/concepts/"]')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(search).not.toBeVisible();
+  await expect(searchButton).toBeFocused();
+  await page.keyboard.press('Control+k');
+  await expect(search).toBeVisible();
+});
+
+test('homepage and docs fit narrow, medium, and wide layouts', async ({ page }) => {
+  for (const width of [320, 768, 800, 1366]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const path of ['/', '/installation/', '/guides/examples/']) {
+      await page.goto(path);
+      const context = `${path} at ${width}px`;
+      const hasPageOverflow = await page.locator('html').evaluate((element) =>
+        element.scrollWidth > element.clientWidth);
+      expect(hasPageOverflow, context).toBe(false);
+
+      const codeBlocks = page.locator('.expressive-code pre');
+      if (path !== '/') await expect(codeBlocks.first(), context).toBeVisible();
+      const hasCodeOverflow = await codeBlocks.evaluateAll((blocks) =>
+        blocks.some((block) => block.scrollWidth > block.clientWidth + 1));
+      expect(hasCodeOverflow, context).toBe(false);
+    }
+  }
 });

@@ -1,8 +1,6 @@
 ---
 title: REST
 description: Choose a REST client and understand the scope of Silicord's typed Discord API.
-sidebar:
-  order: 1
 ---
 
 Use one `DiscordRESTClient` per bot token so requests share rate-limit state. Coordination does not span processes. If you already use `DiscordClient`, its `rest` property exposes the REST client.

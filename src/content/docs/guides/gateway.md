@@ -1,8 +1,6 @@
 ---
 title: Gateway
 description: Observe Discord events and handle the lifetime of a single Gateway connection.
-sidebar:
-  order: 2
 ---
 
 Request only the Gateway intents your bot needs. `DiscordClient.withEvents` is the scoped entry point for observation; it shuts down the Gateway when its consumer returns or throws. A consumer must cooperate with cancellation.

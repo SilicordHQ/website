@@ -1,8 +1,6 @@
 ---
 title: Commands and interactions
 description: Register Discord application commands and run Gateway interaction handlers separately.
-sidebar:
-  order: 3
 ---
 
 Application commands are registered with Discord before they can be invoked. Silicord v0.3.0 supports slash, user, and message commands. Registration uses the application ID, not the bot user's ID, and can target a guild or the global scope.

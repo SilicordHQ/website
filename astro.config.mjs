@@ -13,6 +13,7 @@ export default defineConfig({
       logo: { src: './src/assets/mark.png' },
       favicon: '/favicon.png',
       customCss: ['./src/styles/theme.css'],
+      expressiveCode: { defaultProps: { wrap: true } },
       head: [
         { tag: 'meta', attrs: { property: 'og:site_name', content: 'Silicord' } },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
@@ -23,23 +24,31 @@ export default defineConfig({
       editLink: { baseUrl: 'https://github.com/itssuross/silicord-website/edit/main/' },
       sidebar: [
         {
-          label: 'Start here',
+          label: 'Getting started',
           items: [
             { slug: 'docs' },
             { slug: 'installation' },
-            { slug: 'concepts' },
+            { slug: 'guides/examples', label: 'Run an example' },
           ],
         },
         {
+          label: 'Fundamentals',
+          items: [{ slug: 'concepts' }],
+        },
+        {
           label: 'Guides',
-          items: [{ autogenerate: { directory: 'guides' } }],
+          items: [
+            { slug: 'guides/rest' },
+            { slug: 'guides/gateway' },
+            { slug: 'guides/interactions' },
+          ],
         },
         {
-          label: 'Reference',
-          items: [{ slug: 'reference' }],
+          label: 'API reference',
+          items: [{ slug: 'reference', label: 'Reference overview' }],
         },
         {
-          label: 'Project',
+          label: 'Project information',
           items: [{ autogenerate: { directory: 'project' } }],
         },
       ],
