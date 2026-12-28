@@ -8,13 +8,14 @@ These docs cover Silicord [v0.3.0](/project/releases/). Silicord is pre-1.0; che
 ## Getting started
 
 - [Install with SwiftPM](/installation/) in your own package.
-- [Run the ping bot](/guides/examples/#ping-bot) from the tagged source without writing a bot first.
+- [Set up a Discord test application](/bot-setup/) with just the access the examples need.
+- [Run the ping bot and slash command examples](/guides/examples/) from the tagged source without writing a bot first.
 
 ## Fundamentals and guides
 
 - [Core concepts](/concepts/) explains identifiers, client responsibilities, and connection lifecycle.
 - [REST](/guides/rest/) covers requests and rate-limit coordination. [Gateway](/guides/gateway/) covers event streams and intents.
-- [Commands and interactions](/guides/interactions/) explains when to register commands and which entry point runs handlers. The [slash command example](/guides/examples/#slash-commands) shows deployment and execution separately.
+- [Commands and interactions](/guides/interactions/) explains when to register commands and which entry point runs handlers. The [slash command example](/guides/examples/#slash-commands) shows deployment and execution separately. [Interaction responses](/guides/interaction-responses/) covers autocomplete, deferral, and failure handling.
 
 ## API reference and project information
 

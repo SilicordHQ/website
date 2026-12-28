@@ -185,3 +185,11 @@
 site-search button[data-open-modal] > kbd {
   display: none;
 }
+
+@media (max-width: 40rem) {
+  /* Let long identifiers wrap without widening the code grid's minimum track. */
+  .expressive-code pre.wrap .ec-line .code {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+}

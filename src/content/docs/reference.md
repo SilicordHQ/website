@@ -1,8 +1,12 @@
 ---
 title: API reference
-description: Find tagged Silicord API source and DocC articles for v0.3.0.
+description: Find the exact Silicord v0.3.0 public Swift declarations and DocC catalog.
 ---
 
-Generated symbol reference pages are not published here yet. For v0.3.0, use the [library source](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord) and [DocC catalog](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Silicord.docc).
+Generated symbol pages are not published on this site. For signatures, type cases, and inline documentation, use the source of [Silicord v0.3.0](/project/releases/) and the [module DocC article](https://github.com/itssuross/silicord/blob/v0.3.0/Sources/Silicord/Silicord.docc/Silicord.md).
 
-The [Core concepts](/concepts/) page summarizes the public entry points. See [Versions and changelog](/project/releases/) before applying examples to another release.
+- **Bot client:** [DiscordClient.swift](https://github.com/itssuross/silicord/blob/v0.3.0/Sources/Silicord/DiscordClient.swift) and [Core concepts](/concepts/).
+- **REST and resources:** [REST declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/REST) and the [REST guide](/guides/rest/).
+- **Gateway and event payloads:** [Gateway declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Gateway) and the [Gateway guide](/guides/gateway/).
+- **Command definitions, records, and router:** [Command declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Commands) and the [command management guide](/guides/interactions/).
+- **Execution and responders:** [Interaction declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Interactions) and the [response guide](/guides/interaction-responses/).

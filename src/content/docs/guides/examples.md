@@ -1,27 +1,63 @@
 ---
-title: Examples
-description: Find the ping bot and slash command examples from Silicord v0.3.0.
+title: Run the example bots
+description: Run the tagged Silicord v0.3.0 ping and slash bots in a dedicated test guild.
 ---
 
-Run the examples from a checkout of the framework's [v0.3.0 tag](https://github.com/itssuross/silicord/tree/v0.3.0), not from the website repository.
+Before running the examples, check the [toolchain requirements](/installation/) and [set up the test application, guild, intents, and environment](/bot-setup/). Run these executables one at a time so they do not compete for the same bot's Gateway connection.
+
+From a development directory, get the published release:
+
+```sh
+git clone --branch v0.3.0 --single-branch \
+  https://github.com/itssuross/silicord.git silicord-v0.3.0
+cd silicord-v0.3.0
+git rev-parse HEAD
+```
+
+The revision should be `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3`. Run the following commands from this checkout, not the website or a consumer package.
 
 ## Ping bot
 
-The [ping bot example](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/SilicordPingBot) observes eligible `!ping` messages in one configured channel and replies using REST. Follow the [test channel, environment, and intent setup](https://github.com/itssuross/silicord/blob/v0.3.0/README.md#run-the-ping-bot), then run this from the framework checkout:
+Start the [tagged ping bot](https://github.com/itssuross/silicord/blob/v0.3.0/Sources/SilicordPingBot/PingBot.swift) with `DISCORD_BOT_TOKEN` and `DISCORD_TEST_CHANNEL_ID` exported:
 
 ```sh
 swift run silicord-ping-bot
 ```
 
-Send `!ping` as a user in the configured channel and look for `pong`. Stop the example with Ctrl-C.
+After the bot connects, type exactly `!ping` in the configured channel in the Discord client. It should reply with `pong`. The executable ignores other channels, other text, and bot or webhook authors. It does not print a readiness banner. Stop it with Ctrl-C before starting another Gateway example.
+
+To see the two sides of that flow in isolation, first [fetch bot and channel information over REST](/guides/rest/#read-only-example), then [observe a typed Gateway event](/guides/gateway/#observe-message-creation).
 
 ## Slash commands
 
-The [slash command example](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/SilicordSlashBot) separates guild command deployment from handler execution. Follow the [test guild setup](https://github.com/itssuross/silicord/blob/v0.3.0/README.md#run-the-slash-command-example).
+With `DISCORD_BOT_TOKEN`, `DISCORD_APPLICATION_ID`, and `DISCORD_TEST_GUILD_ID` exported, deploy the [tagged slash bot's](https://github.com/itssuross/silicord/blob/v0.3.0/Sources/SilicordSlashBot/SlashBot.swift) two commands to your dedicated test guild:
 
 ```sh
 swift run silicord-slash-bot --deploy
+```
+
+This is a deliberate write: it upserts the two named guild commands and exits after reporting the number registered. It neither starts a Gateway connection nor bulk-overwrites the guild. Only deploy for a test application and scope where replacing these definitions is intended.
+
+Then start the handlers:
+
+```sh
 swift run silicord-slash-bot --run
 ```
 
-The first command upserts test guild commands. The second reads existing registrations and runs handlers without deploying. Supply credentials through the example process environment, never through the website.
+This mode lists the guild commands and binds the existing registered IDs before opening the Gateway. It does not deploy anything. Try the following in the test guild:
+
+1. Open `/silicord-fruit` and type `ap` in the `fruit` option. Expect `apple` and `apricot` suggestions. Submit a value to receive an immediate reply visible only to you.
+2. Run `/silicord-later`. It defers an ephemeral response, waits briefly, and edits the original to say `Done.` The client may show a brief loading state.
+
+Stop the process with Ctrl-C. Stopping does not unregister the commands. See [command registration and routing](/guides/interactions/) before adapting this example, and [interaction responses](/guides/interaction-responses/) for autocomplete and deferral code.
+
+## Troubleshooting
+
+| Symptom | Check |
+| --- | --- |
+| The package fails to build | Run the [platform checks](/installation/). The toolchain and the target's minimum macOS version both matter. |
+| The executable asks for environment variables | Export them in the shell that launches `swift run`. Replace placeholders with decimal IDs and use the raw bot token. A `.env` file alone does not configure either executable. |
+| Authentication fails or the bot never connects | Confirm the token belongs to the test application and has not been reset. Check the Gateway close code if your own client surfaces one. Discord uses `4014` for an intent the app is not allowed to request. |
+| The ping bot runs but does not reply | Check the channel ID, the exact message, and the application-level Message Content Intent. Verify the bot can view the channel and send messages there; a role grant may be overridden at channel level. |
+| The slash command is missing or the program asks for deployment | Compare application and guild IDs with the installation, confirm the deploy step succeeded in that guild, and verify that the invoking member may use application commands. |
+| A slash command appears but the client reports no response | Confirm `--run` is still active for the same application and guild, that no Interactions Endpoint URL is set, and that a second client is not using the same bot. The example prints sanitized diagnostics for some failures; a visible command alone does not mean a handler is running. |

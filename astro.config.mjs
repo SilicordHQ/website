@@ -28,7 +28,8 @@ export default defineConfig({
           items: [
             { slug: 'docs' },
             { slug: 'installation' },
-            { slug: 'guides/examples', label: 'Run an example' },
+            { slug: 'bot-setup' },
+            { slug: 'guides/examples' },
           ],
         },
         {
@@ -41,6 +42,7 @@ export default defineConfig({
             { slug: 'guides/rest' },
             { slug: 'guides/gateway' },
             { slug: 'guides/interactions' },
+            { slug: 'guides/interaction-responses' },
           ],
         },
         {

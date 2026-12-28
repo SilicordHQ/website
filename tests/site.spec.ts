@@ -39,7 +39,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
     test.use({ colorScheme });
 
     test('homepage and documentation pass basic automated accessibility checks', async ({ page }) => {
-      for (const path of ['/', '/docs/', '/installation/', '/guides/interactions/', '/reference/']) {
+      for (const path of routes) {
         await page.goto(path);
         await expect(page.locator('html')).toHaveAttribute('data-theme', colorScheme);
         // Expressive Code makes overflowing blocks focusable after layout settles.
@@ -64,6 +64,9 @@ test('mobile navigation and local search work', async ({ page }) => {
   await page.getByRole('button', { name: 'Menu' }).click();
   await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Installation', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Installation' })).toBeVisible();
+  await page.getByRole('link', { name: 'Set up a Discord test application' }).click();
+  await page.getByRole('link', { name: 'run the ping bot and slash command examples' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Run the example bots' })).toBeVisible();
   expect(await page.locator('html').evaluate((root) => root.scrollWidth)).toBeLessThanOrEqual(375);
 
   await page.getByRole('button', { name: 'Search', exact: true }).click();
@@ -96,6 +99,8 @@ test('desktop sidebar, theme selection, and keyboard search work', async ({ page
   await page.keyboard.press('Tab');
   await page.keyboard.press('Tab');
   await expect(searchButton).toBeFocused();
+  // Starlight mounts the Pagefind input when the browser is idle.
+  await expect(page.locator('site-search dialog input')).toBeAttached();
   await page.keyboard.press('Enter');
   const search = page.getByRole('dialog', { name: 'Search' });
   await expect(search).toBeVisible();
@@ -113,7 +118,7 @@ test('desktop sidebar, theme selection, and keyboard search work', async ({ page
 test('homepage and docs fit narrow, medium, and wide layouts', async ({ page }) => {
   for (const width of [320, 768, 800, 1366]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const path of ['/', '/installation/', '/guides/examples/']) {
+    for (const path of routes) {
       await page.goto(path);
       const context = `${path} at ${width}px`;
       const hasPageOverflow = await page.locator('html').evaluate((element) =>
@@ -121,7 +126,6 @@ test('homepage and docs fit narrow, medium, and wide layouts', async ({ page }) 
       expect(hasPageOverflow, context).toBe(false);
 
       const codeBlocks = page.locator('.expressive-code pre');
-      if (path !== '/') await expect(codeBlocks.first(), context).toBeVisible();
       const hasCodeOverflow = await codeBlocks.evaluateAll((blocks) =>
         blocks.some((block) => block.scrollWidth > block.clientWidth + 1));
       expect(hasCodeOverflow, context).toBe(false);
