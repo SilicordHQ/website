@@ -1,9 +1,12 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import doccArtifacts from './scripts/docc-artifacts.mjs';
+import { netlifyHeaders, productionSite, siteHeaders } from './scripts/site-policy.mjs';
 
 export default defineConfig({
+  site: productionSite(process.env),
   output: 'static',
+  vite: { preview: { headers: siteHeaders } },
   trailingSlash: 'ignore',
   integrations: [
     starlight({
@@ -14,6 +17,8 @@ export default defineConfig({
       logo: { src: './src/assets/mark.png' },
       favicon: '/favicon.png',
       customCss: ['./src/styles/theme.css'],
+      components: { Search: './src/components/Search.astro' },
+      routeMiddleware: './src/route-metadata.ts',
       expressiveCode: { defaultProps: { wrap: true } },
       head: [
         { tag: 'meta', attrs: { property: 'og:site_name', content: 'Silicord' } },
@@ -57,5 +62,6 @@ export default defineConfig({
       ],
     }),
     doccArtifacts(),
+    netlifyHeaders(),
   ],
 });

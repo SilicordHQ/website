@@ -1,0 +1,25 @@
+---
+import DefaultSearch from '@astrojs/starlight/components/Search.astro';
+---
+
+<DefaultSearch {...Astro.props} />
+
+<script>
+  if (import.meta.env.PROD) {
+    const dialog = document.querySelector<HTMLDialogElement>('site-search dialog');
+    if (dialog && !dialog.querySelector('input')) {
+      // Starlight can open the dialog before its idle-loaded input exists.
+      const observer = new MutationObserver(() => {
+        const input = dialog.querySelector('input');
+        if (!input) return;
+
+        observer.disconnect();
+        const focus = document.activeElement;
+        if (dialog.open && (focus === dialog || focus === dialog.querySelector('[data-close-modal]'))) {
+          input.focus();
+        }
+      });
+      observer.observe(dialog, { childList: true, subtree: true });
+    }
+  }
+</script>

@@ -23,6 +23,10 @@ test('the Starlight reference, DocC navigator and browser history stay connected
   await expect(page.getByRole('heading', { name: 'Silicord', level: 1 })).toBeVisible();
   await page.goForward();
   await expect(page.getByRole('heading', { name: 'DiscordClient', level: 1 })).toBeVisible();
+
+  await page.getByPlaceholder('Filter', { exact: true }).pressSequentially('DiscordRESTClient');
+  await page.locator('nav').getByRole('link', { name: 'DiscordRESTClient', exact: true }).first().press('Enter');
+  await expect(page.getByRole('heading', { name: 'DiscordRESTClient', level: 1 })).toBeVisible();
 });
 
 test('the version root and direct public symbol URLs work from static files', async ({ page, request, baseURL }) => {

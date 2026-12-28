@@ -1,6 +1,6 @@
 # Website dependency audit
 
-WEB-002 rechecked the npm findings reported in WEB-001. The current lockfile produces seven affected package records: five moderate and two high. These are not seven distinct advisories. The two packages with direct advisories account for nine advisory IDs; npm also marks the packages that depend on them.
+WEB-006 rechecked the locked tree, current npm release manifests, and the non-forced audit dry run. No compatible updates were available in the current Astro and SVGO dependency chain. The current lockfile produces seven affected package records: five moderate and two high. These are not seven distinct advisories. The two packages with direct advisories account for nine advisory IDs; npm also marks the packages that depend on them.
 
 ## Affected dependency paths
 
