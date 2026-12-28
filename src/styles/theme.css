@@ -1,0 +1,123 @@
+:root {
+  --sl-font: system-ui, sans-serif;
+  --sl-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --sl-color-accent-low: #102f3e;
+  --sl-color-accent: #72d3ec;
+  --sl-color-accent-high: #c8f0fa;
+  --silicord-grid: #72d3ec18;
+  --silicord-panel: #101e29;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dcedf4;
+  --sl-color-accent: #126282;
+  --sl-color-accent-high: #10445a;
+  --silicord-grid: #12628213;
+  --silicord-panel: #f1f7fa;
+}
+
+.sl-markdown-content a:not(:where(.not-content *)) {
+  text-underline-offset: 0.18em;
+}
+
+[data-has-hero] .hero h1 {
+  max-inline-size: 12ch;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+
+[data-has-hero] .hero .tagline {
+  max-inline-size: 42ch;
+}
+
+.protocol-map {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  box-sizing: border-box;
+  min-block-size: 15rem;
+  padding: 2rem 1rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 1rem;
+  background-color: var(--silicord-panel);
+  background-image:
+    linear-gradient(var(--silicord-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--silicord-grid) 1px, transparent 1px);
+  background-size: 1.25rem 1.25rem;
+  color: var(--sl-color-accent-high);
+  font: 0.875rem var(--sl-font-mono);
+}
+
+.protocol-map__client,
+.protocol-map__branches span {
+  position: relative;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--sl-color-accent);
+  border-radius: 0.35rem;
+  background: var(--silicord-panel);
+  text-align: center;
+}
+
+.protocol-map__client::after,
+.protocol-map__branches span::before {
+  position: absolute;
+  inset-inline-start: 50%;
+  block-size: 1rem;
+  border-inline-start: 1px solid var(--sl-color-accent);
+  content: '';
+}
+
+.protocol-map__client::after {
+  inset-block-start: 100%;
+}
+
+.protocol-map__branches {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-block-start: 2rem;
+}
+
+.protocol-map__branches::before {
+  position: absolute;
+  inset-block-start: -1rem;
+  inset-inline: 22% 22%;
+  border-block-start: 1px solid var(--sl-color-accent);
+  content: '';
+}
+
+.protocol-map__branches span::before {
+  inset-block-end: 100%;
+}
+
+.release-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+  margin-block-end: 2.5rem;
+  padding-block: 0.85rem;
+  border-block: 1px solid var(--sl-color-hairline);
+  color: var(--sl-color-gray-2);
+  font-size: var(--sl-text-sm);
+}
+
+.release-line a {
+  font-family: var(--sl-font-mono);
+}
+
+[data-has-hero] .hero > .hero-html {
+  display: block;
+}
+
+@media (max-width: 49.999rem) {
+  [data-has-hero] .hero > .hero-html {
+    display: none;
+  }
+}
+
+/* The visible search label must match the button's accessible name. */
+site-search button[data-open-modal] > kbd {
+  display: none;
+}

@@ -1,0 +1,46 @@
+---
+title: Silicord
+description: Build Discord bots on Apple Silicon with Swift, using Silicord's typed REST and Gateway APIs.
+template: splash
+head:
+  - tag: title
+    content: Silicord | Swift library for Discord bots
+  - tag: meta
+    attrs:
+      property: og:type
+      content: website
+hero:
+  title: Discord bots in Swift.
+  tagline: Silicord is a library for Apple Silicon Macs with typed REST operations, a Discord Gateway client, and application command handling.
+  image:
+    html: |
+      <div class="protocol-map" aria-hidden="true">
+        <div class="protocol-map__client">DiscordClient</div>
+        <div class="protocol-map__branches">
+          <span>REST</span><span>Gateway</span>
+        </div>
+      </div>
+  actions:
+    - text: Get started
+      link: /installation/
+      icon: right-arrow
+    - text: Read the docs
+      link: /docs/
+      variant: secondary
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<div class="release-line">
+  <a href="/project/releases/">v0.3.0</a>
+  <span>Swift 6.4+ · macOS 26.6+ · Apple Silicon</span>
+</div>
+
+## Explore the documentation
+
+<CardGrid>
+  <LinkCard title="REST and Gateway" href="/concepts/" description="Understand how requests, events, and the client lifecycle fit together." />
+  <LinkCard title="Commands and interactions" href="/guides/interactions/" description="Separate command registration from handler execution." />
+  <LinkCard title="Examples" href="/guides/examples/" description="Find the ping bot and slash command examples in the tagged source." />
+  <LinkCard title="Release verification" href="/project/verification/" description="Read the evidence and limitations for the current release." />
+</CardGrid>
