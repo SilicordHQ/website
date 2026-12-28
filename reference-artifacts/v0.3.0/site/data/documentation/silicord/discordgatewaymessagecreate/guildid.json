@@ -1,0 +1,253 @@
+{
+  "abstract" : [
+    {
+      "text" : "The guild, when supplied. Direct messages and ephemeral messages do not include it.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageCreate"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageCreate\/guildID"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord27DiscordGatewayMessageCreateV7guildIDAA9SnowflakeVyAA0H4KindO5GuildOGSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "guildID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord7GuildIDa",
+        "text" : "GuildID"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayEvent.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Gateway\/DiscordGatewayEvent.swift#L104"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "guildID"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "guildID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/GuildID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord7GuildIDa",
+              "text" : "GuildID"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewaymessagecreate\/guildid"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageCreate": {
+  "abstract" : [
+    {
+      "text" : "Core message fields plus the additional context of a Gateway MESSAGE_CREATE.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagecreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageCreate/guildID": {
+  "abstract" : [
+    {
+      "text" : "The guild, when supplied. Direct messages and ephemeral messages do not include it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageCreate\/guildID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagecreate\/guildid"
+},
+"doc://Silicord/documentation/Silicord/GuildID": {
+  "abstract" : [
+    {
+      "text" : "A Discord guild identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GuildID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/GuildID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GuildID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GuildID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/guildid"
+}
+}
+}

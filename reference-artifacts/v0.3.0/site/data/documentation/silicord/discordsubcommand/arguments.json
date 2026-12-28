@@ -1,0 +1,253 @@
+{
+  "abstract" : [
+    {
+      "text" : "Arguments in display order, with required arguments first.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSubcommand"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSubcommand\/arguments"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord17DiscordSubcommandV9argumentsSayAA0B15CommandArgumentVGvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "arguments"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord22DiscordCommandArgumentV",
+        "text" : "DiscordCommandArgument"
+      },
+      {
+        "kind" : "text",
+        "text" : "]"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandDefinition.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Commands\/DiscordApplicationCommandDefinition.swift#L98"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "arguments"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "arguments"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArgument",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord22DiscordCommandArgumentV",
+              "text" : "DiscordCommandArgument"
+            },
+            {
+              "kind" : "text",
+              "text" : "]"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordsubcommand\/arguments"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandArgument": {
+  "abstract" : [
+    {
+      "text" : "A leaf argument with settings specific to its Discord option type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArgument"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArgument",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArgument"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandArgument",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandargument"
+},
+"doc://Silicord/documentation/Silicord/DiscordSubcommand": {
+  "abstract" : [
+    {
+      "text" : "An invocable subcommand, either directly under a command or within a group.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSubcommand"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSubcommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSubcommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordSubcommand",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordsubcommand"
+},
+"doc://Silicord/documentation/Silicord/DiscordSubcommand/arguments": {
+  "abstract" : [
+    {
+      "text" : "Arguments in display order, with required arguments first.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arguments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord22DiscordCommandArgumentV",
+      "text" : "DiscordCommandArgument"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSubcommand\/arguments",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "arguments",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordsubcommand\/arguments"
+}
+}
+}

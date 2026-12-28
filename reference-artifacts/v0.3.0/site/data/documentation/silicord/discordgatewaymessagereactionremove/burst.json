@@ -1,0 +1,206 @@
+{
+  "abstract" : [
+    {
+      "text" : "Whether Discord marks the removed reaction as a burst.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemove"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemove\/burst"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord35DiscordGatewayMessageReactionRemoveV5burstSbvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "burst"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayReactionEvents.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Gateway\/DiscordGatewayReactionEvents.swift#L185"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "burst"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "burst"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewaymessagereactionremove\/burst"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionRemove": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_REACTION_REMOVE dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemove"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemove",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemove"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageReactionRemove",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionremove"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionRemove/burst": {
+  "abstract" : [
+    {
+      "text" : "Whether Discord marks the removed reaction as a burst.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "burst"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemove\/burst",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "burst",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionremove\/burst"
+}
+}
+}

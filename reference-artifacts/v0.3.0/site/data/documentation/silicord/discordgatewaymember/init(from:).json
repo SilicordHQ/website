@@ -1,0 +1,262 @@
+{
+  "abstract" : [
+    {
+      "text" : "Decodes supplied member properties without assuming that partial context is complete.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMember"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMember\/init(from:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord20DiscordGatewayMemberV4fromACs7Decoder_p_tKcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "from"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "any"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s7DecoderP",
+        "text" : "Decoder"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayReactionEvents.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Gateway\/DiscordGatewayReactionEvents.swift#L78"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(from:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "from"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "decoder"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "any"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s7DecoderP",
+              "text" : "Decoder"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewaymember\/init(from:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMember": {
+  "abstract" : [
+    {
+      "text" : "Core guild member information attached to a Gateway message or reaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymember"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMember/init(from:)": {
+  "abstract" : [
+    {
+      "text" : "Decodes supplied member properties without assuming that partial context is complete.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMember\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymember\/init(from:)"
+}
+}
+}

@@ -1,0 +1,292 @@
+{
+  "abstract" : [
+    {
+      "text" : "A Discord attachment identifier.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/AttachmentID"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord12AttachmentIDa",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "typealias"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "AttachmentID"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "AttachmentID"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "Snowflake.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Snowflake.swift#L114"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Type Alias",
+    "symbolKind" : "typealias",
+    "title" : "AttachmentID"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "typealias"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "AttachmentID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord9SnowflakeV",
+              "text" : "Snowflake"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO",
+              "text" : "SnowflakeKind"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/Attachment",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO10AttachmentO",
+              "text" : "Attachment"
+            },
+            {
+              "kind" : "text",
+              "text" : ">"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/attachmentid"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/AttachmentID": {
+  "abstract" : [
+    {
+      "text" : "A Discord attachment identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AttachmentID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/AttachmentID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AttachmentID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AttachmentID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/attachmentid"
+},
+"doc://Silicord/documentation/Silicord/Snowflake": {
+  "abstract" : [
+    {
+      "text" : "An unsigned 64-bit Discord identifier scoped to a resource kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Snowflake",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflake"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind": {
+  "abstract" : [
+    {
+      "text" : "Type markers that distinguish Discord resource identifiers at compile time.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind/Attachment": {
+  "abstract" : [
+    {
+      "text" : "The kind of an attachment identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Attachment"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/Attachment",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Attachment"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind.Attachment",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind\/attachment"
+}
+}
+}

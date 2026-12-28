@@ -1,0 +1,621 @@
+{
+  "abstract" : [
+    {
+      "text" : "Acknowledges the command with text and returns the resulting message.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder\/reply(_:visibility:allowedMentions:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord23DiscordCommandResponderV5reply_10visibility15allowedMentionsAA0B26InteractionResponseMessageVSS_AA0bI10VisibilityOShyAA0B11MentionTypeOGtYaKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "reply"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "visibility"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord28DiscordInteractionVisibilityO",
+        "text" : "DiscordInteractionVisibility"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "allowedMentions"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sh",
+        "text" : "Set"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord18DiscordMentionTypeO",
+        "text" : "DiscordMentionType"
+      },
+      {
+        "kind" : "text",
+        "text" : ">) "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "async"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : " -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord33DiscordInteractionResponseMessageV",
+        "text" : "DiscordInteractionResponseMessage"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionResponder.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Interactions\/DiscordInteractionResponder.swift#L84"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "reply(_:visibility:allowedMentions:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "reply"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "text"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "visibility"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionVisibility",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord28DiscordInteractionVisibilityO",
+              "text" : "DiscordInteractionVisibility"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .channel, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "allowedMentions"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sh",
+              "text" : "Set"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMentionType",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord18DiscordMentionTypeO",
+              "text" : "DiscordMentionType"
+            },
+            {
+              "kind" : "text",
+              "text" : "> = []) "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "async"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : " -> "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseMessage",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord33DiscordInteractionResponseMessageV",
+              "text" : "DiscordInteractionResponseMessage"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "discussion",
+          "level" : 2,
+          "text" : "Discussion",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "If Discord accepts the reply but the message cannot be decoded, the command",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "stays acknowledged. Use ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder\/original()",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " to retrieve the message instead of replying again.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordcommandresponder\/reply(_:visibility:allowedmentions:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandResponder": {
+  "abstract" : [
+    {
+      "text" : "A response capability for a slash, user, or message command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandResponder"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandResponder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandresponder"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandResponder/original()": {
+  "abstract" : [
+    {
+      "text" : "Retrieves the original response, including when the initial reply’s outcome is unknown.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "original"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord33DiscordInteractionResponseMessageV",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder\/original()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "original()",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandresponder\/original()"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandResponder/reply(_:visibility:allowedMentions:)": {
+  "abstract" : [
+    {
+      "text" : "Acknowledges the command with text and returns the resulting message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reply"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "visibility"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord28DiscordInteractionVisibilityO",
+      "text" : "DiscordInteractionVisibility"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "allowedMentions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordMentionTypeO",
+      "text" : "DiscordMentionType"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord33DiscordInteractionResponseMessageV",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder\/reply(_:visibility:allowedMentions:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reply(_:visibility:allowedMentions:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandresponder\/reply(_:visibility:allowedmentions:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseMessage": {
+  "abstract" : [
+    {
+      "text" : "A message returned by an interaction callback or webhook.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseMessage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponsemessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionVisibility": {
+  "abstract" : [
+    {
+      "text" : "Visibility requested when sending or deferring an interaction message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionVisibility"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionVisibility",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionVisibility"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionVisibility",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionvisibility"
+},
+"doc://Silicord/documentation/Silicord/DiscordMentionType": {
+  "abstract" : [
+    {
+      "text" : "Which categories of mentions Discord may parse in a message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMentionType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMentionType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMentionType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMentionType",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmentiontype"
+}
+}
+}

@@ -1,0 +1,1105 @@
+{
+  "abstract" : [
+    {
+      "text" : "A response failure that does not include credentials, request URLs, or server text.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord31DiscordInteractionResponseErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionResponseError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionResponseError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionResponder.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Interactions\/DiscordInteractionResponder.swift#L22"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordInteractionResponseError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordInteractionResponseError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Interaction-responses",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteResponder",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionVisibility",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseMessage"
+      ],
+      "title" : "Interaction responses"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/acknowledgmentDeadlineExceeded",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/acknowledgmentInFlight",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/alreadyAcknowledged",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/deferredReplyRequiresText",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/encodingFailed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/followUpCapacityReached",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/followUpLimitReached",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/invalidChoices",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/invalidCredential",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/invalidText",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/notAcknowledged",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/notSent",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/originalMutationInFlight",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/originalNotCompleted",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/outcomeUnknown(statusCode:code:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/overloaded",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/rateLimited(retryAfter:scope:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/rejected(statusCode:code:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/responseDecodingFailed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/tokenExpired",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/unavailable"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractionresponseerror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteChoices": {
+  "abstract" : [
+    {
+      "text" : "Choices for the option that is currently being autocompleted.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteChoices"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteChoices"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteChoices",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompletechoices"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteResponder": {
+  "abstract" : [
+    {
+      "text" : "A choice-only response capability for an autocomplete interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteResponder"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteResponder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteResponder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompleteresponder"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandResponder": {
+  "abstract" : [
+    {
+      "text" : "A response capability for a slash, user, or message command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandResponder"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandResponder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandresponder"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError": {
+  "abstract" : [
+    {
+      "text" : "A response failure that does not include credentials, request URLs, or server text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/acknowledgmentDeadlineExceeded": {
+  "abstract" : [
+    {
+      "text" : "No callback can be started within the local acknowledgment deadline.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acknowledgmentDeadlineExceeded"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/acknowledgmentDeadlineExceeded",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.acknowledgmentDeadlineExceeded",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/acknowledgmentdeadlineexceeded"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/acknowledgmentInFlight": {
+  "abstract" : [
+    {
+      "text" : "Another initial response is in progress.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acknowledgmentInFlight"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/acknowledgmentInFlight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.acknowledgmentInFlight",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/acknowledgmentinflight"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/alreadyAcknowledged": {
+  "abstract" : [
+    {
+      "text" : "A previous initial response received HTTP success.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alreadyAcknowledged"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/alreadyAcknowledged",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.alreadyAcknowledged",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/alreadyacknowledged"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/deferredReplyRequiresText": {
+  "abstract" : [
+    {
+      "text" : "Completing a deferred response with the text API requires nonempty text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deferredReplyRequiresText"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/deferredReplyRequiresText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.deferredReplyRequiresText",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/deferredreplyrequirestext"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/encodingFailed": {
+  "abstract" : [
+    {
+      "text" : "The request body could not be encoded.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "encodingFailed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/encodingFailed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.encodingFailed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/encodingfailed"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/followUpCapacityReached": {
+  "abstract" : [
+    {
+      "text" : "Confirmed, pending, or possibly transmitted writes occupy the local follow-up budget.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "followUpCapacityReached"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/followUpCapacityReached",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.followUpCapacityReached",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/followupcapacityreached"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/followUpLimitReached": {
+  "abstract" : [
+    {
+      "text" : "Discord reported that no further follow-ups can be created.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "followUpLimitReached"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/followUpLimitReached",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.followUpLimitReached",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/followuplimitreached"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/invalidChoices": {
+  "abstract" : [
+    {
+      "text" : "Choices did not match the focused option type or exceeded Discord’s limits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidChoices"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/invalidChoices",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.invalidChoices",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/invalidchoices"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/invalidCredential": {
+  "abstract" : [
+    {
+      "text" : "Discord rejected the interaction or webhook credential, or the credential could not be used.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidCredential"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/invalidCredential",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.invalidCredential",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/invalidcredential"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/invalidText": {
+  "abstract" : [
+    {
+      "text" : "The text is empty or exceeds Discord’s 2,000 character limit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidText"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/invalidText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.invalidText",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/invalidtext"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/notAcknowledged": {
+  "abstract" : [
+    {
+      "text" : "The command has not been acknowledged.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "notAcknowledged"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/notAcknowledged",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.notAcknowledged",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/notacknowledged"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/notSent": {
+  "abstract" : [
+    {
+      "text" : "The request did not reach the transport’s point of possible transmission.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "notSent"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/notSent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.notSent",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/notsent"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/originalMutationInFlight": {
+  "abstract" : [
+    {
+      "text" : "An original response edit or deletion is in progress.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "originalMutationInFlight"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/originalMutationInFlight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.originalMutationInFlight",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/originalmutationinflight"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/originalNotCompleted": {
+  "abstract" : [
+    {
+      "text" : "Follow-up creation requires a known completed original response after deferral.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "originalNotCompleted"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/originalNotCompleted",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.originalNotCompleted",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/originalnotcompleted"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/outcomeUnknown(statusCode:code:)": {
+  "abstract" : [
+    {
+      "text" : "The request may have taken effect. Do not repeat a non-idempotent operation blindly.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "outcomeUnknown"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "statusCode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "code"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/outcomeUnknown(statusCode:code:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.outcomeUnknown(statusCode:code:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/outcomeunknown(statuscode:code:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/overloaded": {
+  "abstract" : [
+    {
+      "text" : "The local response owner reached its bounded capacity.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "overloaded"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/overloaded",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.overloaded",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/overloaded"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/rateLimited(retryAfter:scope:)": {
+  "abstract" : [
+    {
+      "text" : "Discord rate-limited the request and no further retry was possible.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rateLimited"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "retryAfter"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scope"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordRateLimitScopeO",
+      "text" : "DiscordRateLimitScope"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/rateLimited(retryAfter:scope:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.rateLimited(retryAfter:scope:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/ratelimited(retryafter:scope:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/rejected(statusCode:code:)": {
+  "abstract" : [
+    {
+      "text" : "Discord definitively rejected the request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rejected"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "statusCode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "code"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/rejected(statusCode:code:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.rejected(statusCode:code:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/rejected(statuscode:code:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/responseDecodingFailed": {
+  "abstract" : [
+    {
+      "text" : "HTTP reported success, but the expected message or callback body was absent or invalid.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "responseDecodingFailed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/responseDecodingFailed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.responseDecodingFailed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/responsedecodingfailed"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/tokenExpired": {
+  "abstract" : [
+    {
+      "text" : "The local interaction token lifetime elapsed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tokenExpired"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/tokenExpired",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.tokenExpired",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/tokenexpired"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError/unavailable": {
+  "abstract" : [
+    {
+      "text" : "The response owner shut down or the capability is no longer active.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unavailable"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError\/unavailable",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError.unavailable",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror\/unavailable"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseMessage": {
+  "abstract" : [
+    {
+      "text" : "A message returned by an interaction callback or webhook.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseMessage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponsemessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionVisibility": {
+  "abstract" : [
+    {
+      "text" : "Visibility requested when sending or deferring an interaction message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionVisibility"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionVisibility",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionVisibility"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionVisibility",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionvisibility"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,3477 @@
+{
+  "abstract" : [
+    {
+      "text" : "An authenticated, rate-limited client for the Discord v10 HTTP API.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord17DiscordRESTClientC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordRESTClient"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordRESTClient"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordRESTClient.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/REST\/DiscordRESTClient.swift#L8"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "DiscordRESTClient"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordRESTClient"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Reuse one client for all requests made with a bot token in the process. Limits",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "and invalid-request accounting are local to this client, not shared across processes.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Only explicit HTTP 429 responses with usable timing are retried automatically.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/s28CustomDebugStringConvertibleP",
+        "doc:\/\/Silicord\/s17CustomReflectableP",
+        "doc:\/\/Silicord\/s23CustomStringConvertibleP",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Clients-and-events",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordClient",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayConnection",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayIntents",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent"
+      ],
+      "title" : "Clients and events"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/init(botToken:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/customMirror",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/debugDescription",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/description"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/applicationCommands(for:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/applicationEmoji(_:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/applicationEmojis(in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/bulkDeleteMessages(_:in:auditLogReason:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/channel(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createApplicationEmoji(named:image:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createGuildEmoji(named:image:in:roles:auditLogReason:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createMessage(_:in:allowedMentions:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createReaction(_:to:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/currentUser()",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/decode(_:method:from:body:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteAllReactions(for:from:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteAllReactions(from:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteApplicationEmoji(_:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteGuildEmoji(_:in:auditLogReason:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteMessage(_:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteOwnReaction(_:from:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteUserReaction(_:by:from:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/editMessage(_:in:with:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/guildEmoji(_:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/guildEmojis(in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/makeGatewayConnection(intents:)-2rttj",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/makeGatewayConnection(intents:)-5lk7w",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/message(_:in:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/messages(in:cursor:limit:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/modifyApplicationEmoji(_:in:name:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/modifyGuildEmoji(_:in:name:roles:auditLogReason:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/pinMessage(_:in:auditLogReason:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/pinnedMessages(in:before:limit:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/reactionUsers(for:on:in:type:after:limit:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/send(_:to:body:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/unpinMessage(_:in:auditLogReason:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordrestclient"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordClient": {
+  "abstract" : [
+    {
+      "text" : "A bot client that combines one REST client with one Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordClient"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordClient",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordClient"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordClient",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordclient"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayConnection": {
+  "abstract" : [
+    {
+      "text" : "A single-use, unsharded Discord v10 Gateway connection with automatic recovery.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "actor"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayConnection"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayConnection",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayConnection"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayConnection",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayconnection"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent": {
+  "abstract" : [
+    {
+      "text" : "A Discord Gateway dispatch and its position in this connection’s local event stream.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayEvent"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayEvent"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayIntents": {
+  "abstract" : [
+    {
+      "text" : "Gateway intent flags for a Discord v10 Identify. An empty set requests no optional events.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayIntents"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayIntents",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayIntents"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayIntents",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayintents"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient": {
+  "abstract" : [
+    {
+      "text" : "An authenticated, rate-limited client for the Discord v10 HTTP API.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRESTClient"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRESTClient"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordRESTClient",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/applicationCommands(for:)": {
+  "abstract" : [
+    {
+      "text" : "Accesses command management for the supplied application, using this client’s bot credentials.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationCommands"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord29DiscordApplicationCommandRESTV",
+      "text" : "DiscordApplicationCommandREST"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/applicationCommands(for:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationCommands(for:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/applicationcommands(for:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/applicationEmoji(_:in:)": {
+  "abstract" : [
+    {
+      "text" : "Fetches a custom emoji owned by the application.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7EmojiIDa",
+      "text" : "EmojiID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/applicationEmoji(_:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationEmoji(_:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/applicationemoji(_:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/applicationEmojis(in:)": {
+  "abstract" : [
+    {
+      "text" : "Lists the custom emojis owned by the application.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationEmojis"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/applicationEmojis(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationEmojis(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/applicationemojis(in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/bulkDeleteMessages(_:in:auditLogReason:)": {
+  "abstract" : [
+    {
+      "text" : "Deletes 2…100 distinct messages in a guild channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bulkDeleteMessages"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "auditLogReason"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/bulkDeleteMessages(_:in:auditLogReason:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "bulkDeleteMessages(_:in:auditLogReason:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/bulkdeletemessages(_:in:auditlogreason:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/channel(_:)": {
+  "abstract" : [
+    {
+      "text" : "Fetches a channel by ID.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channel"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordChannelV",
+      "text" : "DiscordChannel"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/channel(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "channel(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/channel(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/createApplicationEmoji(named:image:in:)": {
+  "abstract" : [
+    {
+      "text" : "Uploads a custom emoji that only the owning application may use.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createApplicationEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "named"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "image"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordEmojiImageV",
+      "text" : "DiscordEmojiImage"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createApplicationEmoji(named:image:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createApplicationEmoji(named:image:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/createapplicationemoji(named:image:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/createGuildEmoji(named:image:in:roles:auditLogReason:)": {
+  "abstract" : [
+    {
+      "text" : "Uploads a guild emoji. An empty role list permits use without role restrictions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createGuildEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "named"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "image"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordEmojiImageV",
+      "text" : "DiscordEmojiImage"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "roles"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6RoleIDa",
+      "text" : "RoleID"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "auditLogReason"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createGuildEmoji(named:image:in:roles:auditLogReason:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createGuildEmoji(named:image:in:roles:auditLogReason:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/createguildemoji(named:image:in:roles:auditlogreason:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/createMessage(_:in:allowedMentions:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a plain-text message without altering the supplied content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "allowedMentions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordMentionTypeO",
+      "text" : "DiscordMentionType"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordMessageV",
+      "text" : "DiscordMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createMessage(_:in:allowedMentions:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createMessage(_:in:allowedMentions:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/createmessage(_:in:allowedmentions:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/createReaction(_:to:in:)": {
+  "abstract" : [
+    {
+      "text" : "Adds the current bot’s reaction to a message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createReaction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordReactionEmojiO",
+      "text" : "DiscordReactionEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/createReaction(_:to:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createReaction(_:to:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/createreaction(_:to:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/currentUser()": {
+  "abstract" : [
+    {
+      "text" : "Fetches the user authenticated by this client’s bot token.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "currentUser"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord11DiscordUserV",
+      "text" : "DiscordUser"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/currentUser()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "currentUser()",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/currentuser()"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/customMirror": {
+  "abstract" : [
+    {
+      "text" : "Reflection omits all client internals, including credentials.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "customMirror"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6MirrorV",
+      "text" : "Mirror"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/customMirror",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "customMirror",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/custommirror"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/debugDescription": {
+  "abstract" : [
+    {
+      "text" : "A description that does not disclose credentials.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "debugDescription"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/debugDescription",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "debugDescription",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/debugdescription"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/decode(_:method:from:body:)": {
+  "abstract" : [
+    {
+      "text" : "Sends a request and decodes a nonempty JSON response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "decode"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "Response"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordRESTClientC6decode_6method4from4bodyxxm_AA0B10HTTPMethodOAA0B5RouteVAA0B11RequestBodyVSgtYaKSeRzlF8ResponseL_xmfp",
+      "text" : "Response"
+    },
+    {
+      "kind" : "text",
+      "text" : ".Type, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "method"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordHTTPMethodO",
+      "text" : "DiscordHTTPMethod"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord12DiscordRouteV",
+      "text" : "DiscordRoute"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "body"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordRequestBodyV",
+      "text" : "DiscordRequestBody"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordRESTClientC6decode_6method4from4bodyxxm_AA0B10HTTPMethodOAA0B5RouteVAA0B11RequestBodyVSgtYaKSeRzlF8ResponseL_xmfp",
+      "text" : "Response"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/decode(_:method:from:body:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "decode(_:method:from:body:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/decode(_:method:from:body:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteAllReactions(for:from:in:)": {
+  "abstract" : [
+    {
+      "text" : "Removes every reaction for the given emoji. Discord enforces Manage Messages.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteAllReactions"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordReactionEmojiO",
+      "text" : "DiscordReactionEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteAllReactions(for:from:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteAllReactions(for:from:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deleteallreactions(for:from:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteAllReactions(from:in:)": {
+  "abstract" : [
+    {
+      "text" : "Removes every reaction from the message. Discord enforces Manage Messages.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteAllReactions"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteAllReactions(from:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteAllReactions(from:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deleteallreactions(from:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteApplicationEmoji(_:in:)": {
+  "abstract" : [
+    {
+      "text" : "Deletes a custom emoji owned by the application.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteApplicationEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7EmojiIDa",
+      "text" : "EmojiID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteApplicationEmoji(_:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteApplicationEmoji(_:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deleteapplicationemoji(_:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteGuildEmoji(_:in:auditLogReason:)": {
+  "abstract" : [
+    {
+      "text" : "Deletes a guild emoji, optionally recording an audit-log reason.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteGuildEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7EmojiIDa",
+      "text" : "EmojiID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "auditLogReason"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteGuildEmoji(_:in:auditLogReason:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteGuildEmoji(_:in:auditLogReason:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deleteguildemoji(_:in:auditlogreason:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteMessage(_:in:)": {
+  "abstract" : [
+    {
+      "text" : "Deletes one message by ID, accepting Discord’s empty success response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteMessage(_:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteMessage(_:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deletemessage(_:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteOwnReaction(_:from:in:)": {
+  "abstract" : [
+    {
+      "text" : "Removes the current bot’s reaction from a message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteOwnReaction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordReactionEmojiO",
+      "text" : "DiscordReactionEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteOwnReaction(_:from:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteOwnReaction(_:from:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deleteownreaction(_:from:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/deleteUserReaction(_:by:from:in:)": {
+  "abstract" : [
+    {
+      "text" : "Removes the specified user’s reaction. Discord enforces Manage Messages.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteUserReaction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordReactionEmojiO",
+      "text" : "DiscordReactionEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "by"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6UserIDa",
+      "text" : "UserID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/deleteUserReaction(_:by:from:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteUserReaction(_:by:from:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/deleteuserreaction(_:by:from:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/description": {
+  "abstract" : [
+    {
+      "text" : "A description that does not disclose credentials.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "description"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/description",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "description",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/description"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/editMessage(_:in:with:)": {
+  "abstract" : [
+    {
+      "text" : "Edits a message’s text, mention policy, or retained attachments.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "editMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "with"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordMessageEditV",
+      "text" : "DiscordMessageEdit"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordMessageV",
+      "text" : "DiscordMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/editMessage(_:in:with:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "editMessage(_:in:with:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/editmessage(_:in:with:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/guildEmoji(_:in:)": {
+  "abstract" : [
+    {
+      "text" : "Fetches a guild emoji. Discord may withhold creator details depending on permissions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7EmojiIDa",
+      "text" : "EmojiID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/guildEmoji(_:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildEmoji(_:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/guildemoji(_:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/guildEmojis(in:)": {
+  "abstract" : [
+    {
+      "text" : "Lists the custom emojis owned by a guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildEmojis"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/guildEmojis(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildEmojis(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/guildemojis(in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/init(botToken:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a client with a bot token, without the ",
+      "type" : "text"
+    },
+    {
+      "code" : "Bot ",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " prefix.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "botToken"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/init(botToken:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(botToken:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/init(bottoken:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/makeGatewayConnection(intents:)-2rttj": {
+  "abstract" : [
+    {
+      "text" : "Creates a Gateway connection with an explicit raw intent bitmask.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeGatewayConnection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "intents"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord24DiscordGatewayConnectionC",
+      "text" : "DiscordGatewayConnection"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/makeGatewayConnection(intents:)-2rttj",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeGatewayConnection(intents:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/makegatewayconnection(intents:)-2rttj"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/makeGatewayConnection(intents:)-5lk7w": {
+  "abstract" : [
+    {
+      "text" : "Creates an unsharded Gateway connection using this client’s bot token and REST transport.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeGatewayConnection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "intents"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordGatewayIntentsV",
+      "text" : "DiscordGatewayIntents"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord24DiscordGatewayConnectionC",
+      "text" : "DiscordGatewayConnection"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/makeGatewayConnection(intents:)-5lk7w",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeGatewayConnection(intents:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/makegatewayconnection(intents:)-5lk7w"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/message(_:in:)": {
+  "abstract" : [
+    {
+      "text" : "Fetches one message from the given channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "message"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordMessageV",
+      "text" : "DiscordMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/message(_:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "message(_:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/message(_:in:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/messages(in:cursor:limit:)": {
+  "abstract" : [
+    {
+      "text" : "Lists one page of messages, newest first. Discord defaults to 50 messages.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messages"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "cursor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordMessageCursorO",
+      "text" : "DiscordMessageCursor"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "limit"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordMessageV",
+      "text" : "DiscordMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/messages(in:cursor:limit:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "messages(in:cursor:limit:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/messages(in:cursor:limit:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/modifyApplicationEmoji(_:in:name:)": {
+  "abstract" : [
+    {
+      "text" : "Renames an application emoji. Application emojis do not support role restrictions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "modifyApplicationEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7EmojiIDa",
+      "text" : "EmojiID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/modifyApplicationEmoji(_:in:name:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "modifyApplicationEmoji(_:in:name:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/modifyapplicationemoji(_:in:name:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/modifyGuildEmoji(_:in:name:roles:auditLogReason:)": {
+  "abstract" : [
+    {
+      "text" : "Updates a guild emoji. A nil argument omits that field; ",
+      "type" : "text"
+    },
+    {
+      "code" : ".null",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " sends a null role list.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "modifyGuildEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7EmojiIDa",
+      "text" : "EmojiID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "roles"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord22DiscordGuildEmojiRolesO",
+      "text" : "DiscordGuildEmojiRoles"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "auditLogReason"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/modifyGuildEmoji(_:in:name:roles:auditLogReason:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "modifyGuildEmoji(_:in:name:roles:auditLogReason:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/modifyguildemoji(_:in:name:roles:auditlogreason:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/pinMessage(_:in:auditLogReason:)": {
+  "abstract" : [
+    {
+      "text" : "Pins a message. Discord enforces the Pin Messages permission.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pinMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "auditLogReason"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/pinMessage(_:in:auditLogReason:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pinMessage(_:in:auditLogReason:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/pinmessage(_:in:auditlogreason:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/pinnedMessages(in:before:limit:)": {
+  "abstract" : [
+    {
+      "text" : "Lists a page of pins using Discord’s current channel pins endpoint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pinnedMessages"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "before"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord16DiscordPinCursorV",
+      "text" : "DiscordPinCursor"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "limit"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord24DiscordPinnedMessagePageV",
+      "text" : "DiscordPinnedMessagePage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/pinnedMessages(in:before:limit:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pinnedMessages(in:before:limit:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/pinnedmessages(in:before:limit:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/reactionUsers(for:on:in:type:after:limit:)": {
+  "abstract" : [
+    {
+      "text" : "Lists one page of users who reacted with the given emoji and reaction type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reactionUsers"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordReactionEmojiO",
+      "text" : "DiscordReactionEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "on"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "type"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordReactionTypeO",
+      "text" : "DiscordReactionType"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "after"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6UserIDa",
+      "text" : "UserID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "limit"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord11DiscordUserV",
+      "text" : "DiscordUser"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/reactionUsers(for:on:in:type:after:limit:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reactionUsers(for:on:in:type:after:limit:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/reactionusers(for:on:in:type:after:limit:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/send(_:to:body:)": {
+  "abstract" : [
+    {
+      "text" : "Sends an authenticated request and returns the bytes of a successful response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "send"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordHTTPMethodO",
+      "text" : "DiscordHTTPMethod"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord12DiscordRouteV",
+      "text" : "DiscordRoute"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "body"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordRequestBodyV",
+      "text" : "DiscordRequestBody"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10Foundation4DataV",
+      "text" : "Data"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/send(_:to:body:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "send(_:to:body:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/send(_:to:body:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/unpinMessage(_:in:auditLogReason:)": {
+  "abstract" : [
+    {
+      "text" : "Unpins a message. Discord enforces the Pin Messages permission.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unpinMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "auditLogReason"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/unpinMessage(_:in:auditLogReason:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "unpinMessage(_:in:auditLogReason:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/unpinmessage(_:in:auditlogreason:)"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s17CustomReflectableP": {
+  "identifier" : "doc:\/\/Silicord\/s17CustomReflectableP",
+  "title" : "Swift.CustomReflectable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s23CustomStringConvertibleP": {
+  "identifier" : "doc:\/\/Silicord\/s23CustomStringConvertibleP",
+  "title" : "Swift.CustomStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s28CustomDebugStringConvertibleP": {
+  "identifier" : "doc:\/\/Silicord\/s28CustomDebugStringConvertibleP",
+  "title" : "Swift.CustomDebugStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

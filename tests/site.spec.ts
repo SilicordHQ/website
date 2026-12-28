@@ -2,10 +2,11 @@ import { readdirSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const routes = readdirSync('dist', { recursive: true, encoding: 'utf8' })
+const builtRoutes = readdirSync('dist', { recursive: true, encoding: 'utf8' })
   .filter((path) => path === 'index.html' || path.endsWith('/index.html'))
   .map((path) => '/' + path.slice(0, -'index.html'.length))
   .sort();
+const routes = builtRoutes.filter((path) => !/^\/reference\/v\d+\.\d+\.\d+\//.test(path));
 
 test('built pages and internal anchor links resolve', async ({ page }) => {
   expect(routes).toContain('/');
@@ -27,8 +28,8 @@ test('built pages and internal anchor links resolve', async ({ page }) => {
       const { origin: targetOrigin, pathname, hash } = new URL(href);
       if (targetOrigin !== origin) continue;
       const label = `${source} links to ${pathname}${hash}`;
+      expect(builtRoutes, label).toContain(pathname);
       const ids = idsByPath.get(pathname);
-      expect(ids, label).toBeDefined();
       if (hash) expect(ids, label).toContain(decodeURIComponent(hash.slice(1)));
     }
   }

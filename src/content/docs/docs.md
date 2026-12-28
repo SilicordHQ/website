@@ -19,6 +19,6 @@ These docs cover Silicord [v0.3.0](/project/releases/). Silicord is pre-1.0; che
 
 ## API reference and project information
 
-- [API reference](/reference/) links to tagged source and DocC articles. Generated symbol pages are not published here.
+- [API reference](/reference/) links to the generated Swift DocC reference and tagged source.
 - [Versions and changelog](/project/releases/) and [release verification](/project/verification/) describe what shipped and how it was tested.
 - [Contributing](/project/contributing/) directs documentation and framework changes to the right repositories.

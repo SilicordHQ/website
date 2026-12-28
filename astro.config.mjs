@@ -1,9 +1,10 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import doccArtifacts from './scripts/docc-artifacts.mjs';
 
 export default defineConfig({
   output: 'static',
-  trailingSlash: 'always',
+  trailingSlash: 'ignore',
   integrations: [
     starlight({
       title: 'Silicord',
@@ -55,5 +56,6 @@ export default defineConfig({
         },
       ],
     }),
+    doccArtifacts(),
   ],
 });

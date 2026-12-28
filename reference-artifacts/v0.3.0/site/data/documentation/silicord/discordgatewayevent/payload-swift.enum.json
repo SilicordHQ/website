@@ -1,0 +1,880 @@
+{
+  "abstract" : [
+    {
+      "text" : "The decoded body, or an explicit indication that it was not decoded.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord19DiscordGatewayEventV7PayloadO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Payload"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Payload"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayEvent.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/Gateway\/DiscordGatewayEvent.swift#L9"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordGatewayEvent.Payload"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Payload"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Silicord can add typed cases in minor releases. Update exhaustive switches",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "when upgrading, or include a ",
+              "type" : "text"
+            },
+            {
+              "code" : "default",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " for dispatches you do not handle.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/channelPinsUpdate(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/guildEmojisUpdate(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/interactionCreate(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/malformed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageCreate(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageDelete(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageDeleteBulk(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionAdd(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionRemove(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionRemoveAll(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionRemoveEmoji(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageUpdate(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/ready(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/resumed(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/unknown(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent": {
+  "abstract" : [
+    {
+      "text" : "A Discord Gateway dispatch and its position in this connection’s local event stream.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayEvent"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayEvent"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The decoded body, or an explicit indication that it was not decoded.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Payload"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Payload"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/channelPinsUpdate(_:)": {
+  "abstract" : [
+    {
+      "text" : "A channel’s pins changed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channelPinsUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord31DiscordGatewayChannelPinsUpdateV",
+      "text" : "DiscordGatewayChannelPinsUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/channelPinsUpdate(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.channelPinsUpdate(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/channelpinsupdate(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/guildEmojisUpdate(_:)": {
+  "abstract" : [
+    {
+      "text" : "A guild’s emoji list changed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildEmojisUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord31DiscordGatewayGuildEmojisUpdateV",
+      "text" : "DiscordGatewayGuildEmojisUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/guildEmojisUpdate(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.guildEmojisUpdate(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/guildemojisupdate(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/interactionCreate(_:)": {
+  "abstract" : [
+    {
+      "text" : "A token-free observation of an interaction, including unsupported or malformed variants.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "interactionCreate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord29DiscordInteractionObservationO",
+      "text" : "DiscordInteractionObservation"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/interactionCreate(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.interactionCreate(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/interactioncreate(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/malformed": {
+  "abstract" : [
+    {
+      "text" : "The dispatch was received in sequence, but its supported body did not decode.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "malformed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/malformed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.malformed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/malformed"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageCreate(_:)": {
+  "abstract" : [
+    {
+      "text" : "A message was created.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageCreate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordGatewayMessageCreateV",
+      "text" : "DiscordGatewayMessageCreate"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageCreate(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageCreate(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagecreate(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageDelete(_:)": {
+  "abstract" : [
+    {
+      "text" : "A message was deleted.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageDelete"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordGatewayMessageDeleteV",
+      "text" : "DiscordGatewayMessageDelete"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageDelete(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageDelete(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagedelete(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageDeleteBulk(_:)": {
+  "abstract" : [
+    {
+      "text" : "Messages were deleted in bulk.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageDeleteBulk"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord31DiscordGatewayMessageDeleteBulkV",
+      "text" : "DiscordGatewayMessageDeleteBulk"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageDeleteBulk(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageDeleteBulk(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagedeletebulk(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageReactionAdd(_:)": {
+  "abstract" : [
+    {
+      "text" : "A user added a reaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageReactionAdd"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord32DiscordGatewayMessageReactionAddV",
+      "text" : "DiscordGatewayMessageReactionAdd"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionAdd(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageReactionAdd(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagereactionadd(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageReactionRemove(_:)": {
+  "abstract" : [
+    {
+      "text" : "A user’s reaction was removed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageReactionRemove"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord35DiscordGatewayMessageReactionRemoveV",
+      "text" : "DiscordGatewayMessageReactionRemove"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionRemove(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageReactionRemove(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagereactionremove(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageReactionRemoveAll(_:)": {
+  "abstract" : [
+    {
+      "text" : "All reactions were removed from a message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageReactionRemoveAll"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord38DiscordGatewayMessageReactionRemoveAllV",
+      "text" : "DiscordGatewayMessageReactionRemoveAll"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionRemoveAll(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageReactionRemoveAll(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagereactionremoveall(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageReactionRemoveEmoji(_:)": {
+  "abstract" : [
+    {
+      "text" : "All reactions using a specific emoji were removed from a message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageReactionRemoveEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord40DiscordGatewayMessageReactionRemoveEmojiV",
+      "text" : "DiscordGatewayMessageReactionRemoveEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageReactionRemoveEmoji(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageReactionRemoveEmoji(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messagereactionremoveemoji(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/messageUpdate(_:)": {
+  "abstract" : [
+    {
+      "text" : "Discord supplied a partial message update.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordGatewayMessageUpdateV",
+      "text" : "DiscordGatewayMessageUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/messageUpdate(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.messageUpdate(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/messageupdate(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/ready(_:)": {
+  "abstract" : [
+    {
+      "text" : "A fresh Identify established a session.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ready"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayReadyV",
+      "text" : "DiscordGatewayReady"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/ready(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.ready(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/ready(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/resumed(_:)": {
+  "abstract" : [
+    {
+      "text" : "Replay completed for an existing session.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resumed"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordGatewayResumedV",
+      "text" : "DiscordGatewayResumed"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/resumed(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.resumed(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/resumed(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayEvent/Payload-swift.enum/unknown(_:)": {
+  "abstract" : [
+    {
+      "text" : "An unsupported event. Nil means its JSON exceeded the 64 KiB retention limit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unknown"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord28DiscordGatewayUnknownPayloadV",
+      "text" : "DiscordGatewayUnknownPayload"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayEvent\/Payload-swift.enum\/unknown(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayEvent.Payload.unknown(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayevent\/payload-swift.enum\/unknown(_:)"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

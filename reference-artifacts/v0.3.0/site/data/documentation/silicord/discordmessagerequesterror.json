@@ -1,0 +1,597 @@
+{
+  "abstract" : [
+    {
+      "text" : "A local validation failure for a message operation.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord26DiscordMessageRequestErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordMessageRequestError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordMessageRequestError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordMessageRequests.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3\/Sources\/Silicord\/REST\/DiscordMessageRequests.swift#L95"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordMessageRequestError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordMessageRequestError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/SH",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Message-operations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCursor",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEditField",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinnedMessagePage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinCursor"
+      ],
+      "title" : "Message operations"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/duplicateMessageIDs",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidAuditLogReason",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidBulkDeleteCount",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidMessageLimit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidPinLimit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/messageTooOld"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordmessagerequesterror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SH": {
+  "identifier" : "doc:\/\/Silicord\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageCursor": {
+  "abstract" : [
+    {
+      "text" : "A single position in a channel’s message history.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCursor"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCursor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCursor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageCursor",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagecursor"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEdit": {
+  "abstract" : [
+    {
+      "text" : "A JSON message edit for text and existing attachments.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEditField": {
+  "abstract" : [
+    {
+      "text" : "The three wire states of an optional, nullable message edit field.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEditField"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEditField",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEditField"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageEditField",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageeditfield"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessagePin": {
+  "abstract" : [
+    {
+      "text" : "A pinned message and its pin timestamp.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessagePin"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessagePin"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessagePin",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagepin"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError": {
+  "abstract" : [
+    {
+      "text" : "A local validation failure for a message operation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError/duplicateMessageIDs": {
+  "abstract" : [
+    {
+      "text" : "A bulk deletion must not repeat any message ID.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicateMessageIDs"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/duplicateMessageIDs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError.duplicateMessageIDs",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror\/duplicatemessageids"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError/invalidAuditLogReason": {
+  "abstract" : [
+    {
+      "text" : "An audit-log reason must contain 1…512 characters before URL encoding.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidAuditLogReason"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidAuditLogReason",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError.invalidAuditLogReason",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror\/invalidauditlogreason"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError/invalidBulkDeleteCount": {
+  "abstract" : [
+    {
+      "text" : "A bulk deletion must contain 2…100 message IDs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidBulkDeleteCount"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidBulkDeleteCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError.invalidBulkDeleteCount",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror\/invalidbulkdeletecount"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError/invalidMessageLimit": {
+  "abstract" : [
+    {
+      "text" : "A message page limit must be in 1…100.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidMessageLimit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidMessageLimit",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError.invalidMessageLimit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror\/invalidmessagelimit"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError/invalidPinLimit": {
+  "abstract" : [
+    {
+      "text" : "A pin page limit must be in 1…50.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidPinLimit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/invalidPinLimit",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError.invalidPinLimit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror\/invalidpinlimit"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError/messageTooOld": {
+  "abstract" : [
+    {
+      "text" : "A message was created more than two weeks before the local time.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageTooOld"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError\/messageTooOld",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError.messageTooOld",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror\/messagetooold"
+},
+"doc://Silicord/documentation/Silicord/DiscordPinCursor": {
+  "abstract" : [
+    {
+      "text" : "An ISO 8601 pin timestamp used to request the next page of channel pins.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinCursor"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinCursor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinCursor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPinCursor",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpincursor"
+},
+"doc://Silicord/documentation/Silicord/DiscordPinnedMessagePage": {
+  "abstract" : [
+    {
+      "text" : "One page of pins returned by Discord’s channel pins endpoint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinnedMessagePage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinnedMessagePage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinnedMessagePage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPinnedMessagePage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpinnedmessagepage"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

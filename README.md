@@ -23,11 +23,11 @@ npm run verify
 npm audit
 ```
 
-Verification runs Astro type checking, a production build, and Chromium checks for internal links, responsive layout, code wrapping, navigation, keyboard search, and both themes. Automated accessibility checks do not establish full compliance. See the [dependency audit](docs/dependency-audit.md) for the remaining findings. Use `du -sh dist dist/pagefind dist/_astro` to inspect output.
+Verification runs Astro type checking, a production build, and Chromium checks for internal links, responsive layout, code wrapping, navigation, keyboard search, both Starlight themes, and direct DocC URLs. Automated accessibility checks do not establish full compliance. See the [dependency audit](docs/dependency-audit.md) for the remaining findings. Use `du -sh dist dist/pagefind dist/_astro` to inspect output.
 
 ## Site structure
 
-`src/content/docs/` contains the homepage, documentation landing, and Markdown guides. The sidebar separates getting started, fundamentals, guides, API reference, and project information. Guide order is explicit; add new guide entries in `astro.config.mjs` without changing existing routes. Project pages are generated from their directory. `/reference/` is the stable entry point for API reference material. See [the DocC decision](docs/docc-integration.md) for the proposed generated reference layout.
+`src/content/docs/` contains the homepage, documentation landing, and Markdown guides. The sidebar separates getting started, fundamentals, guides, API reference, and project information. Guide order is explicit; add new guide entries in `astro.config.mjs` without changing existing routes. Project pages are generated from their directory. `/reference/` is the stable entry point for API reference material. See [Swift DocC integration](docs/docc-integration.md) for the versioned artifact, regeneration steps, and production preview.
 
 Starlight provides navigation, Pagefind search, theme switching, and syntax-highlighted code blocks. The site uses system fonts and no analytics, runtime backend, or framework credentials.
 
