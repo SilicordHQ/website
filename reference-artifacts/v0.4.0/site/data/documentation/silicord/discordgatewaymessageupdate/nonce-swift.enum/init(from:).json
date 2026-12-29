@@ -1,0 +1,297 @@
+{
+  "abstract" : [
+    {
+      "text" : "Decodes either documented representation without converting between them.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate\/Nonce-swift.enum"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate\/Nonce-swift.enum\/init(from:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord27DiscordGatewayMessageUpdateV5NonceO4fromAEs7Decoder_p_tKcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "from"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "any"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s7DecoderP",
+        "text" : "Decoder"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayMessageEvents.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Gateway\/DiscordGatewayMessageEvents.swift#L45"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(from:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "from"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "decoder"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "any"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s7DecoderP",
+              "text" : "Decoder"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewaymessageupdate\/nonce-swift.enum\/init(from:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageUpdate": {
+  "abstract" : [
+    {
+      "text" : "A partial MESSAGE_UPDATE dispatch. Only the message and channel IDs are required.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageUpdate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageUpdate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessageupdate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageUpdate/Nonce-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The nonce Discord supplied to correlate the message with a send request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Nonce"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate\/Nonce-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Nonce"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageUpdate.Nonce",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessageupdate\/nonce-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageUpdate/Nonce-swift.enum/init(from:)": {
+  "abstract" : [
+    {
+      "text" : "Decodes either documented representation without converting between them.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate\/Nonce-swift.enum\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessageupdate\/nonce-swift.enum\/init(from:)"
+}
+}
+}

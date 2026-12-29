@@ -1,0 +1,292 @@
+{
+  "abstract" : [
+    {
+      "text" : "A Discord webhook identifier.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/WebhookID"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord9WebhookIDa",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "typealias"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "WebhookID"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "WebhookID"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "Snowflake.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Snowflake.swift#L150"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Type Alias",
+    "symbolKind" : "typealias",
+    "title" : "WebhookID"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "typealias"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "WebhookID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord9SnowflakeV",
+              "text" : "Snowflake"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO",
+              "text" : "SnowflakeKind"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/Webhook",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO7WebhookO",
+              "text" : "Webhook"
+            },
+            {
+              "kind" : "text",
+              "text" : ">"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/webhookid"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/Snowflake": {
+  "abstract" : [
+    {
+      "text" : "An unsigned 64-bit Discord identifier scoped to a resource kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Snowflake",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflake"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind": {
+  "abstract" : [
+    {
+      "text" : "Type markers that distinguish Discord resource identifiers at compile time.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind/Webhook": {
+  "abstract" : [
+    {
+      "text" : "The kind of a webhook identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Webhook"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/Webhook",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Webhook"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind.Webhook",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind\/webhook"
+},
+"doc://Silicord/documentation/Silicord/WebhookID": {
+  "abstract" : [
+    {
+      "text" : "A Discord webhook identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WebhookID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/WebhookID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WebhookID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WebhookID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/webhookid"
+}
+}
+}

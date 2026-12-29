@@ -1,0 +1,368 @@
+{
+  "abstract" : [
+    {
+      "text" : "Fetches the vanity invite code and its use count. Requires Manage Guild.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/guildVanityURL(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "Silicord",
+    "externalID" : "s:8Silicord17DiscordRESTClientC14guildVanityURLyAA0b5GuildeF0VAA9SnowflakeVyAA0H4KindO0G0OGYaKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "guildVanityURL"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord7GuildIDa",
+        "text" : "GuildID"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "async"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : " -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord21DiscordGuildVanityURLV",
+        "text" : "DiscordGuildVanityURL"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGuildEndpoints.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordGuildEndpoints.swift#L79"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "guildVanityURL(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "guildVanityURL"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "id"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/GuildID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord7GuildIDa",
+              "text" : "GuildID"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "async"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : " -> "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildVanityURL",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord21DiscordGuildVanityURLV",
+              "text" : "DiscordGuildVanityURL"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordrestclient\/guildvanityurl(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildVanityURL": {
+  "abstract" : [
+    {
+      "text" : "The guild’s vanity invite code and use count, not a complete invite.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildVanityURL"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildVanityURL",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildVanityURL"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildVanityURL",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildvanityurl"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient": {
+  "abstract" : [
+    {
+      "text" : "An authenticated, rate-limited client for the Discord v10 HTTP API.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRESTClient"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRESTClient"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordRESTClient",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTClient/guildVanityURL(_:)": {
+  "abstract" : [
+    {
+      "text" : "Fetches the vanity invite code and its use count. Requires Manage Guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildVanityURL"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordGuildVanityURLV",
+      "text" : "DiscordGuildVanityURL"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTClient\/guildVanityURL(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildVanityURL(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrestclient\/guildvanityurl(_:)"
+},
+"doc://Silicord/documentation/Silicord/GuildID": {
+  "abstract" : [
+    {
+      "text" : "A Discord guild identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GuildID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/GuildID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GuildID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GuildID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/guildid"
+}
+}
+}

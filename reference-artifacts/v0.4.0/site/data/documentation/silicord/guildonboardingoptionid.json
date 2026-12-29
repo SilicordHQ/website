@@ -1,0 +1,292 @@
+{
+  "abstract" : [
+    {
+      "text" : "A Discord guild onboarding option identifier.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/GuildOnboardingOptionID"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord23GuildOnboardingOptionIDa",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "typealias"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "GuildOnboardingOptionID"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "GuildOnboardingOptionID"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "Snowflake.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Snowflake.swift#L135"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Type Alias",
+    "symbolKind" : "typealias",
+    "title" : "GuildOnboardingOptionID"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "typealias"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "GuildOnboardingOptionID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord9SnowflakeV",
+              "text" : "Snowflake"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO",
+              "text" : "SnowflakeKind"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/GuildOnboardingOption",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO21GuildOnboardingOptionO",
+              "text" : "GuildOnboardingOption"
+            },
+            {
+              "kind" : "text",
+              "text" : ">"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/guildonboardingoptionid"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/GuildOnboardingOptionID": {
+  "abstract" : [
+    {
+      "text" : "A Discord guild onboarding option identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GuildOnboardingOptionID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/GuildOnboardingOptionID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GuildOnboardingOptionID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GuildOnboardingOptionID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/guildonboardingoptionid"
+},
+"doc://Silicord/documentation/Silicord/Snowflake": {
+  "abstract" : [
+    {
+      "text" : "An unsigned 64-bit Discord identifier scoped to a resource kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Snowflake",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflake"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind": {
+  "abstract" : [
+    {
+      "text" : "Type markers that distinguish Discord resource identifiers at compile time.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind/GuildOnboardingOption": {
+  "abstract" : [
+    {
+      "text" : "The kind of a guild onboarding option identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GuildOnboardingOption"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/GuildOnboardingOption",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GuildOnboardingOption"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind.GuildOnboardingOption",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind\/guildonboardingoption"
+}
+}
+}

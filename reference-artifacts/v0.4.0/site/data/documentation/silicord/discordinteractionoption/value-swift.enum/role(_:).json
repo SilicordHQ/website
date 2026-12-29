@@ -1,0 +1,288 @@
+{
+  "abstract" : [
+    {
+      "text" : "A role ID, whether or not Discord resolved it.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption\/Value-swift.enum"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption\/Value-swift.enum\/role(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord24DiscordInteractionOptionV5ValueO4roleyAeA9SnowflakeVyAA0G4KindO4RoleOGcAEmF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "case"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "role"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord6RoleIDa",
+        "text" : "RoleID"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionOption.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Interactions\/DiscordInteractionOption.swift#L24"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Case",
+    "symbolKind" : "case",
+    "title" : "DiscordInteractionOption.Value.role(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "case"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "role"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/RoleID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord6RoleIDa",
+              "text" : "RoleID"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractionoption\/value-swift.enum\/role(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionOption": {
+  "abstract" : [
+    {
+      "text" : "An argument or selected branch sent with a command or autocomplete interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionOption"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionOption"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionOption",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionoption"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionOption/Value-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The wire value interpreted according to the option’s declared type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Value"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption\/Value-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Value"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionOption.Value",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionoption\/value-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionOption/Value-swift.enum/role(_:)": {
+  "abstract" : [
+    {
+      "text" : "A role ID, whether or not Discord resolved it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6RoleIDa",
+      "text" : "RoleID"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption\/Value-swift.enum\/role(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionOption.Value.role(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionoption\/value-swift.enum\/role(_:)"
+},
+"doc://Silicord/documentation/Silicord/RoleID": {
+  "abstract" : [
+    {
+      "text" : "A Discord role identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RoleID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/RoleID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RoleID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RoleID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/roleid"
+}
+}
+}

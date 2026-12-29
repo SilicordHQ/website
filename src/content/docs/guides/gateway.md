@@ -3,7 +3,7 @@ title: Gateway
 description: Select intents, observe typed Discord events, and handle loss and shutdown.
 ---
 
-Silicord v0.3.0 connects to Discord Gateway v10 through one unsharded WebSocket using uncompressed JSON. It does not support session persistence, compression, ETF, sharding, or voice. For ownership differences between `withEvents`, `start()`, and `withInteractions`, see [Core concepts](/concepts/#choose-one-gateway-owner).
+Silicord v0.4.0 connects to Discord Gateway v10 through one unsharded WebSocket using uncompressed JSON. It does not support session persistence, compression, ETF, sharding, or voice. For ownership differences between `withEvents`, `start()`, and `withInteractions`, see [Core concepts](/concepts/#choose-one-gateway-owner).
 
 ## Select intents
 
@@ -14,6 +14,8 @@ Silicord v0.3.0 connects to Discord Gateway v10 through one unsharded WebSocket 
 | Guild or direct message create, update, and delete | `.guildMessages` or `.directMessages` |
 | Guild or direct reaction changes | `.guildMessageReactions` or `.directMessageReactions` |
 | Channel pin updates | `.guilds` in guild channels; `.directMessages` in direct messages |
+| Guild, channel, role, and thread lifecycle and thread sync | `.guilds` |
+| Guild member lifecycle and other users’ thread membership changes | Privileged `.guildMembers`; also request `.guilds` for thread events |
 | Guild emoji updates | `.guildExpressions` |
 | Message content outside Discord's exceptions | `.messageContent` in addition to the relevant event intent; the privileged intent must be configured and approved if required |
 
@@ -61,6 +63,22 @@ func observeMessages(token: String, channel: ChannelID) async throws {
 ```
 
 See [the partial edit example](/guides/examples/#observe-a-partial-message-edit) to inspect an update without treating it as a full message. Other typed message dispatches are `.messageUpdate`, `.messageDelete`, and `.messageDeleteBulk`. A reaction can produce `.messageReactionAdd`, `.messageReactionRemove`, `.messageReactionRemoveAll`, or `.messageReactionRemoveEmoji`. Add and remove payloads preserve the numeric reaction type and, when present, burst metadata. A reaction emoji is not necessarily a full custom emoji resource: Unicode has no ID and a custom emoji name can be missing.
+
+## Guild resource dispatches
+
+v0.4.0 adds these 18 cases to `DiscordGatewayEvent.Payload`:
+
+| Resource | Cases |
+| --- | --- |
+| Guild | `.guildCreate`, `.guildUpdate`, `.guildDelete` |
+| Channel | `.channelCreate`, `.channelUpdate`, `.channelDelete` |
+| Role | `.guildRoleCreate`, `.guildRoleUpdate`, `.guildRoleDelete` |
+| Guild member | `.guildMemberAdd`, `.guildMemberUpdate`, `.guildMemberRemove` |
+| Thread | `.threadCreate`, `.threadUpdate`, `.threadDelete`, `.threadListSync`, `.threadMemberUpdate`, `.threadMembersUpdate` |
+
+Update exhaustive switches and move these event names out of `.unknown` handlers. Configure and obtain approval for Guild Members when required before requesting it. Discord can send the bot's own guild member update without that intent. Without it, thread membership changes reported by `.threadMembersUpdate` are limited to the bot.
+
+`.guildCreate` can indicate either availability or a temporary outage. Check `.guildDelete`'s disposition to distinguish unavailable from removed. A guild snapshot can omit collections, nested resources can lack a guild ID, and a member or channel update can carry only partial data. Do not replace previously known collections with an empty array just because they were omitted. In `.threadListSync`, omitted channel IDs mean guild-wide scope; supplied IDs limit which parent channels the sync covers. Thread member counts and lists must not be treated as a complete guild roster. Silicord does not cache resources or automatically request missing member data. Use [REST](/guides/guild-resources/) to reconcile accessible state when needed.
 
 ## Partial and unknown payloads
 

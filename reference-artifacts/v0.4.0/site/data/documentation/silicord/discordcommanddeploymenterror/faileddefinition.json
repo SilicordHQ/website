@@ -1,0 +1,241 @@
+{
+  "abstract" : [
+    {
+      "text" : "The command whose upsert or returned record failed validation.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandDeploymentError"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandDeploymentError\/failedDefinition"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord29DiscordCommandDeploymentErrorV16failedDefinitionAA0b11ApplicationcG0Vvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "failedDefinition"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord35DiscordApplicationCommandDefinitionV",
+        "text" : "DiscordApplicationCommandDefinition"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordCommandRouter.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Commands\/DiscordCommandRouter.swift#L132"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "failedDefinition"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "failedDefinition"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord35DiscordApplicationCommandDefinitionV",
+              "text" : "DiscordApplicationCommandDefinition"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordcommanddeploymenterror\/faileddefinition"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition": {
+  "abstract" : [
+    {
+      "text" : "A complete definition for a slash command or a context menu command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandDefinition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandDeploymentError": {
+  "abstract" : [
+    {
+      "text" : "An explicit deploy stopped at an unsuccessful upsert or unusable REST response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandDeploymentError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandDeploymentError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandDeploymentError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandDeploymentError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommanddeploymenterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandDeploymentError/failedDefinition": {
+  "abstract" : [
+    {
+      "text" : "The command whose upsert or returned record failed validation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "failedDefinition"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord35DiscordApplicationCommandDefinitionV",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandDeploymentError\/failedDefinition",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "failedDefinition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommanddeploymenterror\/faileddefinition"
+}
+}
+}

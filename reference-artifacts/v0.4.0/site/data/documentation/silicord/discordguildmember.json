@@ -1,0 +1,663 @@
+{
+  "abstract" : [
+    {
+      "text" : "A member with a user and role IDs, as returned by guild member REST endpoints and member add dispatches.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord18DiscordGuildMemberV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGuildMember"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGuildMember"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGuildMember.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordGuildMember.swift#L5"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordGuildMember"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGuildMember"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Guild-members-and-roles",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPartialGuildMember",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberRequestError",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleSettings",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleColors",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRolePositionEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleRequestError"
+      ],
+      "title" : "Guild members and roles"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/profile",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/roles",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/user"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordguildmember"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMember": {
+  "abstract" : [
+    {
+      "text" : "A member with a user and role IDs, as returned by guild member REST endpoints and member add dispatches.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmember"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMember/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmember\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMember/profile": {
+  "abstract" : [
+    {
+      "text" : "The supplied guild profile, including nickname, avatar, and membership state.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "profile"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord25DiscordPartialGuildMembera",
+      "text" : "DiscordPartialGuildMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/profile",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "profile",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmember\/profile"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMember/roles": {
+  "abstract" : [
+    {
+      "text" : "The assigned role IDs, excluding the implicit @everyone role.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "roles"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6RoleIDa",
+      "text" : "RoleID"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/roles",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "roles",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmember\/roles"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMember/user": {
+  "abstract" : [
+    {
+      "text" : "The account this member represents.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "user"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord11DiscordUserV",
+      "text" : "DiscordUser"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember\/user",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "user",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmember\/user"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberEdit": {
+  "abstract" : [
+    {
+      "text" : "A partial update to a guild member. Leave fields omitted to avoid changing them.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMemberEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags": {
+  "abstract" : [
+    {
+      "text" : "Guild member flag bits. Unknown bits are preserved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMemberFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberRequestError": {
+  "abstract" : [
+    {
+      "text" : "Local validation failures for guild member requests.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMemberRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberrequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRoleColors": {
+  "abstract" : [
+    {
+      "text" : "RGB settings for a solid, gradient, or holographic role color.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleColors"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleColors",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleColors"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRoleColors",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolecolors"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRolePositionEdit": {
+  "abstract" : [
+    {
+      "text" : "A position change in a guild role reorder request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRolePositionEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRolePositionEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRolePositionEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRolePositionEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolepositionedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRoleRequestError": {
+  "abstract" : [
+    {
+      "text" : "Local validation failures for guild role settings.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRoleRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolerequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRoleSettings": {
+  "abstract" : [
+    {
+      "text" : "The settings shared by guild role creation and editing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleSettings"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleSettings",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleSettings"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRoleSettings",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolesettings"
+},
+"doc://Silicord/documentation/Silicord/DiscordPartialGuildMember": {
+  "abstract" : [
+    {
+      "text" : "A guild member profile that may omit the embedded user, roles, or other fields.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPartialGuildMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPartialGuildMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPartialGuildMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPartialGuildMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpartialguildmember"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

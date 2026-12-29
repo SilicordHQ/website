@@ -1,9 +1,19 @@
 ---
 title: Performance and verification
-description: Interpret Silicord v0.3.0 fixture benchmarks, resource observations, and release checks.
+description: Interpret Silicord release checks, scoped live coverage, and historical fixture measurements.
 sidebar:
   order: 2
 ---
+
+## v0.4.0 release evidence
+
+The [pinned qualification and release record](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#v040-qualification-mission-028) reports warnings-as-errors builds, offline correctness and sanitizer runs, and an independent consumer. Qualification ran on arm64 macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. The macOS 26.6 deployment floor was checked at build time, not on a 26.6 runtime.
+
+The [dedicated-guild probe](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#dedicated-live-verification) exercised selected guild, channel, role, member, public thread, and forum operations. It matched 24 identity-scoped dispatches in one uninterrupted session and confirmed removal of the resources it created. This is not coverage of every typed endpoint or event. Private archives, other-user thread membership changes, guild updates and removal, forced reconnects, induced rate limits, and interaction execution were not exercised live in that mission.
+
+[Fixture measurements](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#comparative-performance) show higher decoding and buffering costs for typed resource events than for the old unknown-event path, especially with large snapshots and mixed resource and interaction traffic. They are not production throughput or latency guarantees.
+
+## Historical v0.3.0 evidence
 
 These results come from the [tagged v0.3.0 verification record](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#v030-verification). The website does not rerun framework benchmarks or live tests. The measurements describe the tested fixture workloads, not Discord network throughput or production latency.
 

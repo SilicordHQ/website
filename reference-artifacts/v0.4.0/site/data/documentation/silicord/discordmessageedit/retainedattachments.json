@@ -1,0 +1,331 @@
+{
+  "abstract" : [
+    {
+      "text" : "The complete list of attachment IDs to retain. Omit to leave attachments",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "unchanged; send an empty array to explicitly remove them all.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit\/retainedAttachments"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord18DiscordMessageEditV19retainedAttachmentsAA0bcD5FieldOySayAA9SnowflakeVyAA0H4KindO10AttachmentOGGGvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "retainedAttachments"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord23DiscordMessageEditFieldO",
+        "text" : "DiscordMessageEditField"
+      },
+      {
+        "kind" : "text",
+        "text" : "<["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord12AttachmentIDa",
+        "text" : "AttachmentID"
+      },
+      {
+        "kind" : "text",
+        "text" : "]>"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordMessageRequests.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordMessageRequests.swift#L52"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "retainedAttachments"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "retainedAttachments"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEditField",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord23DiscordMessageEditFieldO",
+              "text" : "DiscordMessageEditField"
+            },
+            {
+              "kind" : "text",
+              "text" : "<["
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/AttachmentID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord12AttachmentIDa",
+              "text" : "AttachmentID"
+            },
+            {
+              "kind" : "text",
+              "text" : "]>"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordmessageedit\/retainedattachments"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/AttachmentID": {
+  "abstract" : [
+    {
+      "text" : "A Discord attachment identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AttachmentID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/AttachmentID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AttachmentID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AttachmentID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/attachmentid"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEdit": {
+  "abstract" : [
+    {
+      "text" : "A JSON message edit for text and existing attachments.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEdit/retainedAttachments": {
+  "abstract" : [
+    {
+      "text" : "The complete list of attachment IDs to retain. Omit to leave attachments",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "unchanged; send an empty array to explicitly remove them all.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "retainedAttachments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordMessageEditFieldO",
+      "text" : "DiscordMessageEditField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord12AttachmentIDa",
+      "text" : "AttachmentID"
+    },
+    {
+      "kind" : "text",
+      "text" : "]>"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit\/retainedAttachments",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "retainedAttachments",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageedit\/retainedattachments"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEditField": {
+  "abstract" : [
+    {
+      "text" : "The three wire states of an optional, nullable message edit field.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEditField"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEditField",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEditField"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageEditField",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageeditfield"
+}
+}
+}

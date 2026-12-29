@@ -1,0 +1,1397 @@
+{
+  "abstract" : [
+    {
+      "text" : "Discord’s numeric channel type, including values unknown to Silicord.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord18DiscordChannelTypeV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordChannelType"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordChannelType"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordChannel.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordChannel.swift#L4"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordChannelType"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordChannelType"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SE",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/SH",
+        "doc:\/\/Silicord\/SY",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Channel-resources-and-settings",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelFlags",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildChannel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelVoiceSettings",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelForumSettings",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordForumTag",
+        "doc:\/\/Silicord\/documentation\/Silicord\/ForumTagID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordDefaultReaction",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadChannel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadMetadata",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadMember",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordStandaloneThreadKind",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordForumPostCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordForumPost"
+      ],
+      "title" : "Channel resources and settings"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/rawValue"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/announcementThread",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/directMessage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/groupDirectMessage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildAnnouncement",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildCategory",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildDirectory",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildForum",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildMedia",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildStageVoice",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildText",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildVoice",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/privateThread",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/publicThread"
+      ],
+      "title" : "Type Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordchanneltype"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SE": {
+  "identifier" : "doc:\/\/Silicord\/SE",
+  "title" : "Swift.Encodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SH": {
+  "identifier" : "doc:\/\/Silicord\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SY": {
+  "identifier" : "doc:\/\/Silicord\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannel": {
+  "abstract" : [
+    {
+      "text" : "A Discord channel with shared identifiers and details selected by its numeric type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannel"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchannel"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelFlags": {
+  "abstract" : [
+    {
+      "text" : "Channel flags. Unknown bits are preserved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannelFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchannelflags"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelForumSettings": {
+  "abstract" : [
+    {
+      "text" : "Settings reported for a forum or media channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelForumSettings"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelForumSettings",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelForumSettings"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannelForumSettings",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchannelforumsettings"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType": {
+  "abstract" : [
+    {
+      "text" : "Discord’s numeric channel type, including values unknown to Silicord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannelType",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/announcementThread": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "announcementThread"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/announcementThread",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "announcementThread",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/announcementthread"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/directMessage": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "directMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/directMessage",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "directMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/directmessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/groupDirectMessage": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "groupDirectMessage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/groupDirectMessage",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "groupDirectMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/groupdirectmessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildAnnouncement": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildAnnouncement"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildAnnouncement",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildAnnouncement",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildannouncement"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildCategory": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildCategory"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildCategory",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildCategory",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildcategory"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildDirectory": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildDirectory"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildDirectory",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildDirectory",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guilddirectory"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildForum": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildForum"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildForum",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildForum",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildforum"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildMedia": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildMedia"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildMedia",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildMedia",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildmedia"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildStageVoice": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildStageVoice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildStageVoice",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildStageVoice",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildstagevoice"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildText",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildtext"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/guildVoice": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildVoice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/guildVoice",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildVoice",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/guildvoice"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/init(rawvalue:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/privateThread": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "privateThread"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/privateThread",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "privateThread",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/privatethread"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/publicThread": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "publicThread"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordChannelTypeV",
+      "text" : "DiscordChannelType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/publicThread",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "publicThread",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/publicthread"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelType/rawValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelType\/rawValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneltype\/rawvalue"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelVoiceSettings": {
+  "abstract" : [
+    {
+      "text" : "Settings reported for a voice or stage channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelVoiceSettings"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelVoiceSettings",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelVoiceSettings"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannelVoiceSettings",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchannelvoicesettings"
+},
+"doc://Silicord/documentation/Silicord/DiscordDefaultReaction": {
+  "abstract" : [
+    {
+      "text" : "The default reaction for posts in a forum or media channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordDefaultReaction"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordDefaultReaction",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordDefaultReaction"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordDefaultReaction",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discorddefaultreaction"
+},
+"doc://Silicord/documentation/Silicord/DiscordForumPost": {
+  "abstract" : [
+    {
+      "text" : "The created forum or media thread and its first message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordForumPost"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordForumPost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordForumPost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordForumPost",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordforumpost"
+},
+"doc://Silicord/documentation/Silicord/DiscordForumPostCreate": {
+  "abstract" : [
+    {
+      "text" : "A forum or media post and its plain-text initial message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordForumPostCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordForumPostCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordForumPostCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordForumPostCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordforumpostcreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordForumTag": {
+  "abstract" : [
+    {
+      "text" : "A tag returned for a forum or media channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordForumTag"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordForumTag",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordForumTag"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordForumTag",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordforumtag"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildChannel": {
+  "abstract" : [
+    {
+      "text" : "Data reported for a non-thread guild channel, including categories.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildChannel"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildChannel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildChannel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildChannel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildchannel"
+},
+"doc://Silicord/documentation/Silicord/DiscordStandaloneThreadKind": {
+  "abstract" : [
+    {
+      "text" : "The type to create when a thread has no source message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordStandaloneThreadKind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordStandaloneThreadKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordStandaloneThreadKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordStandaloneThreadKind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordstandalonethreadkind"
+},
+"doc://Silicord/documentation/Silicord/DiscordThreadChannel": {
+  "abstract" : [
+    {
+      "text" : "Data reported for announcement, public, and private threads.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadChannel"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadChannel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadChannel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordThreadChannel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordthreadchannel"
+},
+"doc://Silicord/documentation/Silicord/DiscordThreadCreate": {
+  "abstract" : [
+    {
+      "text" : "Creation settings shared by message threads, standalone threads, and posts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordThreadCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordthreadcreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordThreadMember": {
+  "abstract" : [
+    {
+      "text" : "A thread membership from a channel, thread listing, member endpoint, or Gateway dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordThreadMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordthreadmember"
+},
+"doc://Silicord/documentation/Silicord/DiscordThreadMetadata": {
+  "abstract" : [
+    {
+      "text" : "Archive and invitation settings reported in a thread payload.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadMetadata"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordThreadMetadata",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordThreadMetadata"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordThreadMetadata",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordthreadmetadata"
+},
+"doc://Silicord/documentation/Silicord/ForumTagID": {
+  "abstract" : [
+    {
+      "text" : "A tag identifier in a Discord forum or media channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ForumTagID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/ForumTagID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ForumTagID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ForumTagID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/forumtagid"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

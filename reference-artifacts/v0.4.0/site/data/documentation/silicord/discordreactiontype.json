@@ -1,0 +1,492 @@
+{
+  "abstract" : [
+    {
+      "text" : "The reaction kind to list. Discord defaults to normal reactions.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord19DiscordReactionTypeO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordReactionType"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordReactionType"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordEmoji.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordEmoji.swift#L28"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordReactionType"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordReactionType"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/SH",
+        "doc:\/\/Silicord\/SY",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Reactions-and-emojis",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCustomEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildEmojiRoles",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError"
+      ],
+      "title" : "Reactions and emojis"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType\/burst",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType\/normal"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordreactiontype"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SH": {
+  "identifier" : "doc:\/\/Silicord\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SY": {
+  "identifier" : "doc:\/\/Silicord\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordCustomEmoji": {
+  "abstract" : [
+    {
+      "text" : "A custom emoji owned by a guild or application.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCustomEmoji",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCustomEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcustomemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage": {
+  "abstract" : [
+    {
+      "text" : "Encoded file data for a custom emoji upload.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiImage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiImage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiRequestError": {
+  "abstract" : [
+    {
+      "text" : "Local validation failures for emoji and reaction requests.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmojiRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojirequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildEmojiRoles": {
+  "abstract" : [
+    {
+      "text" : "A change to the roles allowed to use a guild emoji.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildEmojiRoles"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildEmojiRoles",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildEmojiRoles"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildEmojiRoles",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildemojiroles"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionEmoji": {
+  "abstract" : [
+    {
+      "text" : "An emoji to use in a message reaction route.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionEmoji",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionEmoji"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordReactionEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactionemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionType": {
+  "abstract" : [
+    {
+      "text" : "The reaction kind to list. Discord defaults to normal reactions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordReactionType",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactiontype"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionType/burst": {
+  "abstract" : [
+    {
+      "text" : "A burst (super) reaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "burst"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType\/burst",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordReactionType.burst",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactiontype\/burst"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionType/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactiontype\/init(rawvalue:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionType/normal": {
+  "abstract" : [
+    {
+      "text" : "An ordinary reaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "normal"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType\/normal",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordReactionType.normal",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactiontype\/normal"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

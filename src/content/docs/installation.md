@@ -1,9 +1,9 @@
 ---
 title: Installation
-description: Set up a SwiftPM executable that depends on Silicord v0.3.0.
+description: Set up a SwiftPM executable that depends on Silicord v0.4.0.
 ---
 
-Silicord v0.3.0 requires an Apple Silicon Mac (arm64), macOS 26.6 or later, and an Xcode toolchain with Swift 6.4 or later. Use a native arm64 shell, not an Intel toolchain running under Rosetta.
+Silicord [v0.4.0](https://github.com/itssuross/silicord/releases/tag/v0.4.0) requires an Apple Silicon Mac (arm64), macOS 26.6 or later, and an Xcode toolchain with Swift 6.4 or later. Use a native arm64 shell, not an Intel toolchain running under Rosetta.
 
 ```sh
 uname -m
@@ -26,7 +26,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/itssuross/silicord.git",
-            exact: "0.3.0"
+            exact: "0.4.0"
         )
     ],
     targets: [

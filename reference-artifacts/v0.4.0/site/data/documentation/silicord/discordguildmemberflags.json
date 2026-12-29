@@ -1,0 +1,1155 @@
+{
+  "abstract" : [
+    {
+      "text" : "Guild member flag bits. Unknown bits are preserved.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord23DiscordGuildMemberFlagsV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGuildMemberFlags"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGuildMemberFlags"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGuildMember.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordGuildMember.swift#L27"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordGuildMemberFlags"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGuildMemberFlags"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SE",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s25ExpressibleByArrayLiteralP",
+        "doc:\/\/Silicord\/s9OptionSetP",
+        "doc:\/\/Silicord\/SY",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP",
+        "doc:\/\/Silicord\/s10SetAlgebraP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Guild-members-and-roles",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPartialGuildMember",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberRequestError",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleSettings",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleColors",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRolePositionEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleRequestError"
+      ],
+      "title" : "Guild members and roles"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/init(from:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/rawValue"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/encode(to:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/automodQuarantinedGuildTag",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/automodQuarantinedUsername",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/bypassesVerification",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/completedHomeActions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/completedOnboarding",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/didRejoin",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/dmSettingsUpsellAcknowledged",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/isGuest",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/startedHomeActions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/startedOnboarding"
+      ],
+      "title" : "Type Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordguildmemberflags"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SE": {
+  "identifier" : "doc:\/\/Silicord\/SE",
+  "title" : "Swift.Encodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SY": {
+  "identifier" : "doc:\/\/Silicord\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMember": {
+  "abstract" : [
+    {
+      "text" : "A member with a user and role IDs, as returned by guild member REST endpoints and member add dispatches.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmember"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberEdit": {
+  "abstract" : [
+    {
+      "text" : "A partial update to a guild member. Leave fields omitted to avoid changing them.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMemberEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags": {
+  "abstract" : [
+    {
+      "text" : "Guild member flag bits. Unknown bits are preserved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMemberFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/automodQuarantinedGuildTag": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "automodQuarantinedGuildTag"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/automodQuarantinedGuildTag",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "automodQuarantinedGuildTag",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/automodquarantinedguildtag"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/automodQuarantinedUsername": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "automodQuarantinedUsername"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/automodQuarantinedUsername",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "automodQuarantinedUsername",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/automodquarantinedusername"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/bypassesVerification": {
+  "abstract" : [
+    {
+      "text" : "Exempts a member from guild verification requirements. Currently the only editable flag.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bypassesVerification"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/bypassesVerification",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "bypassesVerification",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/bypassesverification"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/completedHomeActions": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "completedHomeActions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/completedHomeActions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "completedHomeActions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/completedhomeactions"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/completedOnboarding": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "completedOnboarding"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/completedOnboarding",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "completedOnboarding",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/completedonboarding"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/didRejoin": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "didRejoin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/didRejoin",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "didRejoin",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/didrejoin"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/dmSettingsUpsellAcknowledged": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dmSettingsUpsellAcknowledged"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/dmSettingsUpsellAcknowledged",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "dmSettingsUpsellAcknowledged",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/dmsettingsupsellacknowledged"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/encode(to:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "encode"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7EncoderP",
+      "text" : "Encoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/encode(to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "encode(to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/encode(to:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/init(rawvalue:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/isGuest": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isGuest"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/isGuest",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isGuest",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/isguest"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/rawValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/rawValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/rawvalue"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/startedHomeActions": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "startedHomeActions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/startedHomeActions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "startedHomeActions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/startedhomeactions"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberFlags/startedOnboarding": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "startedOnboarding"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord23DiscordGuildMemberFlagsV",
+      "text" : "DiscordGuildMemberFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberFlags\/startedOnboarding",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "startedOnboarding",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberflags\/startedonboarding"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildMemberRequestError": {
+  "abstract" : [
+    {
+      "text" : "Local validation failures for guild member requests.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildMemberRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildMemberRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildMemberRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildmemberrequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRoleColors": {
+  "abstract" : [
+    {
+      "text" : "RGB settings for a solid, gradient, or holographic role color.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleColors"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleColors",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleColors"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRoleColors",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolecolors"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRolePositionEdit": {
+  "abstract" : [
+    {
+      "text" : "A position change in a guild role reorder request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRolePositionEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRolePositionEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRolePositionEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRolePositionEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolepositionedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRoleRequestError": {
+  "abstract" : [
+    {
+      "text" : "Local validation failures for guild role settings.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRoleRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolerequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildRoleSettings": {
+  "abstract" : [
+    {
+      "text" : "The settings shared by guild role creation and editing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleSettings"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildRoleSettings",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildRoleSettings"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildRoleSettings",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildrolesettings"
+},
+"doc://Silicord/documentation/Silicord/DiscordPartialGuildMember": {
+  "abstract" : [
+    {
+      "text" : "A guild member profile that may omit the embedded user, roles, or other fields.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPartialGuildMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPartialGuildMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPartialGuildMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPartialGuildMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpartialguildmember"
+},
+"doc://Silicord/s10SetAlgebraP": {
+  "identifier" : "doc:\/\/Silicord\/s10SetAlgebraP",
+  "title" : "Swift.SetAlgebra",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s25ExpressibleByArrayLiteralP": {
+  "identifier" : "doc:\/\/Silicord\/s25ExpressibleByArrayLiteralP",
+  "title" : "Swift.ExpressibleByArrayLiteral",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s9OptionSetP": {
+  "identifier" : "doc:\/\/Silicord\/s9OptionSetP",
+  "title" : "Swift.OptionSet",
+  "type" : "unresolvable"
+}
+}
+}

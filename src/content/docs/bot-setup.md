@@ -12,6 +12,8 @@ Use a dedicated test application, guild (Discord server), and ordinary guild tex
 3. Check the bot role and the test channel's overrides. Give the bot **View Channel** for the read-only example, and also **Send Messages** to run the ping bot. **Read Message History** is not needed by the ping example, which listens for new messages. Do not grant Administrator. Slash commands also require the invoking member to be allowed to use application commands in the channel. See [Discord permissions](https://docs.discord.com/developers/topics/permissions).
 4. For the ping example only, enable **Message Content Intent** on the application's **Bot** page. The executable requests both `.guildMessages` and `.messageContent`. The slash example requests `.guilds` and needs no privileged intent. For slash commands, leave **Interactions Endpoint URL** unset so Discord sends interactions over the [Gateway rather than HTTP](https://docs.discord.com/developers/interactions/receiving-and-responding#receiving-an-interaction).
 
+For resource management, grant only the permissions for the [guild resource operations](/guides/guild-resources/) you use. Listing guild members needs application access to the privileged Guild Members intent even without a Gateway connection.
+
 Intents select event data; they do not grant channel permissions. For details on what each event needs, see the [Gateway guide](/guides/gateway/#select-intents).
 
 ## Set the process environment

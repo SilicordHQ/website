@@ -1,0 +1,1036 @@
+{
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_REACTION_ADD dispatch.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord32DiscordGatewayMessageReactionAddV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayMessageReactionAdd"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayMessageReactionAdd"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayReactionEvents.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Gateway\/DiscordGatewayReactionEvents.swift#L135"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordGatewayMessageReactionAdd"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGatewayMessageReactionAdd"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/s28CustomDebugStringConvertibleP",
+        "doc:\/\/Silicord\/s17CustomReflectableP",
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Reaction-and-emoji-dispatches",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemove",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemoveAll",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemoveEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildEmojisUpdate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayReactionEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayReactionSummary",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMember"
+      ],
+      "title" : "Reaction and emoji dispatches"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/burst",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/burstColors",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/channelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/customMirror",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/debugDescription",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/emoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/guildID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/member",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/messageAuthorID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/messageID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/reactionType",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/type",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/userID"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewaymessagereactionadd"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildEmojisUpdate": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_EMOJIS_UPDATE dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildEmojisUpdate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildEmojisUpdate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildEmojisUpdate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildEmojisUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildemojisupdate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMember": {
+  "abstract" : [
+    {
+      "text" : "A partial guild member profile, as supplied in Gateway and interaction payloads.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMember"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMember",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMember"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMember",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymember"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_REACTION_ADD dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionAdd"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionAdd"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageReactionAdd",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/burst": {
+  "abstract" : [
+    {
+      "text" : "Whether Discord marks the reaction as a burst.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "burst"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/burst",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "burst",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/burst"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/burstColors": {
+  "abstract" : [
+    {
+      "text" : "Colors Discord supplied for the burst animation, in ",
+      "type" : "text"
+    },
+    {
+      "code" : "#rrggbb",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " format.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "burstColors"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/burstColors",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "burstColors",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/burstcolors"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/channelID": {
+  "abstract" : [
+    {
+      "text" : "The message’s channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/channelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "channelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/channelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/customMirror": {
+  "abstract" : [
+    {
+      "text" : "Reflection omits server-provided fields.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "customMirror"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6MirrorV",
+      "text" : "Mirror"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/customMirror",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "customMirror",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/custommirror"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/debugDescription": {
+  "abstract" : [
+    {
+      "text" : "A debug description that omits server-provided fields.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "debugDescription"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/debugDescription",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "debugDescription",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/debugdescription"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/emoji": {
+  "abstract" : [
+    {
+      "text" : "The emoji used.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "emoji"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordGatewayReactionEmojiV",
+      "text" : "DiscordGatewayReactionEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/emoji",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "emoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/emoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/guildID": {
+  "abstract" : [
+    {
+      "text" : "The guild, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/guildID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/guildid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/member": {
+  "abstract" : [
+    {
+      "text" : "The reacting member, when supplied in a guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "member"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordGatewayMemberV",
+      "text" : "DiscordGatewayMember"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/member",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "member",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/member"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/messageAuthorID": {
+  "abstract" : [
+    {
+      "text" : "The message’s author, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageAuthorID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6UserIDa",
+      "text" : "UserID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/messageAuthorID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "messageAuthorID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/messageauthorid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/messageID": {
+  "abstract" : [
+    {
+      "text" : "The message that received the reaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "messageID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/messageID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "messageID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/messageid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/reactionType": {
+  "abstract" : [
+    {
+      "text" : "The reaction type if Silicord recognizes its numeric value.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reactionType"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordReactionTypeO",
+      "text" : "DiscordReactionType"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/reactionType",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reactionType",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/reactiontype"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/type": {
+  "abstract" : [
+    {
+      "text" : "Discord’s numeric reaction type, including unknown values.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "type"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/type",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "type",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/type"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionAdd/userID": {
+  "abstract" : [
+    {
+      "text" : "The user who reacted.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "userID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6UserIDa",
+      "text" : "UserID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionAdd\/userID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "userID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionadd\/userid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionRemove": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_REACTION_REMOVE dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemove"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemove",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemove"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageReactionRemove",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionremove"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionRemoveAll": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_REACTION_REMOVE_ALL dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemoveAll"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemoveAll",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemoveAll"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageReactionRemoveAll",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionremoveall"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageReactionRemoveEmoji": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_REACTION_REMOVE_EMOJI dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemoveEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageReactionRemoveEmoji",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageReactionRemoveEmoji"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageReactionRemoveEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagereactionremoveemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayReactionEmoji": {
+  "abstract" : [
+    {
+      "text" : "Emoji information supplied with reactions, not a complete guild emoji resource.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayReactionEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayReactionEmoji",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayReactionEmoji"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayReactionEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayreactionemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayReactionSummary": {
+  "abstract" : [
+    {
+      "text" : "A message’s aggregate reaction information, when included in a message update.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayReactionSummary"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayReactionSummary",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayReactionSummary"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayReactionSummary",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayreactionsummary"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s17CustomReflectableP": {
+  "identifier" : "doc:\/\/Silicord\/s17CustomReflectableP",
+  "title" : "Swift.CustomReflectable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s28CustomDebugStringConvertibleP": {
+  "identifier" : "doc:\/\/Silicord\/s28CustomDebugStringConvertibleP",
+  "title" : "Swift.CustomDebugStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

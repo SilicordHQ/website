@@ -1,0 +1,430 @@
+{
+  "abstract" : [
+    {
+      "text" : "Image formats supported by Discord’s emoji upload endpoints.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord17DiscordEmojiImageV6FormatO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Format"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Format"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordEmoji.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/REST\/DiscordEmoji.swift#L89"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordEmojiImage.Format"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Format"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/SH",
+        "doc:\/\/Silicord\/SY",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/avif",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/gif",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/jpeg",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/png",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/webp"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordemojiimage\/format-swift.enum"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SH": {
+  "identifier" : "doc:\/\/Silicord\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SY": {
+  "identifier" : "doc:\/\/Silicord\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage": {
+  "abstract" : [
+    {
+      "text" : "Encoded file data for a custom emoji upload.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiImage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiImage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "Image formats supported by Discord’s emoji upload endpoints.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Format"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Format"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage.Format",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum/avif": {
+  "abstract" : [
+    {
+      "text" : "AVIF (image\/avif).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "avif"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/avif",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage.Format.avif",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum\/avif"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum/gif": {
+  "abstract" : [
+    {
+      "text" : "GIF (image\/gif).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "gif"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/gif",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage.Format.gif",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum\/gif"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum\/init(rawvalue:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum/jpeg": {
+  "abstract" : [
+    {
+      "text" : "JPEG (image\/jpeg).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "jpeg"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/jpeg",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage.Format.jpeg",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum\/jpeg"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum/png": {
+  "abstract" : [
+    {
+      "text" : "PNG (image\/png).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "png"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/png",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage.Format.png",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum\/png"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage/Format-swift.enum/webp": {
+  "abstract" : [
+    {
+      "text" : "WebP (image\/webp).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "webp"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage\/Format-swift.enum\/webp",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage.Format.webp",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage\/format-swift.enum\/webp"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

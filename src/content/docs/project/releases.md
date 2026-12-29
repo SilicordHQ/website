@@ -1,11 +1,19 @@
 ---
 title: Versions and changelog
-description: Compare released Silicord versions, upgrade requirements, and v0.3.0 platform and API limits.
+description: Compare released Silicord versions, upgrade requirements, and v0.4.0 platform and API limits.
 sidebar:
   order: 1
 ---
 
-**v0.3.0 is the latest stable release covered here.** The guides and [generated API reference](/reference/) describe that release at [`ac74bcd4`](https://github.com/itssuross/silicord/commit/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3). Silicord is pre-1.0. Pin the SwiftPM dependency and review both migration notes below if upgrading directly from v0.1.0.
+**v0.4.0 is the latest stable release.** The guides and [API reference](/reference/) cover the release at [`51109908`](https://github.com/itssuross/silicord/commit/51109908a048833a21a028fd79ecbb7cf58205e4). Silicord is pre-1.0. Pin the SwiftPM dependency and read the migration notes for each release you skipped.
+
+## v0.4.0: Guild resources and threads
+
+Added typed [guild, channel, member, role, and thread operations](/guides/guild-resources/) and [18 typed Gateway cases](/guides/gateway/#guild-resource-dispatches). The existing channel lookup, numeric type, and shared channel fields remain available.
+
+**Upgrade from v0.3.0:** Update exhaustive switches on `DiscordGatewayEvent.Payload` to handle the 18 cases or add an appropriate default. Move handlers for those dispatch names out of `.unknown`; a recognized but undecodable dispatch is `.malformed`. Do not treat partial or temporarily unavailable resources as complete snapshots or deletions. Check each operation's permissions and intents before changing the bot's grants.
+
+[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.4.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/CHANGELOG.md)
 
 ## v0.3.0: Application commands and interactions
 
@@ -31,7 +39,7 @@ Introduced typed Snowflakes, bot-authenticated REST with message operations and 
 
 ## Support limits
 
-All three releases require Apple Silicon, macOS 26.6 or later, and Swift 6.4 or later. For v0.3.0, check these boundaries against your use case:
+All four releases require Apple Silicon, macOS 26.6 or later, and Swift 6.4 or later. For v0.4.0, check these boundaries against your use case:
 
 - **Gateway:** One unsharded connection using uncompressed JSON. No session persistence, compression, ETF, or voice. The [event buffer is bounded](/guides/gateway/#detect-event-loss), and Resume cannot recover locally dropped events.
 - **REST:** Typed operations cover only a subset of Discord v10. Use [raw routes](/guides/rest/#use-a-raw-route-when-no-typed-helper-exists) for other supported bot REST endpoints as appropriate. Rate-limit state is scoped to a single REST client, not shared across processes.

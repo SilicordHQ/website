@@ -1,0 +1,552 @@
+{
+  "abstract" : [
+    {
+      "text" : "Choices for the option that is currently being autocompleted.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord26DiscordAutocompleteChoicesO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordAutocompleteChoices"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordAutocompleteChoices"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionResponder.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Interactions\/DiscordInteractionResponder.swift#L148"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordAutocompleteChoices"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordAutocompleteChoices"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Interaction-responses",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteResponder",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionVisibility",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseMessage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError"
+      ],
+      "title" : "Interaction responses"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/empty",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/integers(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/numbers(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/strings(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordautocompletechoices"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteChoices": {
+  "abstract" : [
+    {
+      "text" : "Choices for the option that is currently being autocompleted.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteChoices"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteChoices"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteChoices",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompletechoices"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteChoices/empty": {
+  "abstract" : [
+    {
+      "text" : "Acknowledge without suggestions, including for an option whose type is unknown.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "empty"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/empty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteChoices.empty",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompletechoices\/empty"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteChoices/integers(_:)": {
+  "abstract" : [
+    {
+      "text" : "Exact integer suggestions for an integer option.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "integers"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordCommandChoiceV",
+      "text" : "DiscordCommandChoice"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int64V",
+      "text" : "Int64"
+    },
+    {
+      "kind" : "text",
+      "text" : ">])"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/integers(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteChoices.integers(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompletechoices\/integers(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteChoices/numbers(_:)": {
+  "abstract" : [
+    {
+      "text" : "Numeric suggestions for a number option.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "numbers"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordCommandChoiceV",
+      "text" : "DiscordCommandChoice"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ">])"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/numbers(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteChoices.numbers(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompletechoices\/numbers(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteChoices/strings(_:)": {
+  "abstract" : [
+    {
+      "text" : "Suggestions for a string option.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strings"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20DiscordCommandChoiceV",
+      "text" : "DiscordCommandChoice"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">])"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteChoices\/strings(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteChoices.strings(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompletechoices\/strings(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteResponder": {
+  "abstract" : [
+    {
+      "text" : "A choice-only response capability for an autocomplete interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteResponder"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteResponder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteResponder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompleteresponder"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandResponder": {
+  "abstract" : [
+    {
+      "text" : "A response capability for a slash, user, or message command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandResponder"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandResponder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandResponder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandresponder"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseError": {
+  "abstract" : [
+    {
+      "text" : "A response failure that does not include credentials, request URLs, or server text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponseerror"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResponseMessage": {
+  "abstract" : [
+    {
+      "text" : "A message returned by an interaction callback or webhook.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResponseMessage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResponseMessage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionResponseMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresponsemessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionVisibility": {
+  "abstract" : [
+    {
+      "text" : "Visibility requested when sending or deferring an interaction message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionVisibility"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionVisibility",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionVisibility"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionVisibility",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionvisibility"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

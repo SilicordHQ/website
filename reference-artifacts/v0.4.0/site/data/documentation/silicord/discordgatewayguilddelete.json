@@ -1,0 +1,689 @@
+{
+  "abstract" : [
+    {
+      "text" : "A GUILD_DELETE dispatch, not a guild or a record of who initiated removal.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord25DiscordGatewayGuildDeleteV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayGuildDelete"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayGuildDelete"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayGuildEvents.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Gateway\/DiscordGatewayGuildEvents.swift#L184"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordGatewayGuildDelete"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGatewayGuildDelete"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Guild-resource-events",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadDelete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRole",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRoleDelete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberAdd",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberUpdate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberRemove"
+      ],
+      "title" : "Guild resource events"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/disposition-swift.property",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/guildID"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/Disposition-swift.enum"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewayguilddelete"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild": {
+  "abstract" : [
+    {
+      "text" : "Guild data shared by available GUILD_CREATE and GUILD_UPDATE payloads, not a REST snapshot.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuild"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuild"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuild",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildCreate": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_CREATE dispatch, which can be an outage notice instead of guild data.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildcreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildDelete": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_DELETE dispatch, not a guild or a record of who initiated removal.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguilddelete"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildDelete/Disposition-swift.enum": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Disposition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/Disposition-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Disposition"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildDelete.Disposition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguilddelete\/disposition-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildDelete/disposition-swift.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "disposition"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord25DiscordGatewayGuildDeleteV11DispositionO",
+      "text" : "Disposition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/disposition-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "disposition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguilddelete\/disposition-swift.property"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildDelete/guildID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/guildID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguilddelete\/guildid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildDelete/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguilddelete\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildMemberAdd": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_MEMBER_ADD dispatch. Discord can also send it for an existing member.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberAdd"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberAdd",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberAdd"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildMemberAdd",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildmemberadd"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildMemberRemove": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_MEMBER_REMOVE dispatch. It supplies a user, not the former member profile.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberRemove"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberRemove",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberRemove"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildMemberRemove",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildmemberremove"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildMemberUpdate": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_MEMBER_UPDATE dispatch. Optional profile data is not a REST snapshot.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberUpdate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberUpdate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberUpdate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildMemberUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildmemberupdate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildRole": {
+  "abstract" : [
+    {
+      "text" : "The guild and role supplied by GUILD_ROLE_CREATE or GUILD_ROLE_UPDATE.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRole"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRole",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRole"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildRole",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildrole"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildRoleDelete": {
+  "abstract" : [
+    {
+      "text" : "The identifiers supplied by GUILD_ROLE_DELETE.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRoleDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRoleDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRoleDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildRoleDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildroledelete"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayThreadCreate": {
+  "abstract" : [
+    {
+      "text" : "A THREAD_CREATE dispatch, also sent when the bot is added to an existing thread.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayThreadCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaythreadcreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayThreadDelete": {
+  "abstract" : [
+    {
+      "text" : "A THREAD_DELETE dispatch, containing only identifiers and the numeric channel type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayThreadDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaythreaddelete"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

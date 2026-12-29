@@ -1,0 +1,484 @@
+{
+  "abstract" : [
+    {
+      "text" : "A role, user, channel, scope-wide constant, or future type.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord36DiscordApplicationCommandPermissionsV8OverrideV6TargetO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Target"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Target"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandPermissions.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Commands\/DiscordApplicationCommandPermissions.swift#L14"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordApplicationCommandPermissions.Override.Target"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Target"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/allChannels",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/channel(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/role(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/unknown(type:id:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/user(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions": {
+  "abstract" : [
+    {
+      "text" : "Command permission overrides returned for an application in a guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override": {
+  "abstract" : [
+    {
+      "text" : "A Discord permission override for a role, user, or channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Override"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Override"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override/Target": {
+  "abstract" : [
+    {
+      "text" : "A role, user, channel, scope-wide constant, or future type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Target"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Target"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override.Target",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override/Target/allChannels": {
+  "abstract" : [
+    {
+      "text" : "Discord represents all channels with the guild ID minus one.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allChannels"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/allChannels",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override.Target.allChannels",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target\/allchannels"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override/Target/channel(_:)": {
+  "abstract" : [
+    {
+      "text" : "A specific channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channel"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/channel(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override.Target.channel(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target\/channel(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override/Target/role(_:)": {
+  "abstract" : [
+    {
+      "text" : "The guild’s everyone role is represented by the guild ID.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6RoleIDa",
+      "text" : "RoleID"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/role(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override.Target.role(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target\/role(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override/Target/unknown(type:id:)": {
+  "abstract" : [
+    {
+      "text" : "An unrecognized target type and the raw ID.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unknown"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "type"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/unknown(type:id:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override.Target.unknown(type:id:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target\/unknown(type:id:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Override/Target/user(_:)": {
+  "abstract" : [
+    {
+      "text" : "A specific user.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "user"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6UserIDa",
+      "text" : "UserID"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Override\/Target\/user(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Override.Target.user(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/override\/target\/user(_:)"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

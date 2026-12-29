@@ -3,7 +3,7 @@ title: Interaction responses
 description: Reply, defer, and handle autocomplete under Discord deadlines and Silicord's bounded execution model.
 ---
 
-This page assumes you have [registered commands and bound their IDs](/guides/interactions/#bind-and-run-commands). In v0.3.0, execution is Gateway-only. It supports slash, user, and message command responses and slash autocomplete, not component or modal responses.
+This page assumes you have [registered commands and bound their IDs](/guides/interactions/#bind-and-run-commands). In v0.4.0, execution is Gateway-only. It supports slash, user, and message command responses and slash autocomplete, not component or modal responses.
 
 ## Acknowledge before doing slow work
 

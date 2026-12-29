@@ -1,0 +1,73 @@
+# DiscordHTTPMethod
+
+Silicord v0.4.0 · [release source](https://github.com/itssuross/silicord/tree/51109908a048833a21a028fd79ecbb7cf58205e4) · [Swift DocC](/reference/v0.4.0/documentation/silicord/)
+
+[API catalog](/reference/v0.4.0/markdown/index.md) · [Type in DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/)
+
+## DiscordHTTPMethod
+
+```swift
+enum DiscordHTTPMethod
+```
+
+An HTTP method used by the Discord REST API.
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/) · [Source](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST/DiscordRoute.swift#L4)
+
+## DiscordHTTPMethod.delete
+
+```swift
+case delete
+```
+
+Removes a resource.
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/delete/) · [Source](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST/DiscordRoute.swift#L14)
+
+## DiscordHTTPMethod.get
+
+```swift
+case get
+```
+
+Retrieves a resource.
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/get/) · [Source](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST/DiscordRoute.swift#L6)
+
+## DiscordHTTPMethod.init(rawValue:)
+
+```swift
+init?(rawValue: String)
+```
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/init%28rawvalue%3A%29/)
+
+## DiscordHTTPMethod.patch
+
+```swift
+case patch
+```
+
+Partially updates a resource.
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/patch/) · [Source](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST/DiscordRoute.swift#L12)
+
+## DiscordHTTPMethod.post
+
+```swift
+case post
+```
+
+Submits data or creates a resource.
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/post/) · [Source](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST/DiscordRoute.swift#L8)
+
+## DiscordHTTPMethod.put
+
+```swift
+case put
+```
+
+Replaces or adds a resource at a known URL.
+
+[DocC](/reference/v0.4.0/documentation/silicord/discordhttpmethod/put/) · [Source](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST/DiscordRoute.swift#L10)

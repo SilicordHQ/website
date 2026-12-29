@@ -1,6 +1,6 @@
 ---
 title: Commands and interactions
-description: Define and register commands, bind registered IDs, and run Gateway handlers in Silicord v0.3.0.
+description: Define and register commands, bind registered IDs, and run Gateway handlers in Silicord v0.4.0.
 ---
 
 Application commands have two separate lifecycles: registration makes a command available in Discord, and a running interaction handler responds when someone invokes it. Start with the [tagged slash bot](/guides/examples/#slash-commands) if you want to try both lifecycles before building your own routing.

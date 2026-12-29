@@ -1,16 +1,21 @@
 ---
 title: API reference
-description: Browse the generated Silicord v0.3.0 Swift API reference.
+description: Browse versioned Swift DocC, Markdown references, and release source for Silicord.
 ---
 
-- [Silicord v0.3.0 API reference](/reference/v0.3.0/documentation/silicord/)
+Choose the version installed in your project:
 
-The reference was generated from the [v0.3.0 release commit](https://github.com/itssuross/silicord/commit/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3). Source links point to that revision. Swift DocC has its own symbol navigator and requires JavaScript. Use this site's search for the guides and the DocC navigator to browse symbols.
+| Release | Reference | Source |
+| --- | --- | --- |
+| v0.4.0 (latest stable) | [Swift DocC](/reference/v0.4.0/documentation/silicord/) · [Markdown](/reference/v0.4.0/markdown/index.md) | [Release commit](https://github.com/itssuross/silicord/commit/51109908a048833a21a028fd79ecbb7cf58205e4) |
+| v0.3.0 | [Silicord v0.3.0 API reference](/reference/v0.3.0/documentation/silicord/) | [Release commit](https://github.com/itssuross/silicord/commit/ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3) |
 
-## Related guides and source
+Swift DocC requires JavaScript and has its own symbol navigator. Use this site's search for guides. [Documentation for coding agents](/reference-agents/) explains the plain-text discovery files and includes copyable project instructions.
 
-- **Bot client:** [DiscordClient.swift](https://github.com/itssuross/silicord/blob/v0.3.0/Sources/Silicord/DiscordClient.swift) and [Core concepts](/concepts/).
-- **REST and resources:** [REST declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/REST) and the [REST guide](/guides/rest/).
-- **Gateway and event payloads:** [Gateway declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Gateway) and the [Gateway guide](/guides/gateway/).
-- **Command definitions, records, and router:** [Command declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Commands) and the [command management guide](/guides/interactions/).
-- **Execution and responders:** [Interaction declarations](https://github.com/itssuross/silicord/tree/v0.3.0/Sources/Silicord/Interactions) and the [response guide](/guides/interaction-responses/).
+## Find an API area
+
+- **Bot client:** [DiscordClient.swift](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/DiscordClient.swift) and [Core concepts](/concepts/).
+- **REST and resources:** [REST declarations](https://github.com/itssuross/silicord/tree/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/REST), the [REST guide](/guides/rest/), and [guild resources and threads](/guides/guild-resources/).
+- **Gateway and event payloads:** [Gateway declarations](https://github.com/itssuross/silicord/tree/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/Gateway) and the [Gateway guide](/guides/gateway/).
+- **Command definitions, records, and router:** [Command declarations](https://github.com/itssuross/silicord/tree/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/Commands) and the [command management guide](/guides/interactions/).
+- **Execution and responders:** [Interaction declarations](https://github.com/itssuross/silicord/tree/51109908a048833a21a028fd79ecbb7cf58205e4/Sources/Silicord/Interactions) and the [response guide](/guides/interaction-responses/).

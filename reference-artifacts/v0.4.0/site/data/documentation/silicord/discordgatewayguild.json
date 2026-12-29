@@ -1,0 +1,2174 @@
+{
+  "abstract" : [
+    {
+      "text" : "Guild data shared by available GUILD_CREATE and GUILD_UPDATE payloads, not a REST snapshot.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord19DiscordGatewayGuildV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayGuild"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayGuild"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayGuildEvents.swift",
+      "url" : "https:\/\/github.com\/itssuross\/silicord\/blob\/51109908a048833a21a028fd79ecbb7cf58205e4\/Sources\/Silicord\/Gateway\/DiscordGatewayGuildEvents.swift#L6"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordGatewayGuild"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGatewayGuild"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Updates may omit fields. Omitted fields do not describe the current state.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Guild-resource-events",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadDelete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRole",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRoleDelete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberAdd",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberUpdate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberRemove"
+      ],
+      "title" : "Guild resource events"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/afkChannelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/afkTimeout",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/applicationID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/banner",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/defaultMessageNotifications",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/description",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/discoverySplash",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/emojis",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/explicitContentFilter",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/features",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/icon",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/id",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/incidentsData",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxMembers",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxPresences",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxStageVideoChannelUsers",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxVideoChannelUsers",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/mfaLevel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/name",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/nsfwLevel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/ownerID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/preferredLocale",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/premiumProgressBarEnabled",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/premiumSubscriptionCount",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/premiumTier",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/publicUpdatesChannelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/roles",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/rulesChannelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/safetyAlertsChannelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/splash",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/stickers",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/systemChannelFlags",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/systemChannelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/vanityURLCode",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/verificationLevel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/widgetChannelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/widgetEnabled"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewayguild"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild": {
+  "abstract" : [
+    {
+      "text" : "Guild data shared by available GUILD_CREATE and GUILD_UPDATE payloads, not a REST snapshot.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuild"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuild"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuild",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/afkChannelID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "afkChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/afkChannelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "afkChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/afkchannelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/afkTimeout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "afkTimeout"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/afkTimeout",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "afkTimeout",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/afktimeout"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/applicationID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/applicationID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/applicationid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/banner": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "banner"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/banner",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "banner",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/banner"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/defaultMessageNotifications": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "defaultMessageNotifications"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord29DiscordGuildNotificationLevelV",
+      "text" : "DiscordGuildNotificationLevel"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/defaultMessageNotifications",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "defaultMessageNotifications",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/defaultmessagenotifications"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/description": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "description"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/description",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "description",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/description"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/discoverySplash": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "discoverySplash"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/discoverySplash",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "discoverySplash",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/discoverysplash"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/emojis": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "emojis"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCustomEmojiV",
+      "text" : "DiscordCustomEmoji"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/emojis",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "emojis",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/emojis"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/explicitContentFilter": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "explicitContentFilter"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord25DiscordGuildContentFilterV",
+      "text" : "DiscordGuildContentFilter"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/explicitContentFilter",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "explicitContentFilter",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/explicitcontentfilter"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/features": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "features"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGuildFeatureV",
+      "text" : "DiscordGuildFeature"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/features",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "features",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/features"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/icon": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "icon"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/icon",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "icon",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/icon"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/id": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/id",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "id",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/id"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/incidentsData": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "incidentsData"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordGuildIncidentsV",
+      "text" : "DiscordGuildIncidents"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/incidentsData",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "incidentsData",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/incidentsdata"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/maxMembers": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxMembers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxMembers",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxMembers",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/maxmembers"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/maxPresences": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxPresences"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxPresences",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxPresences",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/maxpresences"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/maxStageVideoChannelUsers": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxStageVideoChannelUsers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxStageVideoChannelUsers",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxStageVideoChannelUsers",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/maxstagevideochannelusers"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/maxVideoChannelUsers": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxVideoChannelUsers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/maxVideoChannelUsers",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxVideoChannelUsers",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/maxvideochannelusers"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/mfaLevel": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mfaLevel"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/mfaLevel",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "mfaLevel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/mfalevel"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/name": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/name",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "name",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/name"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/nsfwLevel": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "nsfwLevel"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/nsfwLevel",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "nsfwLevel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/nsfwlevel"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/ownerID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ownerID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6UserIDa",
+      "text" : "UserID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/ownerID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ownerID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/ownerid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/preferredLocale": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "preferredLocale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/preferredLocale",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "preferredLocale",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/preferredlocale"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/premiumProgressBarEnabled": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "premiumProgressBarEnabled"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/premiumProgressBarEnabled",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "premiumProgressBarEnabled",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/premiumprogressbarenabled"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/premiumSubscriptionCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "premiumSubscriptionCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/premiumSubscriptionCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "premiumSubscriptionCount",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/premiumsubscriptioncount"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/premiumTier": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "premiumTier"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/premiumTier",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "premiumTier",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/premiumtier"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/publicUpdatesChannelID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "publicUpdatesChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/publicUpdatesChannelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "publicUpdatesChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/publicupdateschannelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/roles": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "roles"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord11DiscordRoleV",
+      "text" : "DiscordRole"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/roles",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "roles",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/roles"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/rulesChannelID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rulesChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/rulesChannelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rulesChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/ruleschannelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/safetyAlertsChannelID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "safetyAlertsChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/safetyAlertsChannelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "safetyAlertsChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/safetyalertschannelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/splash": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "splash"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/splash",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "splash",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/splash"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/stickers": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "stickers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordStickerV",
+      "text" : "DiscordSticker"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/stickers",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "stickers",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/stickers"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/systemChannelFlags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "systemChannelFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/systemChannelFlags",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "systemChannelFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/systemchannelflags"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/systemChannelID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "systemChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/systemChannelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "systemChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/systemchannelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/vanityURLCode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "vanityURLCode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/vanityURLCode",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "vanityURLCode",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/vanityurlcode"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/verificationLevel": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "verificationLevel"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord29DiscordGuildVerificationLevelV",
+      "text" : "DiscordGuildVerificationLevel"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/verificationLevel",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "verificationLevel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/verificationlevel"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/widgetChannelID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "widgetChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO",
+      "text" : "DiscordGatewayField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/widgetChannelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "widgetChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/widgetchannelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuild/widgetEnabled": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "widgetEnabled"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuild\/widgetEnabled",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "widgetEnabled",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguild\/widgetenabled"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildCreate": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_CREATE dispatch, which can be an outage notice instead of guild data.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildcreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildDelete": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_DELETE dispatch, not a guild or a record of who initiated removal.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguilddelete"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildMemberAdd": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_MEMBER_ADD dispatch. Discord can also send it for an existing member.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberAdd"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberAdd",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberAdd"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildMemberAdd",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildmemberadd"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildMemberRemove": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_MEMBER_REMOVE dispatch. It supplies a user, not the former member profile.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberRemove"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberRemove",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberRemove"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildMemberRemove",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildmemberremove"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildMemberUpdate": {
+  "abstract" : [
+    {
+      "text" : "A GUILD_MEMBER_UPDATE dispatch. Optional profile data is not a REST snapshot.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberUpdate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildMemberUpdate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildMemberUpdate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildMemberUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildmemberupdate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildRole": {
+  "abstract" : [
+    {
+      "text" : "The guild and role supplied by GUILD_ROLE_CREATE or GUILD_ROLE_UPDATE.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRole"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRole",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRole"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildRole",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildrole"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayGuildRoleDelete": {
+  "abstract" : [
+    {
+      "text" : "The identifiers supplied by GUILD_ROLE_DELETE.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRoleDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayGuildRoleDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayGuildRoleDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayGuildRoleDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayguildroledelete"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayThreadCreate": {
+  "abstract" : [
+    {
+      "text" : "A THREAD_CREATE dispatch, also sent when the bot is added to an existing thread.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayThreadCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaythreadcreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayThreadDelete": {
+  "abstract" : [
+    {
+      "text" : "A THREAD_DELETE dispatch, containing only identifiers and the numeric channel type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayThreadDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayThreadDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayThreadDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaythreaddelete"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

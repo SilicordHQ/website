@@ -1,0 +1,959 @@
+# Silicord v0.4.0
+
+Silicord v0.4.0 · [release source](https://github.com/itssuross/silicord/tree/51109908a048833a21a028fd79ecbb7cf58205e4) · [Swift DocC](/reference/v0.4.0/documentation/silicord/)
+
+Consolidated guides and public API catalog. Open a targeted API page for declarations, overloads, and source links.
+
+## Guides
+
+- [Installation](/reference/v0.4.0/markdown/guides/installation.md)
+- [Discord bot setup](/reference/v0.4.0/markdown/guides/bot-setup.md)
+- [Run the example bots](/reference/v0.4.0/markdown/guides/examples.md)
+- [Core concepts](/reference/v0.4.0/markdown/guides/concepts.md)
+- [Architecture](/reference/v0.4.0/markdown/guides/architecture.md)
+- [REST](/reference/v0.4.0/markdown/guides/rest.md)
+- [Guild resources and threads](/reference/v0.4.0/markdown/guides/guild-resources.md)
+- [Gateway](/reference/v0.4.0/markdown/guides/gateway.md)
+- [Commands and interactions](/reference/v0.4.0/markdown/guides/interactions.md)
+- [Interaction responses](/reference/v0.4.0/markdown/guides/interaction-responses.md)
+- [Versions and changelog](/reference/v0.4.0/markdown/guides/releases.md)
+- [Performance and verification](/reference/v0.4.0/markdown/guides/verification.md)
+
+## Public API by type or endpoint group
+
+- [ApplicationCommandID](/reference/v0.4.0/markdown/api/applicationcommandid.md)
+- [ApplicationCommandVersion](/reference/v0.4.0/markdown/api/applicationcommandversion.md)
+- [ApplicationID](/reference/v0.4.0/markdown/api/applicationid.md)
+- [AttachmentID](/reference/v0.4.0/markdown/api/attachmentid.md)
+- [ChannelID](/reference/v0.4.0/markdown/api/channelid.md)
+- [DiscordActiveThreadList](/reference/v0.4.0/markdown/api/discordactivethreadlist.md)
+- [DiscordAPIError](/reference/v0.4.0/markdown/api/discordapierror.md)
+- [DiscordApplicationCommand](/reference/v0.4.0/markdown/api/discordapplicationcommand.md)
+- [DiscordApplicationCommandChoice](/reference/v0.4.0/markdown/api/discordapplicationcommandchoice.md)
+- [DiscordApplicationCommandDefinition](/reference/v0.4.0/markdown/api/discordapplicationcommanddefinition.md)
+- [DiscordApplicationCommandOption](/reference/v0.4.0/markdown/api/discordapplicationcommandoption.md)
+- [DiscordApplicationCommandPatch](/reference/v0.4.0/markdown/api/discordapplicationcommandpatch.md)
+- [DiscordApplicationCommandPermissions](/reference/v0.4.0/markdown/api/discordapplicationcommandpermissions.md)
+- [DiscordApplicationCommandREST](/reference/v0.4.0/markdown/api/discordapplicationcommandrest.md)
+- [DiscordApplicationCommandScope](/reference/v0.4.0/markdown/api/discordapplicationcommandscope.md)
+- [DiscordApplicationCommandValidationError](/reference/v0.4.0/markdown/api/discordapplicationcommandvalidationerror.md)
+- [DiscordArchivedThreadPage](/reference/v0.4.0/markdown/api/discordarchivedthreadpage.md)
+- [DiscordAttachmentFilter](/reference/v0.4.0/markdown/api/discordattachmentfilter.md)
+- [DiscordAutocompleteChoices](/reference/v0.4.0/markdown/api/discordautocompletechoices.md)
+- [DiscordAutocompleteInvocation](/reference/v0.4.0/markdown/api/discordautocompleteinvocation.md)
+- [DiscordAutocompleteResponder](/reference/v0.4.0/markdown/api/discordautocompleteresponder.md)
+- [DiscordChannel](/reference/v0.4.0/markdown/api/discordchannel.md)
+- [DiscordChannelFlags](/reference/v0.4.0/markdown/api/discordchannelflags.md)
+- [DiscordChannelForumSettings](/reference/v0.4.0/markdown/api/discordchannelforumsettings.md)
+- [DiscordChannelOverwriteEdit](/reference/v0.4.0/markdown/api/discordchanneloverwriteedit.md)
+- [DiscordChannelOverwriteTarget](/reference/v0.4.0/markdown/api/discordchanneloverwritetarget.md)
+- [DiscordChannelPermissionOverwrite](/reference/v0.4.0/markdown/api/discordchannelpermissionoverwrite.md)
+- [DiscordChannelRequestError](/reference/v0.4.0/markdown/api/discordchannelrequesterror.md)
+- [DiscordChannelType](/reference/v0.4.0/markdown/api/discordchanneltype.md)
+- [DiscordChannelVoiceSettings](/reference/v0.4.0/markdown/api/discordchannelvoicesettings.md)
+- [DiscordClient](/reference/v0.4.0/markdown/api/discordclient.md)
+- [DiscordCommandAcknowledgment](/reference/v0.4.0/markdown/api/discordcommandacknowledgment.md)
+- [DiscordCommandArgument](/reference/v0.4.0/markdown/api/discordcommandargument.md)
+- [DiscordCommandArguments](/reference/v0.4.0/markdown/api/discordcommandarguments.md)
+- [DiscordCommandBranch](/reference/v0.4.0/markdown/api/discordcommandbranch.md)
+- [DiscordCommandChoice](/reference/v0.4.0/markdown/api/discordcommandchoice.md)
+- [DiscordCommandContext](/reference/v0.4.0/markdown/api/discordcommandcontext.md)
+- [DiscordCommandDeploymentError](/reference/v0.4.0/markdown/api/discordcommanddeploymenterror.md)
+- [DiscordCommandField](/reference/v0.4.0/markdown/api/discordcommandfield.md)
+- [DiscordCommandInstallation](/reference/v0.4.0/markdown/api/discordcommandinstallation.md)
+- [DiscordCommandOptions](/reference/v0.4.0/markdown/api/discordcommandoptions.md)
+- [DiscordCommandRegistration](/reference/v0.4.0/markdown/api/discordcommandregistration.md)
+- [DiscordCommandResponder](/reference/v0.4.0/markdown/api/discordcommandresponder.md)
+- [DiscordCommandRoute](/reference/v0.4.0/markdown/api/discordcommandroute.md)
+- [DiscordCommandRouter](/reference/v0.4.0/markdown/api/discordcommandrouter.md)
+- [DiscordCommandRouterError](/reference/v0.4.0/markdown/api/discordcommandroutererror.md)
+- [DiscordCommandSuggestions](/reference/v0.4.0/markdown/api/discordcommandsuggestions.md)
+- [DiscordCommandText](/reference/v0.4.0/markdown/api/discordcommandtext.md)
+- [DiscordCustomEmoji](/reference/v0.4.0/markdown/api/discordcustomemoji.md)
+- [DiscordDefaultReaction](/reference/v0.4.0/markdown/api/discorddefaultreaction.md)
+- [DiscordDirectMessageChannel](/reference/v0.4.0/markdown/api/discorddirectmessagechannel.md)
+- [DiscordEmojiImage](/reference/v0.4.0/markdown/api/discordemojiimage.md)
+- [DiscordEmojiRequestError](/reference/v0.4.0/markdown/api/discordemojirequesterror.md)
+- [DiscordForumPost](/reference/v0.4.0/markdown/api/discordforumpost.md)
+- [DiscordForumPostCreate](/reference/v0.4.0/markdown/api/discordforumpostcreate.md)
+- [DiscordForumTag](/reference/v0.4.0/markdown/api/discordforumtag.md)
+- [DiscordForumTagEdit](/reference/v0.4.0/markdown/api/discordforumtagedit.md)
+- [DiscordGatewayChannelPinsUpdate](/reference/v0.4.0/markdown/api/discordgatewaychannelpinsupdate.md)
+- [DiscordGatewayConnection](/reference/v0.4.0/markdown/api/discordgatewayconnection.md)
+- [DiscordGatewayError](/reference/v0.4.0/markdown/api/discordgatewayerror.md)
+- [DiscordGatewayEvent](/reference/v0.4.0/markdown/api/discordgatewayevent.md)
+- [DiscordGatewayField](/reference/v0.4.0/markdown/api/discordgatewayfield.md)
+- [DiscordGatewayGuild](/reference/v0.4.0/markdown/api/discordgatewayguild.md)
+- [DiscordGatewayGuildCreate](/reference/v0.4.0/markdown/api/discordgatewayguildcreate.md)
+- [DiscordGatewayGuildDelete](/reference/v0.4.0/markdown/api/discordgatewayguilddelete.md)
+- [DiscordGatewayGuildEmojisUpdate](/reference/v0.4.0/markdown/api/discordgatewayguildemojisupdate.md)
+- [DiscordGatewayGuildMemberAdd](/reference/v0.4.0/markdown/api/discordgatewayguildmemberadd.md)
+- [DiscordGatewayGuildMemberRemove](/reference/v0.4.0/markdown/api/discordgatewayguildmemberremove.md)
+- [DiscordGatewayGuildMemberUpdate](/reference/v0.4.0/markdown/api/discordgatewayguildmemberupdate.md)
+- [DiscordGatewayGuildRole](/reference/v0.4.0/markdown/api/discordgatewayguildrole.md)
+- [DiscordGatewayGuildRoleDelete](/reference/v0.4.0/markdown/api/discordgatewayguildroledelete.md)
+- [DiscordGatewayIntents](/reference/v0.4.0/markdown/api/discordgatewayintents.md)
+- [DiscordGatewayMember](/reference/v0.4.0/markdown/api/discordgatewaymember.md)
+- [DiscordGatewayMessageCreate](/reference/v0.4.0/markdown/api/discordgatewaymessagecreate.md)
+- [DiscordGatewayMessageDelete](/reference/v0.4.0/markdown/api/discordgatewaymessagedelete.md)
+- [DiscordGatewayMessageDeleteBulk](/reference/v0.4.0/markdown/api/discordgatewaymessagedeletebulk.md)
+- [DiscordGatewayMessageReactionAdd](/reference/v0.4.0/markdown/api/discordgatewaymessagereactionadd.md)
+- [DiscordGatewayMessageReactionRemove](/reference/v0.4.0/markdown/api/discordgatewaymessagereactionremove.md)
+- [DiscordGatewayMessageReactionRemoveAll](/reference/v0.4.0/markdown/api/discordgatewaymessagereactionremoveall.md)
+- [DiscordGatewayMessageReactionRemoveEmoji](/reference/v0.4.0/markdown/api/discordgatewaymessagereactionremoveemoji.md)
+- [DiscordGatewayMessageUpdate](/reference/v0.4.0/markdown/api/discordgatewaymessageupdate.md)
+- [DiscordGatewayObject](/reference/v0.4.0/markdown/api/discordgatewayobject.md)
+- [DiscordGatewayReactionEmoji](/reference/v0.4.0/markdown/api/discordgatewayreactionemoji.md)
+- [DiscordGatewayReactionSummary](/reference/v0.4.0/markdown/api/discordgatewayreactionsummary.md)
+- [DiscordGatewayReady](/reference/v0.4.0/markdown/api/discordgatewayready.md)
+- [DiscordGatewayResumed](/reference/v0.4.0/markdown/api/discordgatewayresumed.md)
+- [DiscordGatewayThreadCreate](/reference/v0.4.0/markdown/api/discordgatewaythreadcreate.md)
+- [DiscordGatewayThreadDelete](/reference/v0.4.0/markdown/api/discordgatewaythreaddelete.md)
+- [DiscordGatewayThreadListSync](/reference/v0.4.0/markdown/api/discordgatewaythreadlistsync.md)
+- [DiscordGatewayThreadMembersUpdate](/reference/v0.4.0/markdown/api/discordgatewaythreadmembersupdate.md)
+- [DiscordGatewayThreadMemberUpdate](/reference/v0.4.0/markdown/api/discordgatewaythreadmemberupdate.md)
+- [DiscordGatewayUnknownPayload](/reference/v0.4.0/markdown/api/discordgatewayunknownpayload.md)
+- [DiscordGuild](/reference/v0.4.0/markdown/api/discordguild.md)
+- [DiscordGuildChannel](/reference/v0.4.0/markdown/api/discordguildchannel.md)
+- [DiscordGuildChannelCreate](/reference/v0.4.0/markdown/api/discordguildchannelcreate.md)
+- [DiscordGuildChannelEdit](/reference/v0.4.0/markdown/api/discordguildchanneledit.md)
+- [DiscordGuildChannelPositionEdit](/reference/v0.4.0/markdown/api/discordguildchannelpositionedit.md)
+- [DiscordGuildChannelSettings](/reference/v0.4.0/markdown/api/discordguildchannelsettings.md)
+- [DiscordGuildContentFilter](/reference/v0.4.0/markdown/api/discordguildcontentfilter.md)
+- [DiscordGuildEdit](/reference/v0.4.0/markdown/api/discordguildedit.md)
+- [DiscordGuildEmojiRoles](/reference/v0.4.0/markdown/api/discordguildemojiroles.md)
+- [DiscordGuildFeature](/reference/v0.4.0/markdown/api/discordguildfeature.md)
+- [DiscordGuildField](/reference/v0.4.0/markdown/api/discordguildfield.md)
+- [DiscordGuildImage](/reference/v0.4.0/markdown/api/discordguildimage.md)
+- [DiscordGuildIncidents](/reference/v0.4.0/markdown/api/discordguildincidents.md)
+- [DiscordGuildMember](/reference/v0.4.0/markdown/api/discordguildmember.md)
+- [DiscordGuildMemberEdit](/reference/v0.4.0/markdown/api/discordguildmemberedit.md)
+- [DiscordGuildMemberFlags](/reference/v0.4.0/markdown/api/discordguildmemberflags.md)
+- [DiscordGuildMemberRequestError](/reference/v0.4.0/markdown/api/discordguildmemberrequesterror.md)
+- [DiscordGuildNotificationLevel](/reference/v0.4.0/markdown/api/discordguildnotificationlevel.md)
+- [DiscordGuildOnboarding](/reference/v0.4.0/markdown/api/discordguildonboarding.md)
+- [DiscordGuildPreview](/reference/v0.4.0/markdown/api/discordguildpreview.md)
+- [DiscordGuildRequestError](/reference/v0.4.0/markdown/api/discordguildrequesterror.md)
+- [DiscordGuildRoleColors](/reference/v0.4.0/markdown/api/discordguildrolecolors.md)
+- [DiscordGuildRolePositionEdit](/reference/v0.4.0/markdown/api/discordguildrolepositionedit.md)
+- [DiscordGuildRoleRequestError](/reference/v0.4.0/markdown/api/discordguildrolerequesterror.md)
+- [DiscordGuildRoleSettings](/reference/v0.4.0/markdown/api/discordguildrolesettings.md)
+- [DiscordGuildSystemChannelFlags](/reference/v0.4.0/markdown/api/discordguildsystemchannelflags.md)
+- [DiscordGuildVanityURL](/reference/v0.4.0/markdown/api/discordguildvanityurl.md)
+- [DiscordGuildVerificationLevel](/reference/v0.4.0/markdown/api/discordguildverificationlevel.md)
+- [DiscordGuildWelcomeScreen](/reference/v0.4.0/markdown/api/discordguildwelcomescreen.md)
+- [DiscordGuildWidget](/reference/v0.4.0/markdown/api/discordguildwidget.md)
+- [DiscordGuildWidgetImageStyle](/reference/v0.4.0/markdown/api/discordguildwidgetimagestyle.md)
+- [DiscordGuildWidgetSettings](/reference/v0.4.0/markdown/api/discordguildwidgetsettings.md)
+- [DiscordHTTPMethod](/reference/v0.4.0/markdown/api/discordhttpmethod.md)
+- [DiscordInteractionAttachment](/reference/v0.4.0/markdown/api/discordinteractionattachment.md)
+- [DiscordInteractionChannel](/reference/v0.4.0/markdown/api/discordinteractionchannel.md)
+- [DiscordInteractionConfiguration](/reference/v0.4.0/markdown/api/discordinteractionconfiguration.md)
+- [DiscordInteractionDiagnostic](/reference/v0.4.0/markdown/api/discordinteractiondiagnostic.md)
+- [DiscordInteractionExecutionError](/reference/v0.4.0/markdown/api/discordinteractionexecutionerror.md)
+- [DiscordInteractionHandlers](/reference/v0.4.0/markdown/api/discordinteractionhandlers.md)
+- [DiscordInteractionInstallationOwners](/reference/v0.4.0/markdown/api/discordinteractioninstallationowners.md)
+- [DiscordInteractionMember](/reference/v0.4.0/markdown/api/discordinteractionmember.md)
+- [DiscordInteractionMessage](/reference/v0.4.0/markdown/api/discordinteractionmessage.md)
+- [DiscordInteractionMetadata](/reference/v0.4.0/markdown/api/discordinteractionmetadata.md)
+- [DiscordInteractionObservation](/reference/v0.4.0/markdown/api/discordinteractionobservation.md)
+- [DiscordInteractionOption](/reference/v0.4.0/markdown/api/discordinteractionoption.md)
+- [DiscordInteractionRejection](/reference/v0.4.0/markdown/api/discordinteractionrejection.md)
+- [DiscordInteractionResolvedData](/reference/v0.4.0/markdown/api/discordinteractionresolveddata.md)
+- [DiscordInteractionResponseError](/reference/v0.4.0/markdown/api/discordinteractionresponseerror.md)
+- [DiscordInteractionResponseMessage](/reference/v0.4.0/markdown/api/discordinteractionresponsemessage.md)
+- [DiscordInteractionRole](/reference/v0.4.0/markdown/api/discordinteractionrole.md)
+- [DiscordInteractionSession](/reference/v0.4.0/markdown/api/discordinteractionsession.md)
+- [DiscordInteractionSummary](/reference/v0.4.0/markdown/api/discordinteractionsummary.md)
+- [DiscordInteractionVisibility](/reference/v0.4.0/markdown/api/discordinteractionvisibility.md)
+- [DiscordInvokedCommand](/reference/v0.4.0/markdown/api/discordinvokedcommand.md)
+- [DiscordMentionType](/reference/v0.4.0/markdown/api/discordmentiontype.md)
+- [DiscordMessage](/reference/v0.4.0/markdown/api/discordmessage.md)
+- [DiscordMessageCommandInvocation](/reference/v0.4.0/markdown/api/discordmessagecommandinvocation.md)
+- [DiscordMessageContentError](/reference/v0.4.0/markdown/api/discordmessagecontenterror.md)
+- [DiscordMessageCursor](/reference/v0.4.0/markdown/api/discordmessagecursor.md)
+- [DiscordMessageEdit](/reference/v0.4.0/markdown/api/discordmessageedit.md)
+- [DiscordMessageEditField](/reference/v0.4.0/markdown/api/discordmessageeditfield.md)
+- [DiscordMessagePin](/reference/v0.4.0/markdown/api/discordmessagepin.md)
+- [DiscordMessageRequestError](/reference/v0.4.0/markdown/api/discordmessagerequesterror.md)
+- [DiscordPartialGuild](/reference/v0.4.0/markdown/api/discordpartialguild.md)
+- [DiscordPartialGuildMember](/reference/v0.4.0/markdown/api/discordpartialguildmember.md)
+- [DiscordPermissionBits](/reference/v0.4.0/markdown/api/discordpermissionbits.md)
+- [DiscordPinCursor](/reference/v0.4.0/markdown/api/discordpincursor.md)
+- [DiscordPinnedMessagePage](/reference/v0.4.0/markdown/api/discordpinnedmessagepage.md)
+- [DiscordPreparedCommandRouter](/reference/v0.4.0/markdown/api/discordpreparedcommandrouter.md)
+- [DiscordRateLimitScope](/reference/v0.4.0/markdown/api/discordratelimitscope.md)
+- [DiscordReactionEmoji](/reference/v0.4.0/markdown/api/discordreactionemoji.md)
+- [DiscordReactionType](/reference/v0.4.0/markdown/api/discordreactiontype.md)
+- [DiscordRequestBody](/reference/v0.4.0/markdown/api/discordrequestbody.md)
+- [DiscordRESTClient: DiscordApplicationCommandREST](/reference/v0.4.0/markdown/api/discordrestclient--discord-application-command-rest.md)
+- [DiscordRESTClient: DiscordChannelEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-channel-endpoints.md)
+- [DiscordRESTClient: DiscordEmojiEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-emoji-endpoints.md)
+- [DiscordRESTClient: DiscordGuildEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-guild-endpoints.md)
+- [DiscordRESTClient: DiscordGuildMemberEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-guild-member-endpoints.md)
+- [DiscordRESTClient: DiscordGuildRoleEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-guild-role-endpoints.md)
+- [DiscordRESTClient: DiscordReactionEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-reaction-endpoints.md)
+- [DiscordRESTClient: DiscordRESTEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-rest-endpoints.md)
+- [DiscordRESTClient: DiscordThreadEndpoints](/reference/v0.4.0/markdown/api/discordrestclient--discord-thread-endpoints.md)
+- [DiscordRESTClient](/reference/v0.4.0/markdown/api/discordrestclient.md)
+- [DiscordRESTError](/reference/v0.4.0/markdown/api/discordresterror.md)
+- [DiscordRole](/reference/v0.4.0/markdown/api/discordrole.md)
+- [DiscordRoute](/reference/v0.4.0/markdown/api/discordroute.md)
+- [DiscordSlashCommandInvocation](/reference/v0.4.0/markdown/api/discordslashcommandinvocation.md)
+- [DiscordSlashCommandRoute](/reference/v0.4.0/markdown/api/discordslashcommandroute.md)
+- [DiscordStandaloneThreadKind](/reference/v0.4.0/markdown/api/discordstandalonethreadkind.md)
+- [DiscordSticker](/reference/v0.4.0/markdown/api/discordsticker.md)
+- [DiscordSubcommand](/reference/v0.4.0/markdown/api/discordsubcommand.md)
+- [DiscordThreadArchiveCursor](/reference/v0.4.0/markdown/api/discordthreadarchivecursor.md)
+- [DiscordThreadChannel](/reference/v0.4.0/markdown/api/discordthreadchannel.md)
+- [DiscordThreadCreate](/reference/v0.4.0/markdown/api/discordthreadcreate.md)
+- [DiscordThreadEdit](/reference/v0.4.0/markdown/api/discordthreadedit.md)
+- [DiscordThreadMember](/reference/v0.4.0/markdown/api/discordthreadmember.md)
+- [DiscordThreadMetadata](/reference/v0.4.0/markdown/api/discordthreadmetadata.md)
+- [DiscordThreadRequestError](/reference/v0.4.0/markdown/api/discordthreadrequesterror.md)
+- [DiscordUser](/reference/v0.4.0/markdown/api/discorduser.md)
+- [DiscordUserCommandInvocation](/reference/v0.4.0/markdown/api/discordusercommandinvocation.md)
+- [EmojiID](/reference/v0.4.0/markdown/api/emojiid.md)
+- [ForumTagID](/reference/v0.4.0/markdown/api/forumtagid.md)
+- [GuildID](/reference/v0.4.0/markdown/api/guildid.md)
+- [GuildOnboardingOptionID](/reference/v0.4.0/markdown/api/guildonboardingoptionid.md)
+- [GuildOnboardingPromptID](/reference/v0.4.0/markdown/api/guildonboardingpromptid.md)
+- [InstallationOwnerID](/reference/v0.4.0/markdown/api/installationownerid.md)
+- [IntegrationID](/reference/v0.4.0/markdown/api/integrationid.md)
+- [InteractionID](/reference/v0.4.0/markdown/api/interactionid.md)
+- [MentionableID](/reference/v0.4.0/markdown/api/mentionableid.md)
+- [MessageID](/reference/v0.4.0/markdown/api/messageid.md)
+- [RoleID](/reference/v0.4.0/markdown/api/roleid.md)
+- [RoleSubscriptionListingID](/reference/v0.4.0/markdown/api/rolesubscriptionlistingid.md)
+- [Snowflake](/reference/v0.4.0/markdown/api/snowflake.md)
+- [SnowflakeKind](/reference/v0.4.0/markdown/api/snowflakekind.md)
+- [StickerID](/reference/v0.4.0/markdown/api/stickerid.md)
+- [UserID](/reference/v0.4.0/markdown/api/userid.md)
+- [WebhookID](/reference/v0.4.0/markdown/api/webhookid.md)
+
+## Installation
+
+Silicord [v0.4.0](https://github.com/itssuross/silicord/releases/tag/v0.4.0) requires an Apple Silicon Mac (arm64), macOS 26.6 or later, and an Xcode toolchain with Swift 6.4 or later. Use a native arm64 shell, not an Intel toolchain running under Rosetta.
+
+```sh
+uname -m
+sw_vers -productVersion
+swift --version
+```
+
+### Add Silicord to your package
+
+For a new bot, create a directory with the following `Package.swift` and a Swift source file under `Sources/MyBot/`. For an existing package, set its macOS deployment target to 26.6 or later, add the package dependency, and add the `Silicord` library product to the target that imports it.
+
+```swift title="Package.swift"
+// swift-tools-version: 6.4
+
+import PackageDescription
+
+let package = Package(
+    name: "MyBot",
+    platforms: [.macOS("26.6")],
+    dependencies: [
+        .package(
+            url: "https://github.com/itssuross/silicord.git",
+            exact: "0.4.0"
+        )
+    ],
+    targets: [
+        .executableTarget(
+            name: "MyBot",
+            dependencies: [.product(name: "Silicord", package: "silicord")]
+        )
+    ]
+)
+```
+
+Use the [read-only REST example](/reference/v0.4.0/markdown/guides/rest.md#read-only-example) as an entry point, or add `import Silicord` to your existing target. Run `swift build` from your package root. Resolving the package fetches source from GitHub; compiling does not contact Discord or require a bot token.
+
+### Choose your next step
+
+- [Set up a Discord test application](/reference/v0.4.0/markdown/guides/bot-setup.md) before calling the API.
+- [Run the tagged examples](/reference/v0.4.0/markdown/guides/examples.md) to try a bot without creating your own Swift package. Those executables belong to the framework checkout, not your consumer package.
+
+## Discord bot setup
+
+Use a dedicated test application, guild (Discord server), and ordinary guild text channel. Use the Discord client to send test messages and invoke commands as a user; the program authenticates only as the bot.
+
+### Install the application in the test guild
+
+1. In the [Discord Developer Portal](https://discord.com/developers/applications), create or select the test application. On **General Information**, copy its **Application ID**. This is the ID for command registration, not the bot user's ID.
+2. On **Installation**, configure **Guild Install** with the `bot` and `applications.commands` scopes. Open the install link and add the app to the test guild using an account authorized to install apps there. See [Discord's installation walkthrough](https://docs.discord.com/developers/quick-start/getting-started#installing-your-app).
+3. Check the bot role and the test channel's overrides. Give the bot **View Channel** for the read-only example, and also **Send Messages** to run the ping bot. **Read Message History** is not needed by the ping example, which listens for new messages. Do not grant Administrator. Slash commands also require the invoking member to be allowed to use application commands in the channel. See [Discord permissions](https://docs.discord.com/developers/topics/permissions).
+4. For the ping example only, enable **Message Content Intent** on the application's **Bot** page. The executable requests both `.guildMessages` and `.messageContent`. The slash example requests `.guilds` and needs no privileged intent. For slash commands, leave **Interactions Endpoint URL** unset so Discord sends interactions over the [Gateway rather than HTTP](https://docs.discord.com/developers/interactions/receiving-and-responding#receiving-an-interaction).
+
+For resource management, grant only the permissions for the [guild resource operations](/reference/v0.4.0/markdown/guides/guild-resources.md) you use. Listing guild members needs application access to the privileged Guild Members intent even without a Gateway connection.
+
+Intents select event data; they do not grant channel permissions. For details on what each event needs, see the [Gateway guide](/reference/v0.4.0/markdown/guides/gateway.md#select-intents).
+
+### Set the process environment
+
+In the Discord client, enable Developer Mode to copy the test server and channel IDs. Use the bot token from the application's **Bot** page, not an OAuth client secret, application public key, or user token.
+
+- `DISCORD_BOT_TOKEN`: Raw bot token, without the `Bot ` prefix. Required for both example bots and the read-only REST sample.
+- `DISCORD_TEST_CHANNEL_ID`: Test text channel ID. Required by the ping bot and read-only REST sample.
+- `DISCORD_APPLICATION_ID`: Application ID from General Information. Required by the slash command bot.
+- `DISCORD_TEST_GUILD_ID`: Test server ID. Required by the slash command bot.
+
+Prefer a secret manager that injects the token into the process environment. For an interactive run, this example uses a private macOS zsh session with shell tracing off. The prompt reads the token without echoing it or placing it in the command line.
+
+```zsh
+read -rs 'DISCORD_BOT_TOKEN?Bot token: '
+printf '\n'
+export DISCORD_BOT_TOKEN
+
+export DISCORD_TEST_CHANNEL_ID='<test text channel ID>'
+export DISCORD_APPLICATION_ID='<application ID>'
+export DISCORD_TEST_GUILD_ID='<test server ID>'
+```
+
+Replace the ID placeholders with decimal IDs. Set only the variables needed by the example you are running. Keep the token out of source, shell history, screenshots, logs, and command-line arguments. Run the example in the same shell, then use `unset DISCORD_BOT_TOKEN` when finished. If a token is exposed, rotate it in the Developer Portal.
+
+**SwiftPM does not load `.env` files.** The ping and slash executables read the process environment and do not load a credential file themselves. The framework's separate smoke-test tools are not required here.
+
+Next, [run the ping bot and slash command examples](/reference/v0.4.0/markdown/guides/examples.md).
+
+## Run the example bots
+
+Before running the examples, check the [toolchain requirements](/reference/v0.4.0/markdown/guides/installation.md) and [set up the test application, guild, intents, and environment](/reference/v0.4.0/markdown/guides/bot-setup.md). Run these executables one at a time so they do not compete for the same bot's Gateway connection.
+
+From a development directory, get the published release:
+
+```sh
+git clone --branch v0.4.0 --single-branch \
+  https://github.com/itssuross/silicord.git silicord-v0.4.0
+cd silicord-v0.4.0
+git rev-parse HEAD
+```
+
+The revision should be `51109908a048833a21a028fd79ecbb7cf58205e4`. Run the following commands from this checkout, not the website or a consumer package.
+
+### Ping bot
+
+Start the [tagged ping bot](https://github.com/itssuross/silicord/blob/v0.4.0/Sources/SilicordPingBot/PingBot.swift) with `DISCORD_BOT_TOKEN` and `DISCORD_TEST_CHANNEL_ID` exported:
+
+```sh
+swift run silicord-ping-bot
+```
+
+After the bot connects, type exactly `!ping` in the configured channel in the Discord client. It should reply with `pong`. The executable ignores other channels, other text, and bot or webhook authors. It does not print a readiness banner. Stop it with Ctrl-C before starting another Gateway example.
+
+To see the two sides of that flow in isolation, first [fetch bot and channel information over REST](/reference/v0.4.0/markdown/guides/rest.md#read-only-example), then [observe a typed Gateway event](/reference/v0.4.0/markdown/guides/gateway.md#observe-message-creation).
+
+### Slash commands
+
+With `DISCORD_BOT_TOKEN`, `DISCORD_APPLICATION_ID`, and `DISCORD_TEST_GUILD_ID` exported, deploy the [tagged slash bot's](https://github.com/itssuross/silicord/blob/v0.4.0/Sources/SilicordSlashBot/SlashBot.swift) two commands to your dedicated test guild:
+
+```sh
+swift run silicord-slash-bot --deploy
+```
+
+This is a deliberate write: it upserts the two named guild commands and exits after reporting the number registered. It neither starts a Gateway connection nor bulk-overwrites the guild. Only deploy for a test application and scope where replacing these definitions is intended.
+
+Then start the handlers:
+
+```sh
+swift run silicord-slash-bot --run
+```
+
+This mode lists the guild commands and binds the existing registered IDs before opening the Gateway. It does not deploy anything. Try the following in the test guild:
+
+1. Open `/silicord-fruit` and type `ap` in the `fruit` option. Expect `apple` and `apricot` suggestions. Submit a value to receive an immediate reply visible only to you.
+2. Run `/silicord-later`. It defers an ephemeral response, waits briefly, and edits the original to say `Done.` The client may show a brief loading state.
+
+Stop the process with Ctrl-C. Stopping does not unregister the commands. See [command registration and routing](/reference/v0.4.0/markdown/guides/interactions.md) before adapting this example, and [interaction responses](/reference/v0.4.0/markdown/guides/interaction-responses.md) for autocomplete and deferral code.
+
+### Observe a partial message edit
+
+The [Gateway consumer](/reference/v0.4.0/markdown/guides/gateway.md#observe-message-creation) shows how to open and cancel an event loop. Add this helper to that Swift target to inspect changes to the edit timestamp of a known test message. Call it for events from the same scoped consumer with a `ChannelID` and `MessageID`. Use the guild or direct message intent for the channel; this helper does not need Message Content.
+
+```swift
+import Silicord
+
+func reportEditTimestamp(
+    _ event: DiscordGatewayEvent, channel: ChannelID, message: MessageID
+) {
+    guard case .messageUpdate(let update) = event.payload,
+          update.channelID == channel, update.id == message else { return }
+
+    switch update.editedTimestamp {
+    case .omitted:
+        return
+    case .null:
+        print("Discord sent a null edit timestamp.")
+    case .value(let timestamp):
+        print("Edit timestamp: \(timestamp)")
+    }
+}
+```
+
+Edit the selected message in the Discord client. A dispatch that supplies the timestamp prints it; a dispatch that omits it prints nothing. This example does not write to Discord or keep a cache. If you use the same pattern to maintain state, keep an existing field on omission and [reload after a relevant gap](/reference/v0.4.0/markdown/guides/gateway.md#detect-event-loss). Let the surrounding `withEvents` scope handle shutdown rather than starting another Gateway for this helper.
+
+### Troubleshooting
+
+| Symptom | Check |
+| --- | --- |
+| The package fails to build | Run the [platform checks](/reference/v0.4.0/markdown/guides/installation.md). The toolchain and the target's minimum macOS version both matter. |
+| The executable asks for environment variables | Export them in the shell that launches `swift run`. Replace placeholders with decimal IDs and use the raw bot token. A `.env` file alone does not configure either executable. |
+| Authentication fails or the bot never connects | Confirm the token belongs to the test application and has not been reset. Check the Gateway close code if your own client surfaces one. Discord uses `4014` for an intent the app is not allowed to request. |
+| The ping bot runs but does not reply | Check the channel ID, the exact message, and the application-level Message Content Intent. Verify the bot can view the channel and send messages there; a role grant may be overridden at channel level. |
+| The slash command is missing or the program asks for deployment | Compare application and guild IDs with the installation, confirm the deploy step succeeded in that guild, and verify that the invoking member may use application commands. |
+| A slash command appears but the client reports no response | Confirm `--run` is still active for the same application and guild, that no Interactions Endpoint URL is set, and that a second client is not using the same bot. The example prints sanitized diagnostics for some failures; a visible command alone does not mean a handler is running. |
+
+## Core concepts
+
+### REST and Gateway do different jobs
+
+`DiscordRESTClient` sends HTTP requests to read or change Discord resources. Give it the raw bot token; the library adds Discord's [bot authorization scheme](https://docs.discord.com/developers/reference#authentication). It does not authenticate as a user. Use one REST client per bot token to share rate-limit state across operations. Coordination does not extend to other REST client instances or processes.
+
+`DiscordClient` combines a REST client (`client.rest`) and one Gateway connection (`client.gateway`). Creating it does not make a network request. The Gateway discovers its endpoint through the same REST client, then receives dispatches over a WebSocket. If you only need HTTP, use a REST client alone. An interaction responder is a separate, short-lived capability that uses the interaction token, not the ordinary bot REST authorization or rate-limit state.
+
+### IDs and resources
+
+Silicord represents Discord's [Snowflake IDs](https://docs.discord.com/developers/reference#snowflakes) as typed values. A `ChannelID` and a `GuildID` may both start as decimal strings, but Swift prevents passing one where the other is required. Parse configuration with the appropriate failable initializer, such as `ChannelID(string)`; parsing does not verify that a resource exists or that the bot can access it. An `ApplicationID` identifies an app, whereas the bot account's ID is a `UserID`.
+
+Typed resources reflect the data Discord supplied. For example, a `DiscordMessage` fetched over REST is not interchangeable with a `DiscordGatewayMessageUpdate`. In an update, omitted, null, and empty fields may mean different things. [Handle partial payloads](/reference/v0.4.0/markdown/guides/gateway.md#partial-and-unknown-payloads) before updating a cache.
+
+### Choose one Gateway owner
+
+| Entry point | Use it when | Who stops it |
+| --- | --- | --- |
+| `client.withEvents` | You observe events without executing interaction handlers. | The scope shuts down the Gateway on return, error, or cancellation. The consumer still has to cooperate with cancellation. |
+| `client.withInteractions` | You execute interactions with typed handlers or a prepared router. | The scope stops the Gateway and joins cooperative workers and the optional observer. Returning from the observer ends the run. |
+| `client.start()` | You explicitly own startup and shutdown. | Your code must await `client.shutdown()`, including after a stream error or cancellation. Ending iteration is not enough. |
+
+Use one of these entry points per connection. A Gateway is single-use: after shutdown, create a new `DiscordClient(rest:intents:)` to reuse the still-usable REST client. One REST client admits only one active Gateway at a time; do not run competing clients with the same token.
+
+Select only the [intents your bot needs](/reference/v0.4.0/markdown/guides/gateway.md#select-intents). Intents do not replace permissions. For ordinary event observation, the stream has one consumer and can drop buffered dispatches under load. It is not a durable queue. See [detecting event loss](/reference/v0.4.0/markdown/guides/gateway.md#detect-event-loss).
+
+An `.interactionCreate` event is a token-free observation, not permission to respond. Use [interaction execution](/reference/v0.4.0/markdown/guides/interactions.md#bind-and-run-commands) for responders. Cancellation does not forcibly stop arbitrary user code: avoid detached work tied to a run and make handlers and observers respect cancellation.
+
+## Architecture
+
+Silicord has three data paths: bot-authenticated HTTP requests, WebSocket event observations, and supervised interaction execution. `DiscordClient` gives the caller one `DiscordRESTClient` and one Gateway connection. Gateway discovery shares the bot's REST client; interaction responses do not.
+
+### Data flow
+
+- **REST:** Bot code → REST scheduler → Discord HTTP API. Gateway discovery uses this same path.
+- **Gateway observation:** Discord WebSocket → dispatch decoding → bounded event stream → one consumer.
+- **Interaction execution:** Discord WebSocket → private receipt → bounded admission and handler workers → scoped responder → Discord callback or webhook. The corresponding public event is a token-free observation, not the input to execution.
+
+### How REST schedules requests
+
+The scheduler initially identifies a request by method, route shape, and major resource ID. It learns Discord's bucket IDs from responses and shares limits between routes mapped to the same bucket for that resource. This is why a raw route must distinguish a major parameter from an ordinary ID. The scheduler also tracks a global cooldown and caps queued requests and tracked state. Cancellation removes queued waiters; an already transmitted request may still take effect.
+
+Quota is updated from the response associated with a request in flight. A late reply does not move the active route binding back to an older bucket. Guild emoji operations use stricter per-guild serialization and cooldown rather than relying on ordinary quota headers. See [REST errors and rate limits](/reference/v0.4.0/markdown/guides/rest.md#errors-and-rate-limits) and the [tagged scheduler source](https://github.com/itssuross/silicord/blob/v0.4.0/Sources/Silicord/REST/RESTRateLimiter.swift).
+
+### How the Gateway keeps receiving events
+
+The Gateway owns its WebSocket, heartbeat, and reconnection work. It attempts Resume with the last received sequence when possible and starts a fresh session with Identify when Resume is no longer usable. Discord's sequence belongs to the session. Silicord's local delivery index and session index let consumers distinguish a dropped local dispatch from a fresh session.
+
+The typed stream keeps the newest dispatches rather than waiting for the consumer. That design lets socket work proceed when application code falls behind, but means consumers must [detect loss and refresh dependent state](/reference/v0.4.0/markdown/guides/gateway.md#detect-event-loss). Public event buffer loss is separate from interaction rejection. Receipt admission does not depend on reading the observation stream, and rejection does not remove the corresponding observation from that stream.
+
+The v0.4.0 guild resource dispatches decode on the observation path. They preserve omission and unavailable states rather than building an authoritative cache. REST reads are explicit, and a successful REST write does not wait for a matching dispatch. See [guild resource dispatches](/reference/v0.4.0/markdown/guides/gateway.md#guild-resource-dispatches).
+
+### How interactions run
+
+During `withInteractions`, private ingress timestamps a receipt before decoding finishes. A bounded handoff keeps handler work off the Gateway receive path. Admission checks the identity, time budget, and available capacity. The prepared router matches registered command IDs and canonical paths, then validates the invocation. Queues and workers for commands, autocomplete, and best-effort rejection responses keep one class of work from occupying every slot. A replay can be suppressed while its identity is retained, but this is not durable deduplication.
+
+Handlers receive a scoped capability, not the raw token. Command responders reserve one initial callback and track its outcome; autocomplete responders can only return choices. Interaction HTTP scheduling reserves callback capacity separately from original and follow-up operations, and uses interaction credentials rather than the bot REST token. Queueing and transport still count toward the [acknowledgment deadline](/reference/v0.4.0/markdown/guides/interaction-responses.md#deadlines-and-overload).
+
+### Ownership and shutdown
+
+The caller chooses [one Gateway owner](/reference/v0.4.0/markdown/guides/concepts.md#choose-one-gateway-owner). A temporary disconnect does not end the execution scope. Cancelling that scope, ending its observer, or reaching terminal Gateway shutdown closes admission, discards queued credentials, and revokes responders. Await `withInteractions` for worker cleanup; code that ignores cancellation can delay completion. Ordinary REST remains usable after the Gateway stops. A new connection needs a new Gateway instance.
+
+This describes the implementation in v0.4.0, not a roadmap. See [support limits](/reference/v0.4.0/markdown/guides/releases.md#support-limits) before choosing it for another deployment model.
+
+## REST
+
+Use [one REST client per bot token](/reference/v0.4.0/markdown/guides/concepts.md#rest-and-gateway-do-different-jobs). Requests are authenticated as the bot. They do not require a Gateway connection or a running event consumer.
+
+### Read-only example
+
+Save this file as `Sources/MyBot/ReadTestChannel.swift` in the [consumer package](/reference/v0.4.0/markdown/guides/installation.md#add-silicord-to-your-package). It is the package's executable entry point, so remove any scaffolded `main.swift`. Export the bot token and test channel ID as described in [Discord bot setup](/reference/v0.4.0/markdown/guides/bot-setup.md#set-the-process-environment), and run `swift run MyBot` from the package directory. Expect the bot user ID and channel ID. This reads bot identity and channel metadata without writing to Discord.
+
+```swift title="ReadTestChannel.swift"
+import Darwin
+import Foundation
+import Silicord
+
+@main
+struct ReadTestChannel {
+    static func main() async {
+        let environment = ProcessInfo.processInfo.environment
+        guard let token = environment["DISCORD_BOT_TOKEN"],
+              let channelID = environment["DISCORD_TEST_CHANNEL_ID"].flatMap(ChannelID.init),
+              channelID.rawValue != 0 else {
+            print("Set DISCORD_BOT_TOKEN and DISCORD_TEST_CHANNEL_ID.")
+            exit(EXIT_FAILURE)
+        }
+
+        do {
+            let rest = try DiscordRESTClient(botToken: token)
+            let bot = try await rest.currentUser()
+            let channel = try await rest.channel(channelID)
+            print("Bot: \(bot.id); channel: \(channel.id)")
+        } catch let error as DiscordAPIError {
+            print("Discord returned HTTP \(error.statusCode).")
+            exit(EXIT_FAILURE)
+        } catch {
+            print("Could not read the test channel.")
+            exit(EXIT_FAILURE)
+        }
+    }
+}
+```
+
+### Messages and history
+
+- `message(_:in:)` fetches one message. `messages(in:cursor:limit:)` fetches one newest-first page. To read older pages, use the last message ID as a `.before` cursor. Stop when the page is empty or when you have enough history. This is not an atomic snapshot.
+- `createMessage(_:in:allowedMentions:)` sends plain text. By default it tells Discord not to parse mention categories. Opt in only to categories you intend to ping.
+- `editMessage(_:in:with:)` accepts a `DiscordMessageEdit` for text, mention policy, and retained attachments. A patch can omit a field, explicitly send null where supported, or supply a value. An empty attachment array removes all attachments. Edits suppress mention parsing by default and do not upload new files. Discord decides whether the resulting message is valid and the bot is allowed to edit it.
+- `deleteMessage(_:in:)` deletes one message. `bulkDeleteMessages(_:in:auditLogReason:)` is for guild channels. Silicord checks for 2 to 100 distinct IDs and rejects IDs older than two weeks by the local clock and their Snowflake timestamps. [Discord enforces the cutoff and `MANAGE_MESSAGES`](https://docs.discord.com/developers/resources/message#bulk-delete-messages), and is authoritative about channel eligibility and validity.
+
+### Pins and pagination
+
+`pinMessage(_:in:auditLogReason:)` and `unpinMessage(_:in:auditLogReason:)` change pins. Discord requires [`PIN_MESSAGES`](https://docs.discord.com/developers/resources/message#pin-message). Read current pins with `pinnedMessages(in:before:limit:)`. Pass the page's `nextCursor` unchanged as `before` and stop when it is nil. The cursor preserves the server's pin timestamp, not the creation date of the message. History and pins use different cursor types.
+
+This helper reads at most two pages. Call it with an authenticated REST client and an accessible channel; Discord also requires message history access to return pins.
+
+```swift
+import Silicord
+
+func firstTwoPinPages(
+    rest: DiscordRESTClient, channel: ChannelID
+) async throws -> [DiscordPinnedMessagePage] {
+    let first = try await rest.pinnedMessages(in: channel, limit: 25)
+    guard let next = first.nextCursor else { return [first] }
+    return [first, try await rest.pinnedMessages(in: channel, before: next, limit: 25)]
+}
+```
+
+### Reactions and custom emoji
+
+Use `createReaction(_:to:in:)` and `deleteOwnReaction(_:from:in:)` for the bot's reactions. `deleteUserReaction` targets another user's reaction, and `deleteAllReactions` can clear one emoji or all reactions on a message. Use raw Unicode such as `.unicode("👍")`, or a custom emoji name and `EmojiID`; do not pass Discord message markup or percent-encoded text. `reactionUsers(for:on:in:type:after:limit:)` pages through normal or burst reactions. Keep the same emoji and reaction type and pass the last user ID as `after` to continue.
+
+Guild and application emoji APIs both list, fetch, create, modify, and delete: start with `guildEmojis(in:)` or `applicationEmojis(in:)`. For upload, pass an already-encoded image as `DiscordEmojiImage`. The library accepts JPEG, PNG, GIF, WebP, or AVIF and enforces a nonempty file of at most 256 KiB. It does not inspect, resize, or transcode the image. See [Discord's emoji format and permission requirements](https://docs.discord.com/developers/resources/emoji). Guild emoji mutations can use role restrictions and optional audit-log reasons; application emoji updates can rename only. Guild emoji operations use a per-guild in-flight slot and cooldown because Discord's reported quota may be inaccurate.
+
+### Application commands
+
+Use `applicationCommands(for:)` with the **application ID** to list, fetch, upsert, edit, or delete commands in a guild or globally. The [command management guide](/reference/v0.4.0/markdown/guides/interactions.md#manage-registered-commands) explains replacement semantics, permissions, and how to reconcile a deployment. REST registration does not execute handlers.
+
+### Use a raw route when no typed helper exists
+
+Use a documented Discord v10 endpoint, not an arbitrary URL. Build a `DiscordRoute` with fixed path components as `.literal`, dynamic values as `.parameter`, and top-level channel, guild, and webhook IDs as `.majorParameter` so the limiter can distinguish resources. Pass query values separately as query items. For JSON responses use `decode(_:method:from:body:)`; use `send(_:to:body:)` for raw data or endpoints that may return no body. Raw routes do not add the typed helpers' request validation or mention policy.
+
+Prefer the typed equivalent when one exists. For example, use `guildChannels(_:)` rather than manually constructing the guild channels route. See [guild resources and threads](/reference/v0.4.0/markdown/guides/guild-resources.md) for request types, cursors, and permission requirements.
+
+### Errors and rate limits
+
+- Local validation can reject a malformed route, invalid body, or typed request before it is sent. It cannot prove permissions, resource availability, or that the server will accept the final payload.
+- An unsuccessful HTTP response throws `DiscordAPIError`. Use its status and optional numeric code for diagnostics instead of logging request headers or full bodies. Check the token for `401` and the bot's access for `403`. After a `401` the ordinary REST client disables further requests; create a new client with valid credentials.
+- The client queues requests using [Discord rate-limit information](https://docs.discord.com/developers/topics/rate-limits). It automatically retries at most twice, and only after an explicit `429` with usable timing and an eligible retry. If a limit persists, consult `retryAfter` and `rateLimitScope` when available. Local capacity can also produce `DiscordRESTError.overloaded`.
+- Transport and decoding errors are distinct from HTTP rejection. A failed or cancelled request may have reached Discord, and a decode error can follow a successful write. Do not blindly reissue a mutation; read the affected resource when possible to reconcile its state.
+
+## Guild resources and threads
+
+These operations use the bot's `DiscordRESTClient` and do not need a Gateway connection. See the [versioned API reference](/reference/v0.4.0/markdown/index.md) for exact arguments, [Discord Guild](https://docs.discord.com/developers/resources/guild) and [Channel](https://docs.discord.com/developers/resources/channel) for endpoint restrictions, and [Discord permissions](https://docs.discord.com/developers/topics/permissions) for channel overwrites and role hierarchy. Validation in Silicord does not grant permissions or check the server's current state.
+
+### Guilds and channels
+
+- Use `guild(_:withCounts:)` for a snapshot; optional counts are approximate. `currentUserGuilds` returns one page (up to 200). Use guild IDs as pagination bounds. `modifyGuild` requires Manage Guild; some feature changes also require Administrator. `leaveGuild` removes the bot.
+- Read previews, widget settings, public widget JSON or PNG, vanity URL usage, welcome screens, and onboarding through the guild helpers. Visibility, enabled features, and permissions differ: for example, widget settings and vanity usage require Manage Guild, and a disabled public widget may not be available.
+- `channel(_:)` keeps its existing shared fields and numeric type and now exposes typed details. `guildChannels(_:)` lists visible guild channels, not threads. Create, edit, reorder, or delete non-thread channels with Manage Channels. Moves require access to the destination; syncing overwrites additionally requires Manage Roles. Deleting a category detaches its children rather than deleting them.
+- Use `setChannelPermissionOverwrite` or `deleteChannelPermissionOverwrite` for one role or member target. Manage Roles and Discord's limits on which bits the bot can change apply. Threads inherit parent overwrites. Keep `DiscordPermissions` values exact; do not round-trip them through floating point.
+
+To read a snapshot and channel IDs, call this helper with an authenticated REST client and an accessible guild. This does not mutate resources.
+
+```swift
+import Silicord
+
+func readGuild(
+    rest: DiscordRESTClient, guildID: GuildID
+) async throws -> (guild: DiscordGuild, channelIDs: [ChannelID]) {
+    let guild = try await rest.guild(guildID, withCounts: true)
+    let channels = try await rest.guildChannels(guildID)
+    return (guild, channels.map(\.id))
+}
+```
+
+### Members and roles
+
+- Fetch a member by user and guild ID, search by username or nickname prefix, or page with `guildMembers`. Listing requires application access to privileged Guild Members independently of Gateway Identify. Pass the highest user ID from the previous page as `after` (limit 1 to 1000).
+- `modifyGuildMember` edits fields such as nickname, roles, or timeout. Permissions depend on the fields, including Manage Nicknames, Manage Roles, or Moderate Members. The guild owner and members with Administrator cannot be timed out. A successful HTTP 204 returns nil; a response that should contain a member must decode one. Partial member data and unknown flag bits are preserved where the model supports them.
+- Use `addGuildMemberRole` and `removeGuildMemberRole` for a single assignment rather than replacing the whole role list. Manage Roles and hierarchy apply. `removeGuildMember` kicks a member and requires Kick Members and authority over the target.
+- List and fetch roles with `guildRoles` and `guildRole`; create, modify, reorder, and delete with the typed role helpers. Writes require Manage Roles. Discord enforces hierarchy, managed-role restrictions, and which permission bits the bot can grant. Deleting a role removes its assignments.
+- For patches, distinguish omitted values, explicit nulls where supported, and supplied values. An empty role array in a member edit is not omission. Successful writes do not wait for the matching Gateway event.
+
+### Threads and forum posts
+
+- The two `startThread` overloads start threads from a message or without a source message. Message-backed threads use the message ID as the thread ID. Creation requires Create Public Threads or Create Private Threads according to kind. Use `modifyThreadChannel` for thread edits. Manage Threads is normally needed; an unlocked thread can be unarchived with Send Messages in Threads. Deleting a thread requires Manage Threads.
+- `createForumPost` starts a public thread with a plain-text initial message and mention parsing disabled by default, in a forum or media channel. Discord requires Send Messages and enforces tag rules. This helper does not upload files or support rich starter content.
+- `activeGuildThreads` returns visible active threads. Public and private archive lists use the last thread's exact `metadata.archiveCursor` as `before`; the joined-private list instead uses the last thread ID. Follow `hasMore` and preserve the cursor unchanged. Archives require Read Message History; listing all private archives also requires Manage Threads.
+- Join or leave an unarchived thread as the bot. Adding another user requires the ability to send messages in the thread and applicable private invitation rules. Removing another user requires Manage Threads or being the private thread's creator.
+- Fetch a single membership or list thread memberships. Application access to privileged Guild Members governs the list, independently of Gateway Identify. Use `withMember: true` for guild profile expansion and v10 pagination (limit 1 to 100, next `after` is the highest returned user ID). Without expansion omit the pagination arguments.
+
+A cancelled or failed request may already have reached Discord. Reconcile an ambiguous write before retrying it. A partial or missing [Gateway dispatch](/reference/v0.4.0/markdown/guides/gateway.md#guild-resource-dispatches) does not prove the write failed. See [the release evidence](/reference/v0.4.0/markdown/guides/verification.md#v040-release-evidence) for what was checked live.
+
+## Gateway
+
+Silicord v0.4.0 connects to Discord Gateway v10 through one unsharded WebSocket using uncompressed JSON. It does not support session persistence, compression, ETF, sharding, or voice. For ownership differences between `withEvents`, `start()`, and `withInteractions`, see [Core concepts](/reference/v0.4.0/markdown/guides/concepts.md#choose-one-gateway-owner).
+
+### Select intents
+
+`DiscordGatewayIntents` is an option set. Request only the events your bot needs. These are the intents relevant to Silicord's typed dispatches; see [Discord's intent list](https://docs.discord.com/developers/events/gateway#list-of-intents) for protocol details.
+
+| What you need | Intents |
+| --- | --- |
+| Guild or direct message create, update, and delete | `.guildMessages` or `.directMessages` |
+| Guild or direct reaction changes | `.guildMessageReactions` or `.directMessageReactions` |
+| Channel pin updates | `.guilds` in guild channels; `.directMessages` in direct messages |
+| Guild, channel, role, and thread lifecycle and thread sync | `.guilds` |
+| Guild member lifecycle and other users’ thread membership changes | Privileged `.guildMembers`; also request `.guilds` for thread events |
+| Guild emoji updates | `.guildExpressions` |
+| Message content outside Discord's exceptions | `.messageContent` in addition to the relevant event intent; the privileged intent must be configured and approved if required |
+
+Requesting a bit does not make an event body fully populated. Discord can omit or restrict content fields even when a message event arrives. If only IDs or metadata are needed, do not request the Message Content Intent.
+
+### Startup, READY, and reconnect
+
+The client discovers the endpoint and session-start budget with authenticated `GET /gateway/bot`. Starting returns a stream before Discord sends READY. A `.ready` dispatch means a fresh Identify established a session; it exposes the bot account, application ID, API version, and guild IDs, not session credentials. Those guild IDs do not mean all guild state has been delivered.
+
+Silicord sends heartbeats with the latest received sequence and attempts Resume on resumable disconnects, including a missed heartbeat acknowledgment. A `.resumed` dispatch marks the end of replay for the existing session. A non-resumable session requires fresh Identify. The client backs off on repeated failures and stops after 12 consecutive failures without sustained health. Session-start coordination is per REST client, not a cross-process lock. See [Discord's connection lifecycle](https://docs.discord.com/developers/events/gateway#connection-lifecycle).
+
+### Observe message creation
+
+Add this function to a target that imports Silicord. Call it with a configured bot token and guild text channel ID from an async task that you own and can cancel. It observes new message IDs in that channel without reading content or sending messages. Cancel and await the task when finished; the scoped call handles Gateway shutdown. To run it after the ping bot, stop the ping bot first.
+
+```swift
+import Silicord
+
+func observeMessages(token: String, channel: ChannelID) async throws {
+    let client = try DiscordClient(botToken: token, intents: [.guildMessages])
+    try await client.withEvents { events in
+        var previous: DiscordGatewayEvent?
+
+        for try await event in events {
+            try Task.checkCancellation()
+            let dropped = event.droppedEvents(since: previous)
+            if dropped > 0 {
+                print("Missed \(dropped) local Gateway dispatches.")
+            }
+            previous = event
+
+            switch event.payload {
+            case .ready:
+                print("Gateway session established.")
+            case .messageCreate(let received) where received.message.channelID == channel:
+                print("New message: \(received.message.id)")
+            case .malformed:
+                print("Could not decode Gateway dispatch \(event.sequence).")
+            default:
+                break
+            }
+        }
+    }
+}
+```
+
+See [the partial edit example](/reference/v0.4.0/markdown/guides/examples.md#observe-a-partial-message-edit) to inspect an update without treating it as a full message. Other typed message dispatches are `.messageUpdate`, `.messageDelete`, and `.messageDeleteBulk`. A reaction can produce `.messageReactionAdd`, `.messageReactionRemove`, `.messageReactionRemoveAll`, or `.messageReactionRemoveEmoji`. Add and remove payloads preserve the numeric reaction type and, when present, burst metadata. A reaction emoji is not necessarily a full custom emoji resource: Unicode has no ID and a custom emoji name can be missing.
+
+### Guild resource dispatches
+
+v0.4.0 adds these 18 cases to `DiscordGatewayEvent.Payload`:
+
+| Resource | Cases |
+| --- | --- |
+| Guild | `.guildCreate`, `.guildUpdate`, `.guildDelete` |
+| Channel | `.channelCreate`, `.channelUpdate`, `.channelDelete` |
+| Role | `.guildRoleCreate`, `.guildRoleUpdate`, `.guildRoleDelete` |
+| Guild member | `.guildMemberAdd`, `.guildMemberUpdate`, `.guildMemberRemove` |
+| Thread | `.threadCreate`, `.threadUpdate`, `.threadDelete`, `.threadListSync`, `.threadMemberUpdate`, `.threadMembersUpdate` |
+
+Update exhaustive switches and move these event names out of `.unknown` handlers. Configure and obtain approval for Guild Members when required before requesting it. Discord can send the bot's own guild member update without that intent. Without it, thread membership changes reported by `.threadMembersUpdate` are limited to the bot.
+
+`.guildCreate` can indicate either availability or a temporary outage. Check `.guildDelete`'s disposition to distinguish unavailable from removed. A guild snapshot can omit collections, nested resources can lack a guild ID, and a member or channel update can carry only partial data. Do not replace previously known collections with an empty array just because they were omitted. In `.threadListSync`, omitted channel IDs mean guild-wide scope; supplied IDs limit which parent channels the sync covers. Thread member counts and lists must not be treated as a complete guild roster. Silicord does not cache resources or automatically request missing member data. Use [REST](/reference/v0.4.0/markdown/guides/guild-resources.md) to reconcile accessible state when needed.
+
+### Partial and unknown payloads
+
+`MESSAGE_UPDATE` gives a partial `DiscordGatewayMessageUpdate`. Only the message and channel IDs are required. Use nil for omission on ordinary optional fields and preserve actual values such as empty arrays or `false`. Nullable edit timestamp and referenced message fields use `DiscordGatewayField`: `.omitted` leaves the field alone, `.null` indicates an explicit null, and `.value` supplies a value. Pin updates also distinguish omission from null for the last pin timestamp. An empty content value alone does not prove someone deleted the text; [Discord can withhold message content](https://docs.discord.com/developers/events/gateway#message-content-intent). Nested structures without dedicated models can be represented as `DiscordGatewayObject`.
+
+An unsupported dispatch preserves its name and sequence in `.unknown`. Its optional body can be decoded when the original JSON envelope is at most 64 KiB. A valid dispatch whose known body cannot be decoded appears as `.malformed`; the sequence still advances. Treat it as missing data, not evidence that the resource did not change. `INTERACTION_CREATE` is the exception to raw fallback: even malformed or unsupported interaction variants produce [token-free typed observations](/reference/v0.4.0/markdown/guides/interactions.md#observe-interactions-without-executing-them).
+
+### Detect event loss
+
+The single-consumer stream holds the newest 256 dispatches in receive order and drops the oldest when filled. Before filtering, call `droppedEvents(since:)` with nil for the first event and the previous consumed event from that stream thereafter. This detects local loss even before the first event you see. `sessionIndex` changes on every fresh READY, even if READY itself was dropped; replay and RESUMED keep the same index.
+
+Resume can replay events missed at the socket. It cannot recover events dropped from your local buffer. On a detected gap, malformed event relevant to your state, or unexpected fresh session, invalidate dependent state and reload it from an authoritative source such as REST. Events already buffered may drain before iteration ends or throws, so do not interpret the presence of an event as proof the socket is still open.
+
+With manual ownership, await `shutdown()` even when iteration fails. Scoped ownership is usually simpler and does not make slow or noncooperative consumer code cancellable by force. Shutdown does not invalidate the ordinary REST client.
+
+## Commands and interactions
+
+Application commands have two separate lifecycles: registration makes a command available in Discord, and a running interaction handler responds when someone invokes it. Start with the [tagged slash bot](/reference/v0.4.0/markdown/guides/examples.md#slash-commands) if you want to try both lifecycles before building your own routing.
+
+### Define commands
+
+`DiscordApplicationCommandDefinition` represents a slash (`.chatInput`), user (`.user`), or message (`.message`) command. Slash commands take arguments. User and message commands appear in context menus and target the selected user or message.
+
+A slash definition can have leaf arguments (`.arguments`) or branches (`.branches`), not both at the same level. A branch is a subcommand or a named group of subcommands. Arguments belong on the invocable leaf, with required arguments before optional ones. String, integer, and number arguments can use fixed choices or autocomplete; other option types cannot. See the [Discord command structure](https://docs.discord.com/developers/interactions/application-commands#application-command-object).
+
+Silicord validates definition shapes and many field constraints before a write, including name and localization rules, text lengths, option order and shapes, and configured bounds. Discord decides installation eligibility, available creation quota, how numeric choices contribute to its size budget, and whether a patch is valid when combined with unchanged fields.
+
+### Manage registered commands
+
+Call `client.rest.applicationCommands(for: applicationID)` with the application's ID from the Developer Portal, not the bot user's ID. Choose `.guild(guildID)` for a test server or `.global` for global registration. Guild changes are available immediately in that guild; global changes may take time to reach users. A global command can be invoked inside a guild. Its **registration scope** remains global; the invocation's guild is contextual data, not a routing substitute.
+
+- Use `list(in:withLocalizations:)` and `get(_:in:)` to read server records. A `DiscordApplicationCommand` is not a writable definition.
+- Use `upsert(_:in:)` to create or replace a command of the same name and kind in the selected scope. Use `edit(_:in:with:)` for an ID-targeted `DiscordApplicationCommandPatch`. Omission keeps a field unchanged, null clears nullable fields, and supplied arrays or dictionaries replace the existing values. Installation types and invocation contexts are global-write settings.
+- Use `delete(_:in:)` to remove one command. Renaming or deleting may remove its permission overrides. The bot API can read guild command overrides with `permissions`; it cannot write them.
+- `bulkOverwrite(in:with:)` replaces the **entire** scope, including other command kinds. An empty list deletes everything in that scope. It is not a merge and is not part of normal startup.
+
+### Bind and run commands
+
+A `DiscordCommandRouter` maps definitions to handlers. Add one slash route per invocable path: `[]` for a flat command, `["subcommand"]` for a direct subcommand, or `["group", "subcommand"]` for a grouped leaf. Use canonical names for paths and autocomplete keys. Context-menu routes use `.user` and `.message` handlers instead of slash paths.
+
+`router.deploy(using:in:)` explicitly upserts definitions in order in one scope. It does not delete unrelated commands. If deployment fails partway through, `DiscordCommandDeploymentError.completed.registrations` contains the confirmed bindings. Prior writes are not rolled back; a failed or cancelled HTTP operation may still have changed Discord. List the affected scope and compare records with the intended definitions before deciding what to retry.
+
+Alternatively, `prepare(registrations:)` binds existing IDs without an HTTP request. Create registrations from matching server records with `DiscordCommandRegistration.init?`, or store confirmed bindings from deployment. Preparation can bind a subset or combine scopes. Unbound IDs will not execute. Start the bot with `withInteractions(prepared)`, not `start()` or `withEvents`. The library neither fetches nor deploys during startup, READY, Resume, or reconnect. An application can make deliberate REST reads before starting execution, as the tagged example does.
+
+The following functions belong in a Swift target that imports Silicord. Supply a client configured for [Gateway interactions](/reference/v0.4.0/markdown/guides/bot-setup.md) and the application ID. Call `deployStatusCommand` only as a deliberate test-guild write, retain the returned registrations, and pass them to `runStatusCommand` in a separate execution step with a fresh Gateway. Invoke `/silicord-status bot check` in the test guild to get an ephemeral reply. Keep the execution task cancellable. This excerpt does not provide a CLI or persist registrations; the [tagged example](/reference/v0.4.0/markdown/guides/examples.md#slash-commands) shows a separate deploy command and looks up bindings on each execution run.
+
+```swift
+import Silicord
+
+func makeStatusRouter(applicationID: ApplicationID) throws -> DiscordCommandRouter {
+    let check = DiscordSubcommand(
+        name: .init("check"), description: .init("Check the bot's status")
+    )
+    let group = DiscordCommandBranch.group(
+        name: .init("bot"), description: .init("Bot status"), subcommands: [check]
+    )
+    let definition = DiscordApplicationCommandDefinition(
+        .chatInput(description: .init("Check Silicord status"), options: .branches([group])),
+        name: .init("silicord-status")
+    )
+    return try DiscordCommandRouter(applicationID: applicationID, routes: [
+        .slash(definition, handlers: [
+            .init(path: ["bot", "check"]) { _, _, responder in
+                _ = try await responder.reply("The bot is running.", visibility: .ephemeral)
+            }
+        ])
+    ])
+}
+
+func deployStatusCommand(
+    rest: DiscordRESTClient, applicationID: ApplicationID, guild: GuildID
+) async throws -> [DiscordCommandRegistration] {
+    let router = try makeStatusRouter(applicationID: applicationID)
+    let deployed = try await router.deploy(using: rest, in: .guild(guild))
+    return deployed.registrations
+}
+
+func runStatusCommand(
+    client: DiscordClient, applicationID: ApplicationID,
+    registrations: [DiscordCommandRegistration]
+) async throws {
+    let router = try makeStatusRouter(applicationID: applicationID)
+    let prepared = try router.prepare(registrations: registrations)
+    try await client.withInteractions(prepared)
+}
+```
+
+The prepared router checks application and registered command IDs, command kind, registration scope, canonical name, and branch path. It rejects missing required, duplicate, unknown, unsupported, or mistyped arguments before calling business logic. Slash handlers receive typed `DiscordCommandArguments` keyed by canonical name. A typed ID may have no corresponding entry in the invocation's resolved data. Resolved users, members, channels, roles, messages, or attachments can be partial, and the library does not fetch missing records.
+
+Use `withInteractions(DiscordInteractionHandlers(...))` for low-level typed handlers when you want to route and validate on your own. To implement autocomplete and initial replies, continue to [Interaction responses](/reference/v0.4.0/markdown/guides/interaction-responses.md).
+
+### Observe interactions without executing them
+
+The public Gateway stream emits `.interactionCreate(let observation)`, not raw `.unknown`, for slash, user, message, and autocomplete interactions. The invocation guild and caller can differ from the registration scope and the authorizing installation owner. Unsupported interaction variants and malformed bodies expose only safely decoded identifiers and type codes. Observations do not expose tokens or provide responders. Update exhaustive Gateway payload switches when upgrading from an older release.
+
+With `withInteractions`, an optional `observe:` closure can consume ordinary dispatches from `session.events` and sanitized reports from `session.diagnostics`. Each stream takes one consumer. Neither stream is required to execute handlers. Diagnostics retain the newest 128 reports and omit tokens, argument values, raw payloads, and handler errors. Returning or throwing from the observer ends the execution scope.
+
+## Interaction responses
+
+This page assumes you have [registered commands and bound their IDs](/reference/v0.4.0/markdown/guides/interactions.md#bind-and-run-commands). In v0.4.0, execution is Gateway-only. It supports slash, user, and message command responses and slash autocomplete, not component or modal responses.
+
+### Acknowledge before doing slow work
+
+Manual acknowledgment is the default. Await `reply(_:visibility:allowedMentions:)` for an immediate text response or `deferReply(visibility:)` before slow work. `.channel` is non-ephemeral and `.ephemeral` requests a response visible only to the invoking user. Discord is authoritative about actual visibility. Await the initial response before returning from the handler.
+
+After deferring, call `editOriginal(_:)` with nonempty text to complete the loading response **before** creating follow-ups. You can fetch or delete the original with `original()` or `deleteOriginal()`; follow-up operations are `createFollowUp`, `followUp`, `editFollowUp`, and `deleteFollowUp`. Edits do not change visibility. By default, new and edited text do not parse mentions.
+
+If a handler should always defer, set the route's acknowledgment policy instead of calling `deferReply` inside it. Silicord reserves a worker and requires a confirmed defer before running the handler. This function returns a route to add to a `DiscordCommandRouter`. Register and bind it as in the [routing example](/reference/v0.4.0/markdown/guides/interactions.md#bind-and-run-commands). The sleep stands in for cancellable work.
+
+```swift
+import Silicord
+
+func deferredStatusRoute() -> DiscordCommandRoute {
+    let definition = DiscordApplicationCommandDefinition(
+        .chatInput(description: .init("Check status after a short wait")),
+        name: .init("silicord-later")
+    )
+    return .slash(definition, handlers: [
+        .init(acknowledgment: .deferReply(visibility: .ephemeral)) { _, _, responder in
+            try await Task.sleep(for: .milliseconds(250))
+            _ = try await responder.editOriginal(.init(content: .value("Done.")))
+        }
+    ])
+}
+```
+
+### Autocomplete is a separate response
+
+Set `suggestions: .autocomplete` on a string, integer, or number argument, then attach a handler for that argument's canonical name on the exact slash path. The focused value is incomplete input, and other required fields can still be absent. The prepared router checks final choice, length, and range constraints on submission, not while the user is typing. [Discord does not restrict an autocomplete submission to the suggestions returned](https://docs.discord.com/developers/interactions/application-commands#application-command-option-object). Validate any business rule separately.
+
+The autocomplete responder sends typed choices or `.empty`; it cannot send a message or defer. Add this route to a router to try string suggestions. The submitted value is handled by the separate slash callback.
+
+```swift
+import Silicord
+
+func fruitRoute() -> DiscordCommandRoute {
+    let option = DiscordCommandArgument(
+        .string(suggestions: .autocomplete),
+        name: .init("fruit"),
+        description: .init("A fruit"),
+        isRequired: true
+    )
+    let definition = DiscordApplicationCommandDefinition(
+        .chatInput(description: .init("Echo a fruit"), options: .arguments([option])),
+        name: .init("silicord-fruit")
+    )
+
+    return .slash(definition, handlers: [
+        .init(autocomplete: ["fruit": { _, arguments, responder in
+            guard case .string(let prefix) = arguments["fruit"] else {
+                try await responder.respond(with: .empty)
+                return
+            }
+            let values = ["apple", "apricot", "banana"]
+                .filter { $0.hasPrefix(prefix.lowercased()) }
+            try await responder.respond(with: .strings(
+                values.map { .init(name: .init($0), value: $0) }
+            ))
+        }]) { _, arguments, responder in
+            guard case .string(let fruit) = arguments["fruit"] else { return }
+            _ = try await responder.reply("You chose \(fruit).", visibility: .ephemeral)
+        }
+    ])
+}
+```
+
+### Deadlines and overload
+
+[Discord requires an initial callback within three seconds and limits token use to fifteen minutes](https://docs.discord.com/developers/interactions/receiving-and-responding#responding-to-an-interaction). Silicord uses at most 2.25 seconds from monotonic frame receipt for the callback and 899.5 seconds for token use. The interaction creation time can shorten both. Queue time, rate-limit waits, and network transport consume the callback budget. Neither acknowledging nor replaying an interaction resets it.
+
+Execution has bounded queues and workers for commands, autocomplete, and rejection attempts. By default it queues up to 32 commands and 8 autocomplete requests, uses four command workers and two autocomplete workers, and requires at least 750 ms of remaining callback budget to start a handler. `DiscordInteractionConfiguration` tunes these limits. Callback capacity is reserved separately from original and follow-up operations, but it does not bypass Discord rate limits.
+
+Expired, invalid, and overloaded invocations do not run business logic. If time and rejection capacity remain, the runtime can attempt an ephemeral busy or error response, or empty autocomplete choices. Otherwise it reports a missed interaction. Larger queues do not extend deadlines. A handler error is isolated from the rest of the run; a fallback can complete a confirmed defer that is still loading. Initial callbacks are best effort even when the code is correct, because the request may be delayed, rejected, or lost, and malformed observations may have no usable response credential.
+
+### Ambiguous outcomes and replay
+
+The library reserves an initial callback before it sends HTTP. A proven pre-send failure can release that reservation while there is time left. If a request might have reached Discord, the server may already have accepted it even if the client lost the response. Neither the handler nor the fallback may send a second initial callback in that case. An original lookup can help inspect the state, but cannot prove which callback Discord accepted. A known HTTP success still counts as acknowledgment if the reply body cannot be decoded.
+
+Treat `DiscordInteractionResponseError.outcomeUnknown` as uncertainty, not as rejection. Do not blindly retry a follow-up creation either: a second POST can create a duplicate if the first succeeded. Use a known message ID to inspect or edit an existing response and keep application-side effects safe to repeat independently of whether a callback was confirmed. Prefer sanitized diagnostic kinds and numeric error codes over logging raw responses.
+
+Replay tracking uses **application ID and interaction ID**, not Gateway sequence. It survives a transient reconnect for retained identities. The default table keeps up to 4,096 identities with a 30-second window and rejects new identities when full rather than evicting unexpired entries. A retained response state also prevents redispatch of that identity. This is not durable deduplication or an exactly-once guarantee after expiry or process restart.
+
+### Shutdown and responder lifetime
+
+Cancellation, observer exit, and terminal Gateway shutdown close admission, discard queued credentials, revoke responders, and cancel and join workers. If another task calls `client.shutdown()`, also await the `withInteractions` task to wait for worker cleanup. A transient reconnect is not shutdown. Acknowledged responders remain scoped to the active run and token lifetime; do not assume a saved responder can still send after either ends. Handlers and observers must cooperate with cancellation, and detached tasks can outlive the scope. Ordinary REST remains usable.
+
+## Versions and changelog
+
+**v0.4.0 is the latest stable release.** The guides and [API reference](/reference/v0.4.0/markdown/index.md) cover the release at [`51109908`](https://github.com/itssuross/silicord/commit/51109908a048833a21a028fd79ecbb7cf58205e4). Silicord is pre-1.0. Pin the SwiftPM dependency and read the migration notes for each release you skipped.
+
+### v0.4.0: Guild resources and threads
+
+Added typed [guild, channel, member, role, and thread operations](/reference/v0.4.0/markdown/guides/guild-resources.md) and [18 typed Gateway cases](/reference/v0.4.0/markdown/guides/gateway.md#guild-resource-dispatches). The existing channel lookup, numeric type, and shared channel fields remain available.
+
+**Upgrade from v0.3.0:** Update exhaustive switches on `DiscordGatewayEvent.Payload` to handle the 18 cases or add an appropriate default. Move handlers for those dispatch names out of `.unknown`; a recognized but undecodable dispatch is `.malformed`. Do not treat partial or temporarily unavailable resources as complete snapshots or deletions. Check each operation's permissions and intents before changing the bot's grants.
+
+[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.4.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/CHANGELOG.md)
+
+### v0.3.0: Application commands and interactions
+
+Added guild and global management for slash, user, and message commands, along with prepared routing, autocomplete, and immediate or deferred responses. Use [explicit deployment and prepared bindings](/reference/v0.4.0/markdown/guides/interactions.md#bind-and-run-commands); opening or resuming the Gateway does not register commands.
+
+**Upgrade from v0.2.0:** Handle `.interactionCreate` or add an appropriate default branch in exhaustive payload switches. Move any raw `INTERACTION_CREATE` observation handling off `.unknown`. Use `withInteractions` instead of `start()` or `withEvents` for response execution. Observations cannot supply a responder.
+
+[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.3.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/v0.3.0/CHANGELOG.md)
+
+### v0.2.0: Messages, reactions, and emoji
+
+Added history pagination, edits, bulk deletion, pins, reaction management, and guild and application emoji operations. Typed Gateway delivery expanded to message updates and deletions, reactions, pins, and guild emoji changes.
+
+**Upgrade from v0.1.0:** Update exhaustive payload switches and stop expecting these dispatches in `.unknown`. Treat message updates as partial, preserving omitted values and explicit nulls. Request `.guilds` for guild channel pin updates. See [Gateway intents and payload handling](/reference/v0.4.0/markdown/guides/gateway.md).
+
+[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.2.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/v0.2.0/CHANGELOG.md)
+
+### v0.1.0: First stable release
+
+Introduced typed Snowflakes, bot-authenticated REST with message operations and rate-limit scheduling, and a Gateway client with heartbeats and Resume. It shipped typed READY, RESUMED, and MESSAGE_CREATE payloads and a runnable ping bot.
+
+[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.1.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/v0.1.0/CHANGELOG.md)
+
+### Support limits
+
+All four releases require Apple Silicon, macOS 26.6 or later, and Swift 6.4 or later. For v0.4.0, check these boundaries against your use case:
+
+- **Gateway:** One unsharded connection using uncompressed JSON. No session persistence, compression, ETF, or voice. The [event buffer is bounded](/reference/v0.4.0/markdown/guides/gateway.md#detect-event-loss), and Resume cannot recover locally dropped events.
+- **REST:** Typed operations cover only a subset of Discord v10. Use [raw routes](/reference/v0.4.0/markdown/guides/rest.md#use-a-raw-route-when-no-typed-helper-exists) for other supported bot REST endpoints as appropriate. Rate-limit state is scoped to a single REST client, not shared across processes.
+- **Interactions:** Execution is Gateway-only. Component and modal responses are not supported. Bounded admission and finite response lifetimes mean [overload can cause missed responses](/reference/v0.4.0/markdown/guides/interaction-responses.md#deadlines-and-overload).
+
+These are shipped capabilities and limits, not commitments about a future release.
+
+## Performance and verification
+
+### v0.4.0 release evidence
+
+The [pinned qualification and release record](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#v040-qualification-mission-028) reports warnings-as-errors builds, offline correctness and sanitizer runs, and an independent consumer. Qualification ran on arm64 macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. The macOS 26.6 deployment floor was checked at build time, not on a 26.6 runtime.
+
+The [dedicated-guild probe](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#dedicated-live-verification) exercised selected guild, channel, role, member, public thread, and forum operations. It matched 24 identity-scoped dispatches in one uninterrupted session and confirmed removal of the resources it created. This is not coverage of every typed endpoint or event. Private archives, other-user thread membership changes, guild updates and removal, forced reconnects, induced rate limits, and interaction execution were not exercised live in that mission.
+
+[Fixture measurements](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#comparative-performance) show higher decoding and buffering costs for typed resource events than for the old unknown-event path, especially with large snapshots and mixed resource and interaction traffic. They are not production throughput or latency guarantees.
+
+### Historical v0.3.0 evidence
+
+These results come from the [tagged v0.3.0 verification record](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#v030-verification). The website does not rerun framework benchmarks or live tests. The measurements describe the tested fixture workloads, not Discord network throughput or production latency.
+
+### Test environment and method
+
+The release record identifies an Apple M4 MacBook Air (16 GiB), macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. macOS 26.6 was verified as the deployment target, not as a running OS.
+
+The common workloads compared v0.2.0 and the v0.3.0 candidate on the same machine and toolchain. Prebuilt release test processes ran sequentially in control, candidate, candidate, control order, with five measurements after warm-up per process. The new interaction workloads used five release measurements after warm-up and synthetic HTTP and Gateway transports. No benchmark contacted Discord.
+
+### Fixture throughput and latency
+
+Rates below are in **thousands of operations per second**. The latency column preserves the recorded p50 and p95 in microseconds. Decode and prepared routing latencies are batch means; burst latencies measure injection to handler entry, not the completion of the handler or a live reply.
+
+| Interaction workload | Rate (observed range) | p50 / p95 (µs) |
+| --- | ---: | ---: |
+| Decode four typed envelope shapes | 55.35 (54.94 to 55.87) | 18.129 / 18.473 |
+| Prepared route lookup and argument validation | 2,536.38 (2,482.97 to 2,579.41) | 0.397 / 0.418 |
+| Interaction-only burst to handler entry | 30.06 (29.44 to 30.35) | 267.042 / 498.167 |
+| Mixed burst to handler entry | 16.39 (16.22 to 16.61) | 506.125 / 930.875 |
+
+Prepared routing starts with decoded inputs and bound IDs, and does not run handlers. The burst test injects 12 slash commands and four autocomplete requests. The mixed workload adds 16 message creates and 16 unknown dispatches to each burst, but its reported rate counts only interactions. Retained response state may fill before workers saturate under sustained traffic; the bursts do not model holding every response until token expiry.
+
+In the [paired comparison](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#contemporaneous-v020-comparison), rates for the common Snowflake, REST, and Gateway workloads changed by no more than 1.2% in the combined samples. Some changes varied in direction across process pairs. The ranges are observed extremes, not confidence intervals or equivalence bounds. Scheduling, temperature, and build layout can affect the readings; they do not establish a speedup or regression attributable to one change.
+
+### Resource and stress observations
+
+- In one 30-second paired Gateway soak, the candidate delivered 5,991,552 fixture dispatches with no drops and all six heartbeat responses. Peak whole-process RSS was 39.42 MiB, versus 38.27 MiB for the control. Separate resource workloads intentionally filled buffers and produced expected drops.
+- In three quiescent interaction windows of 10.01 to 10.66 seconds, whole-process CPU time was 0.45 to 0.86 ms and RSS was 38.28 to 38.66 MiB. No fixture heartbeat or callback was due. This is not a steady-state production memory or energy measurement.
+- Debug, release, AddressSanitizer, and ThreadSanitizer runs each executed 202 correctness tests. Six separate sanitizer resource runs reported no findings, including interaction stress runs that saturated the default queues. Short runs and sampled RSS do not establish leak freedom or absence of races.
+
+### Live integration coverage
+
+The release record reports dedicated-guild checks for guild command management, slash commands including grouped arguments, both context menus, autocomplete, immediate and deferred replies, and original and follow-up message operations. The first nested invocation check did not pass; the harness was corrected and the rerun verified it. The probe reconciled temporary resources. Guild permission listing worked, but the test command had no command-specific override and no permission writes were attempted.
+
+Global deployment, induced network failure or rate limiting, and a macOS 26.6 runtime were not checked live. See the [live evidence and limitations](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#live-command-and-interaction-verification) and [supported configurations](/reference/v0.4.0/markdown/guides/releases.md#support-limits).
+
+### Website examples
+
+The Swift examples on this site were compiled in an independent SwiftPM consumer using Swift 6.4.4 on arm64 macOS 26.7.5. The consumer resolved the published v0.3.0 tag to `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3` and targeted macOS 26.6. Both tagged bot executables also built during WEB-003. These checks did not run the examples against Discord or test a macOS 26.6 runtime.

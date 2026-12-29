@@ -80,26 +80,7 @@ Use `applicationCommands(for:)` with the **application ID** to list, fetch, upse
 
 Use a documented Discord v10 endpoint, not an arbitrary URL. Build a `DiscordRoute` with fixed path components as `.literal`, dynamic values as `.parameter`, and top-level channel, guild, and webhook IDs as `.majorParameter` so the limiter can distinguish resources. Pass query values separately as query items. For JSON responses use `decode(_:method:from:body:)`; use `send(_:to:body:)` for raw data or endpoints that may return no body. Raw routes do not add the typed helpers' request validation or mention policy.
 
-This read-only function uses the documented [Get Guild Channels endpoint](https://docs.discord.com/developers/resources/guild#get-guild-channels). It expects an authenticated REST client and the ID of a guild the bot can access. The DTO deliberately decodes only IDs.
-
-```swift
-import Silicord
-
-struct GuildChannelSummary: Decodable {
-    let id: ChannelID
-}
-
-func guildChannels(
-    rest: DiscordRESTClient, guild: GuildID
-) async throws -> [GuildChannelSummary] {
-    let route = try DiscordRoute([
-        .literal("guilds"),
-        .majorParameter(guild.description),
-        .literal("channels")
-    ])
-    return try await rest.decode([GuildChannelSummary].self, method: .get, from: route)
-}
-```
+Prefer the typed equivalent when one exists. For example, use `guildChannels(_:)` rather than manually constructing the guild channels route. See [guild resources and threads](/guides/guild-resources/) for request types, cursors, and permission requirements.
 
 ## Errors and rate limits
 

@@ -72,3 +72,38 @@ test('the version root and direct public symbol URLs work from static files', as
   expect((await request.get(`${modulePath}/not-a-symbol/`)).status()).toBe(404);
   expect((await request.get('/not-a-guide/')).status()).toBe(404);
 });
+
+test('the latest DocC supports direct resource deep links and refresh', async ({ page, request }) => {
+  const root = '/reference/v0.4.0';
+  const module = `${root}/documentation/silicord`;
+  const pin = '51109908a048833a21a028fd79ecbb7cf58205e4';
+
+  await page.goto('/reference/');
+  const versions = page.getByRole('main').locator('table a[href$="/documentation/silicord/"]');
+  await expect(versions).toHaveCount(2);
+  await expect(versions.first()).toHaveAttribute('href', `${module}/`);
+  await versions.first().click();
+  await expect(page.getByRole('heading', { name: 'Silicord', exact: true, level: 1 })).toBeVisible();
+  await page.goto(`${root}/`);
+  await expect(page).toHaveURL(`${module}/`);
+
+  for (const [path, name] of [
+    ['discordguild', 'DiscordGuild'],
+    ['discordguildmember', 'DiscordGuildMember'],
+    ['discordrole', 'DiscordRole'],
+    ['discordchannel', 'DiscordChannel'],
+    ['discordrestclient/threadmembers(in:withmember:after:limit:)', 'threadMembers(in:withMember:after:limit:)'],
+    ['discordgatewayevent/payload-swift.enum/threadlistsync(_:)', 'DiscordGatewayEvent.Payload.threadListSync(_:)'],
+  ]) {
+    const url = `${module}/${path}`;
+    expect((await page.goto(url))?.status(), url).toBe(200);
+    await expect(page.getByRole('heading', { name, exact: true, level: 1 })).toBeVisible();
+    expect((await page.reload())?.ok()).toBe(true);
+    await expect(page.getByRole('heading', { name, exact: true, level: 1 })).toBeVisible();
+  }
+  await expect(page.getByRole('link', { name: 'DiscordGatewayEvent.swift' })).toHaveAttribute(
+    'href', new RegExp(`/blob/${pin}/Sources/Silicord/Gateway/DiscordGatewayEvent\\.swift#L[0-9]+$`),
+  );
+  expect((await request.get(`${module}/not-a-symbol/`)).status()).toBe(404);
+  expect((await request.get('/reference/v9.9.9/')).status()).toBe(404);
+});

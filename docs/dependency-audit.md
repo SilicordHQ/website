@@ -2,6 +2,8 @@
 
 WEB-006 rechecked the locked tree, current npm release manifests, and the non-forced audit dry run. No compatible updates were available in the current Astro and SVGO dependency chain. The current lockfile produces seven affected package records: five moderate and two high. These are not seven distinct advisories. The two packages with direct advisories account for nine advisory IDs; npm also marks the packages that depend on them.
 
+WEB-007 reran `npm audit` on the unchanged lockfile. It reported the same seven package records and nine direct advisory IDs. Its fix recommendations still require out-of-range changes; no dependency change was applied.
+
 ## Affected dependency paths
 
 - `astro@7.5.3 → svgo@4.1.0 → css-what@7.0.0`

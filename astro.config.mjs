@@ -46,6 +46,7 @@ export default defineConfig({
           label: 'Guides',
           items: [
             { slug: 'guides/rest' },
+            { slug: 'guides/guild-resources' },
             { slug: 'guides/gateway' },
             { slug: 'guides/interactions' },
             { slug: 'guides/interaction-responses' },
@@ -53,7 +54,7 @@ export default defineConfig({
         },
         {
           label: 'API reference',
-          items: [{ slug: 'reference', label: 'Reference overview' }],
+          items: [{ slug: 'reference', label: 'Reference overview' }, { slug: 'reference-agents' }],
         },
         {
           label: 'Project information',

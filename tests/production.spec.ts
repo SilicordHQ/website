@@ -23,7 +23,8 @@ test('canonical origin is explicit and never inferred from a Netlify URL', () =>
 test('static headers and metadata match the build context', async ({ page, request }) => {
   const origin = productionSite(process.env);
   const headersFile = readFileSync('dist/_headers', 'utf8');
-  for (const path of ['/', '/reference/v0.3.0/documentation/silicord/discordclient/']) {
+  for (const path of ['/', '/llms.txt', '/reference/v0.3.0/documentation/silicord/discordclient/',
+    '/reference/v0.4.0/documentation/silicord/discordclient/']) {
     const response = await request.get(path);
     expect(response.ok()).toBe(true);
     for (const [name, value] of Object.entries(siteHeaders)) {
@@ -35,7 +36,7 @@ test('static headers and metadata match the build context', async ({ page, reque
 
   await page.goto('/architecture/');
   await expect(page).toHaveTitle('Architecture | Silicord');
-  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Silicord v0\.3\.0/);
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Silicord v0\.4\.0/);
   const canonical = page.locator('link[rel="canonical"]');
   const socialUrl = page.locator('meta[property="og:url"]');
   const robots = await (await request.get('/robots.txt')).text();
@@ -47,7 +48,7 @@ test('static headers and metadata match the build context', async ({ page, reque
     expect(sitemap.ok()).toBe(true);
     const urls = await (await request.get('/sitemap-0.xml')).text();
     expect(urls).toContain(`<loc>${origin}/reference/</loc>`);
-    expect(urls).not.toMatch(/\/404\/|\/reference\/v0\.3\.0\/|robots\.txt/);
+    expect(urls).not.toMatch(/\/404\/|\/reference\/v\d+\.\d+\.\d+\/|llms(?:-full)?\.txt|robots\.txt/);
   } else {
     await expect(canonical).toHaveCount(0);
     await expect(socialUrl).toHaveCount(0);
