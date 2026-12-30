@@ -1,13 +1,19 @@
 import { createHash } from 'node:crypto';
-import { copyFile, cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const artifacts = new URL('../reference-artifacts/', import.meta.url);
-export const frameworkRepository = 'https://github.com/itssuross/silicord';
+export const frameworkRepository = 'https://github.com/SilicordHQ/silicord';
+const historicalRepository = 'https://github.com/itssuross/silicord';
+const historicalVersions = new Set(['v0.3.0', 'v0.4.0']);
 const stableRelease = 'v0.4.0';
 export const releasePattern = /^v\d+\.\d+\.\d+$/;
 export const commitPattern = /^[0-9a-f]{40}$/;
+
+export function referenceSourceRepository(version) {
+  return historicalVersions.has(version) ? historicalRepository : frameworkRepository;
+}
 
 export async function artifactDigest(directory) {
   const root = fileURLToPath(directory);
@@ -45,7 +51,7 @@ export default function doccArtifacts() {
           const root = new URL(`${version}/`, artifacts);
           const site = new URL('site/', root);
           const metadata = JSON.parse(await readFile(new URL('provenance.json', root), 'utf8'));
-          if (metadata.frameworkRepository !== frameworkRepository || metadata.version !== version ||
+          if (metadata.frameworkRepository !== referenceSourceRepository(version) || metadata.version !== version ||
               !commitPattern.test(metadata.frameworkCommit) || metadata.hostingBasePath !== basePath ||
               metadata.module !== 'Silicord' || metadata.sha256 !== await artifactDigest(site)) {
             throw new Error(`Invalid provenance or checksum for DocC ${version}.`);
@@ -73,7 +79,8 @@ export default function doccArtifacts() {
         }
         const current = versions.find(({ version }) => version === stableRelease);
         if (!current?.markdown) throw new Error(`Missing stable Markdown reference for ${stableRelease}.`);
-        await copyFile(new URL(`reference/${stableRelease}/llms-full.txt`, dir), new URL('llms-full.txt', dir));
+        const consolidated = await readFile(new URL(`reference/${stableRelease}/llms-full.txt`, dir), 'utf8');
+        await writeFile(new URL('llms-full.txt', dir), consolidated.replaceAll(historicalRepository, frameworkRepository));
 
         const versionLinks = [current, ...versions.filter((release) => release !== current)]
           .map(({ version, frameworkCommit, markdown }) =>

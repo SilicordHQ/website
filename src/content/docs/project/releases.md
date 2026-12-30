@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-**v0.4.0 is the latest stable release.** The guides and [API reference](/reference/) cover the release at [`51109908`](https://github.com/itssuross/silicord/commit/51109908a048833a21a028fd79ecbb7cf58205e4). Silicord is pre-1.0. Pin the SwiftPM dependency and read the migration notes for each release you skipped.
+**v0.4.0 is the latest stable release.** The guides and [API reference](/reference/) cover the release at [`51109908`](https://github.com/SilicordHQ/silicord/commit/51109908a048833a21a028fd79ecbb7cf58205e4). Silicord is pre-1.0. Pin the SwiftPM dependency and read the migration notes for each release you skipped.
 
 ## v0.4.0: Guild resources and threads
 
@@ -13,7 +13,7 @@ Added typed [guild, channel, member, role, and thread operations](/guides/guild-
 
 **Upgrade from v0.3.0:** Update exhaustive switches on `DiscordGatewayEvent.Payload` to handle the 18 cases or add an appropriate default. Move handlers for those dispatch names out of `.unknown`; a recognized but undecodable dispatch is `.malformed`. Do not treat partial or temporarily unavailable resources as complete snapshots or deletions. Check each operation's permissions and intents before changing the bot's grants.
 
-[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.4.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/CHANGELOG.md)
+[Release notes](https://github.com/SilicordHQ/silicord/releases/tag/v0.4.0) · [Tagged changelog](https://github.com/SilicordHQ/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/CHANGELOG.md)
 
 ## v0.3.0: Application commands and interactions
 
@@ -21,7 +21,7 @@ Added guild and global management for slash, user, and message commands, along w
 
 **Upgrade from v0.2.0:** Handle `.interactionCreate` or add an appropriate default branch in exhaustive payload switches. Move any raw `INTERACTION_CREATE` observation handling off `.unknown`. Use `withInteractions` instead of `start()` or `withEvents` for response execution. Observations cannot supply a responder.
 
-[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.3.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/v0.3.0/CHANGELOG.md)
+[Release notes](https://github.com/SilicordHQ/silicord/releases/tag/v0.3.0) · [Tagged changelog](https://github.com/SilicordHQ/silicord/blob/v0.3.0/CHANGELOG.md)
 
 ## v0.2.0: Messages, reactions, and emoji
 
@@ -29,13 +29,13 @@ Added history pagination, edits, bulk deletion, pins, reaction management, and g
 
 **Upgrade from v0.1.0:** Update exhaustive payload switches and stop expecting these dispatches in `.unknown`. Treat message updates as partial, preserving omitted values and explicit nulls. Request `.guilds` for guild channel pin updates. See [Gateway intents and payload handling](/guides/gateway/).
 
-[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.2.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/v0.2.0/CHANGELOG.md)
+[Release notes](https://github.com/SilicordHQ/silicord/releases/tag/v0.2.0) · [Tagged changelog](https://github.com/SilicordHQ/silicord/blob/v0.2.0/CHANGELOG.md)
 
 ## v0.1.0: First stable release
 
 Introduced typed Snowflakes, bot-authenticated REST with message operations and rate-limit scheduling, and a Gateway client with heartbeats and Resume. It shipped typed READY, RESUMED, and MESSAGE_CREATE payloads and a runnable ping bot.
 
-[Release notes](https://github.com/itssuross/silicord/releases/tag/v0.1.0) · [Tagged changelog](https://github.com/itssuross/silicord/blob/v0.1.0/CHANGELOG.md)
+[Release notes](https://github.com/SilicordHQ/silicord/releases/tag/v0.1.0) · [Tagged changelog](https://github.com/SilicordHQ/silicord/blob/v0.1.0/CHANGELOG.md)
 
 ## Support limits
 

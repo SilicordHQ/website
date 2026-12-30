@@ -4,7 +4,7 @@ The site is built from Git on Netlify. No token or framework credential is neede
 
 ## Configure the site
 
-1. In Netlify, import [itssuross/silicord-website](https://github.com/itssuross/silicord-website) from GitHub. Choose `main` as the production branch, use the repository root as the base directory, and leave the package directory unset. Keep `npm run build` as the build command and `dist` as the publish directory.
+1. In Netlify, import [SilicordHQ/silicord-website](https://github.com/SilicordHQ/silicord-website) from GitHub. Choose `main` as the production branch, use the repository root as the base directory, and leave the package directory unset. Keep `npm run build` as the build command and `dist` as the publish directory.
 2. Confirm the public hostname assigned to this project, or attach the intended custom domain. Verify any custom DNS configuration and that Netlify can serve the intended hostname over HTTPS. Do not assume a particular `netlify.app` subdomain is available.
 3. Set the **builds** environment variable `SILICORD_SITE_URL` for the **Production** context to that confirmed HTTPS origin. Use the origin only, with no path, query, fragment, or credentials. For example, `https://docs.example.test` illustrates the format but is not a deployment value. If an initial Git-triggered build runs before the variable is set, it fails deliberately; retry the production build after setting it.
 4. Keep Git-triggered builds and automatic publishing enabled for `main`. Netlify reads Node.js 26.15.1 from `.node-version` and npm 11.21.3 from `NPM_VERSION` in `netlify.toml`. It does not use fnm on the build host, run Swift, or need a server adapter, GitHub Actions, or an artifact download.

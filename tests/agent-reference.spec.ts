@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test';
 const release = 'v0.4.0';
 const version = `/reference/${release}`;
 const commit = '51109908a048833a21a028fd79ecbb7cf58205e4';
-const source = 'https://github.com/itssuross/silicord';
+const source = 'https://github.com/SilicordHQ/silicord';
 const catalog = `${version}/markdown/index.md`;
 const threadAPI = `${version}/markdown/api/discordrestclient--discord-thread-endpoints.md`;
 const metadata = JSON.parse(readFileSync(`reference-artifacts/${release}/provenance.json`, 'utf8'));
@@ -12,8 +12,14 @@ const metadata = JSON.parse(readFileSync(`reference-artifacts/${release}/provena
 test('latest release, exact installation, and agent resources are discoverable', async ({ page, request }) => {
   await page.goto('/');
   await expect(page.getByRole('link', { name: 'Stable v0.4.0' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Silicord framework on GitHub' })).toHaveAttribute('href', source);
   await page.goto('/installation/');
-  await expect(page.getByRole('figure', { name: 'Package.swift' }).locator('pre')).toContainText('exact: "0.4.0"');
+  const manifest = page.getByRole('figure', { name: 'Package.swift' }).locator('pre');
+  await expect(manifest).toContainText(`url: "${source}.git"`);
+  await expect(manifest).toContainText('exact: "0.4.0"');
+  await expect(page.getByRole('link', { name: 'Edit page' })).toHaveAttribute(
+    'href', 'https://github.com/SilicordHQ/silicord-website/edit/main/src/content/docs/installation.md',
+  );
   await expect(page.getByRole('link', { name: release, exact: true })).toHaveAttribute(
     'href', `${source}/releases/tag/${release}`,
   );
@@ -28,6 +34,8 @@ test('latest release, exact installation, and agent resources are discoverable',
   const index = await discovery.text();
   expect(index).toContain(`Latest stable: ${release}`);
   expect(index).toContain(`${source}/tree/${commit}`);
+  expect(index).toContain(`${source}/releases/tag/${release}`);
+  expect(index).not.toContain(metadata.frameworkRepository);
   expect(index).toContain('/reference/v0.3.0/documentation/silicord/');
   expect(index).toContain(catalog);
   expect(index.length).toBeLessThan(4_096);
@@ -35,8 +43,10 @@ test('latest release, exact installation, and agent resources are discoverable',
   const latest = await request.get('/llms-full.txt');
   const pinned = await request.get(`${version}/llms-full.txt`);
   expect(latest.ok() && pinned.ok()).toBe(true);
-  expect(await latest.body()).toEqual(await pinned.body());
   const full = await pinned.text();
+  const latestFull = await latest.text();
+  expect(latestFull).toBe(full.replaceAll(metadata.frameworkRepository, source));
+  expect(latestFull).toContain(`url: "${source}.git"`);
   expect(full).toContain(`# Silicord ${release}`);
   expect(full).toContain('## Guild resources and threads');
   expect(full).toContain(threadAPI);
@@ -50,7 +60,7 @@ test('latest release, exact installation, and agent resources are discoverable',
   expect(api).toContain('func startThread(in parent: ChannelID');
   expect(api).toContain('before: DiscordThreadArchiveCursor? = nil');
   expect(api).toContain('before: ChannelID? = nil');
-  expect(api).toContain(`${source}/blob/${commit}/Sources/Silicord/REST/DiscordThreadEndpoints.swift#L`);
+  expect(api).toContain(`${metadata.frameworkRepository}/blob/${commit}/Sources/Silicord/REST/DiscordThreadEndpoints.swift#L`);
   const snapshot = await request.get(`${version}/markdown/guides/installation.md`);
   expect(snapshot.ok()).toBe(true);
   expect(await snapshot.text()).toContain('exact: "0.4.0"');
@@ -79,7 +89,7 @@ test('every Markdown declaration has matching versioned DocC and source provenan
       expect(existsSync(`dist${version}/${relative}/index.html`), href).toBe(true);
       expect(remote, href).toBe(json.metadata.remoteSource?.url);
       if (remote) {
-        expect(remote.startsWith(`${source}/blob/${commit}/Sources/Silicord/`), href).toBe(true);
+        expect(remote.startsWith(`${metadata.frameworkRepository}/blob/${commit}/Sources/Silicord/`), href).toBe(true);
         expect(remote, href).toMatch(/#L\d+$/);
         sources++;
       }

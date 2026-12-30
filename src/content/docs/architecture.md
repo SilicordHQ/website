@@ -15,7 +15,7 @@ Silicord has three data paths: bot-authenticated HTTP requests, WebSocket event 
 
 The scheduler initially identifies a request by method, route shape, and major resource ID. It learns Discord's bucket IDs from responses and shares limits between routes mapped to the same bucket for that resource. This is why a raw route must distinguish a major parameter from an ordinary ID. The scheduler also tracks a global cooldown and caps queued requests and tracked state. Cancellation removes queued waiters; an already transmitted request may still take effect.
 
-Quota is updated from the response associated with a request in flight. A late reply does not move the active route binding back to an older bucket. Guild emoji operations use stricter per-guild serialization and cooldown rather than relying on ordinary quota headers. See [REST errors and rate limits](/guides/rest/#errors-and-rate-limits) and the [tagged scheduler source](https://github.com/itssuross/silicord/blob/v0.4.0/Sources/Silicord/REST/RESTRateLimiter.swift).
+Quota is updated from the response associated with a request in flight. A late reply does not move the active route binding back to an older bucket. Guild emoji operations use stricter per-guild serialization and cooldown rather than relying on ordinary quota headers. See [REST errors and rate limits](/guides/rest/#errors-and-rate-limits) and the [tagged scheduler source](https://github.com/SilicordHQ/silicord/blob/v0.4.0/Sources/Silicord/REST/RESTRateLimiter.swift).
 
 ## How the Gateway keeps receiving events
 

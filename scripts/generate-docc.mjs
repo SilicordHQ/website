@@ -5,7 +5,9 @@ import { arch, platform } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { generateMarkdown } from './generate-reference-markdown.mjs';
-import { artifactDigest, artifacts, commitPattern, frameworkRepository, releasePattern } from './docc-artifacts.mjs';
+import {
+  artifactDigest, artifacts, commitPattern, frameworkRepository, referenceSourceRepository, releasePattern,
+} from './docc-artifacts.mjs';
 
 const [version, commit] = process.argv.slice(2);
 if (process.argv.length !== 4 || !releasePattern.test(version) || !commitPattern.test(commit)) {
@@ -53,7 +55,8 @@ try {
   const release = join(work, version);
   const site = join(release, 'site');
   const hostingBasePath = `/reference/${version}/`;
-  const sourceBase = `${frameworkRepository}/blob/${commit}/`;
+  const sourceRepository = referenceSourceRepository(version);
+  const sourceBase = `${sourceRepository}/blob/${commit}/`;
   await mkdir(release);
   run('xcrun', [
     'docc', 'convert', 'Sources/Silicord/Silicord.docc',
@@ -124,11 +127,11 @@ try {
 
   let markdown;
   if (!current || current.markdown) {
-    const coverage = await generateMarkdown({ release, version, commit, repository: frameworkRepository, graph, rendered });
+    const coverage = await generateMarkdown({ release, version, commit, repository: sourceRepository, graph, rendered });
     markdown = { ...coverage, sha256: await artifactDigest(pathToFileURL(join(release, 'agent') + '/')) };
   }
   const metadata = {
-    version, frameworkRepository, frameworkCommit: commit, swift, xcode, module: graph.module.name,
+    version, frameworkRepository: sourceRepository, frameworkCommit: commit, swift, xcode, module: graph.module.name,
     hostingBasePath, symbols: graph.symbols.length, sourceLinks, sha256, markdown,
   };
   if (current) {

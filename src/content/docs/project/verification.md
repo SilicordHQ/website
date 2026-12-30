@@ -7,15 +7,15 @@ sidebar:
 
 ## v0.4.0 release evidence
 
-The [pinned qualification and release record](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#v040-qualification-mission-028) reports warnings-as-errors builds, offline correctness and sanitizer runs, and an independent consumer. Qualification ran on arm64 macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. The macOS 26.6 deployment floor was checked at build time, not on a 26.6 runtime.
+The [pinned qualification and release record](https://github.com/SilicordHQ/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#v040-qualification-mission-028) reports warnings-as-errors builds, offline correctness and sanitizer runs, and an independent consumer. Qualification ran on arm64 macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. The macOS 26.6 deployment floor was checked at build time, not on a 26.6 runtime.
 
-The [dedicated-guild probe](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#dedicated-live-verification) exercised selected guild, channel, role, member, public thread, and forum operations. It matched 24 identity-scoped dispatches in one uninterrupted session and confirmed removal of the resources it created. This is not coverage of every typed endpoint or event. Private archives, other-user thread membership changes, guild updates and removal, forced reconnects, induced rate limits, and interaction execution were not exercised live in that mission.
+The [dedicated-guild probe](https://github.com/SilicordHQ/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#dedicated-live-verification) exercised selected guild, channel, role, member, public thread, and forum operations. It matched 24 identity-scoped dispatches in one uninterrupted session and confirmed removal of the resources it created. This is not coverage of every typed endpoint or event. Private archives, other-user thread membership changes, guild updates and removal, forced reconnects, induced rate limits, and interaction execution were not exercised live in that mission.
 
-[Fixture measurements](https://github.com/itssuross/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#comparative-performance) show higher decoding and buffering costs for typed resource events than for the old unknown-event path, especially with large snapshots and mixed resource and interaction traffic. They are not production throughput or latency guarantees.
+[Fixture measurements](https://github.com/SilicordHQ/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#comparative-performance) show higher decoding and buffering costs for typed resource events than for the old unknown-event path, especially with large snapshots and mixed resource and interaction traffic. They are not production throughput or latency guarantees.
 
 ## Historical v0.3.0 evidence
 
-These results come from the [tagged v0.3.0 verification record](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#v030-verification). The website does not rerun framework benchmarks or live tests. The measurements describe the tested fixture workloads, not Discord network throughput or production latency.
+These results come from the [tagged v0.3.0 verification record](https://github.com/SilicordHQ/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#v030-verification). The website does not rerun framework benchmarks or live tests. The measurements describe the tested fixture workloads, not Discord network throughput or production latency.
 
 ## Test environment and method
 
@@ -36,7 +36,7 @@ Rates below are in **thousands of operations per second**. The latency column pr
 
 Prepared routing starts with decoded inputs and bound IDs, and does not run handlers. The burst test injects 12 slash commands and four autocomplete requests. The mixed workload adds 16 message creates and 16 unknown dispatches to each burst, but its reported rate counts only interactions. Retained response state may fill before workers saturate under sustained traffic; the bursts do not model holding every response until token expiry.
 
-In the [paired comparison](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#contemporaneous-v020-comparison), rates for the common Snowflake, REST, and Gateway workloads changed by no more than 1.2% in the combined samples. Some changes varied in direction across process pairs. The ranges are observed extremes, not confidence intervals or equivalence bounds. Scheduling, temperature, and build layout can affect the readings; they do not establish a speedup or regression attributable to one change.
+In the [paired comparison](https://github.com/SilicordHQ/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#contemporaneous-v020-comparison), rates for the common Snowflake, REST, and Gateway workloads changed by no more than 1.2% in the combined samples. Some changes varied in direction across process pairs. The ranges are observed extremes, not confidence intervals or equivalence bounds. Scheduling, temperature, and build layout can affect the readings; they do not establish a speedup or regression attributable to one change.
 
 ## Resource and stress observations
 
@@ -48,7 +48,7 @@ In the [paired comparison](https://github.com/itssuross/silicord/blob/v0.3.0/Doc
 
 The release record reports dedicated-guild checks for guild command management, slash commands including grouped arguments, both context menus, autocomplete, immediate and deferred replies, and original and follow-up message operations. The first nested invocation check did not pass; the harness was corrected and the rerun verified it. The probe reconciled temporary resources. Guild permission listing worked, but the test command had no command-specific override and no permission writes were attempted.
 
-Global deployment, induced network failure or rate limiting, and a macOS 26.6 runtime were not checked live. See the [live evidence and limitations](https://github.com/itssuross/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#live-command-and-interaction-verification) and [supported configurations](/project/releases/#support-limits).
+Global deployment, induced network failure or rate limiting, and a macOS 26.6 runtime were not checked live. See the [live evidence and limitations](https://github.com/SilicordHQ/silicord/blob/v0.3.0/Docs/ReleaseVerification.md#live-command-and-interaction-verification) and [supported configurations](/project/releases/#support-limits).
 
 ## Website examples
 

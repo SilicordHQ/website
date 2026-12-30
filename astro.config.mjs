@@ -25,9 +25,9 @@ export default defineConfig({
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
       ],
       social: [
-        { icon: 'github', label: 'Silicord framework on GitHub', href: 'https://github.com/itssuross/silicord' },
+        { icon: 'github', label: 'Silicord framework on GitHub', href: 'https://github.com/SilicordHQ/silicord' },
       ],
-      editLink: { baseUrl: 'https://github.com/itssuross/silicord-website/edit/main/' },
+      editLink: { baseUrl: 'https://github.com/SilicordHQ/silicord-website/edit/main/' },
       sidebar: [
         {
           label: 'Getting started',
