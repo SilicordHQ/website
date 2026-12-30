@@ -27,7 +27,7 @@ export default defineConfig({
       social: [
         { icon: 'github', label: 'Silicord framework on GitHub', href: 'https://github.com/SilicordHQ/silicord' },
       ],
-      editLink: { baseUrl: 'https://github.com/SilicordHQ/silicord-website/edit/main/' },
+      editLink: { baseUrl: 'https://github.com/SilicordHQ/website/edit/main/' },
       sidebar: [
         {
           label: 'Getting started',

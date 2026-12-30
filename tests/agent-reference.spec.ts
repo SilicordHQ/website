@@ -18,7 +18,7 @@ test('latest release, exact installation, and agent resources are discoverable',
   await expect(manifest).toContainText(`url: "${source}.git"`);
   await expect(manifest).toContainText('exact: "0.4.0"');
   await expect(page.getByRole('link', { name: 'Edit page' })).toHaveAttribute(
-    'href', 'https://github.com/SilicordHQ/silicord-website/edit/main/src/content/docs/installation.md',
+    'href', 'https://github.com/SilicordHQ/website/edit/main/src/content/docs/installation.md',
   );
   await expect(page.getByRole('link', { name: release, exact: true })).toHaveAttribute(
     'href', `${source}/releases/tag/${release}`,
