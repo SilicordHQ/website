@@ -1,45 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title">
-  <title id="title">Silicord — winged bot</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="32" height="32" role="img" aria-labelledby="silicord-icon">
+  <title id="silicord-icon">Silicord robot</title>
   <defs>
-    <linearGradient id="ember" gradientUnits="userSpaceOnUse" x1="451" y1="-4" x2="573" y2="1028">
-      <stop stop-color="#FFA62C"/>
-      <stop offset=".39" stop-color="#F95724"/>
-      <stop offset=".73" stop-color="#F3291D"/>
-      <stop offset="1" stop-color="#E9101C"/>
+    <linearGradient id="sc-mini-tile" x2="0" y2="1">
+      <stop stop-color="#fc9f22"/>
+      <stop offset=".32" stop-color="#fa6722"/>
+      <stop offset=".66" stop-color="#f83827"/>
+      <stop offset="1" stop-color="#ed0e2e"/>
     </linearGradient>
+    <linearGradient id="sc-mini-ivory" x2="0" y2="1">
+      <stop stop-color="#fffcf6"/>
+      <stop offset=".45" stop-color="#fceee7"/>
+      <stop offset="1" stop-color="#f7cab9"/>
+    </linearGradient>
+    <radialGradient id="sc-mini-shade">
+      <stop stop-color="#93030a" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#93030a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <path fill="url(#ember)" d="
-    M 312 0 H 712
-    C 811 0 858 10 906 40 C 938 60 964 86 984 118 C 1014 166 1024 213 1024 312
-    V 712
-    C 1024 811 1014 858 984 906 C 964 938 938 964 906 984 C 858 1014 811 1024 712 1024
-    H 312
-    C 213 1024 166 1014 118 984 C 86 964 60 938 40 906 C 10 858 0 811 0 712
-    V 312
-    C 0 213 10 166 40 118 C 60 86 86 60 118 40 C 166 10 213 0 312 0 Z"/>
-  <!-- The eyes are cut out of the white shape, revealing the tile. -->
-  <path fill="#fff" fill-rule="evenodd" d="
-    M 512 364
-    C 473 364 433 366 397 371
-    L 412 329 Q 419 310 400 310 H 368 Q 352 310 342 326
-    L 294 404 Q 280 427 271 462
-    L 88 380
-    C 96 435 116 472 159 492
-    L 250 533 Q 248 555 248 580
-    L 134 529 C 145 575 165 605 203 622 L 250 643
-    L 314 688 Q 336 704 368 704 H 422
-    Q 442 704 458 714 L 502 742 Q 506 745 512 745
-    Q 518 745 522 742 L 566 714 Q 582 704 602 704 H 656 Q 688 704 710 688
-    L 774 643 L 821 622 C 859 605 879 575 890 529
-    L 776 580 Q 776 555 774 533
-    L 865 492 C 908 472 928 435 936 380
-    L 753 462 Q 744 427 730 404
-    L 682 326 Q 672 310 656 310 H 624 Q 605 310 612 329 L 627 371
-    C 591 366 551 364 512 364 Z
-    M 416 456
-    C 438 456 456 474 456 496 V 556 C 456 578 438 596 416 596
-    C 394 596 376 578 376 556 V 496 C 376 474 394 456 416 456 Z
-    M 608 456
-    C 586 456 568 474 568 496 V 556 C 568 578 586 596 608 596
-    C 630 596 648 578 648 556 V 496 C 648 474 630 456 608 456 Z"/>
+  <rect width="16" height="16" rx="3.5" fill="url(#sc-mini-tile)"/>
+  <ellipse cx="8" cy="10.5" rx="6.6" ry="4.9" fill="url(#sc-mini-shade)"/>
+  <path d="M7.59 3.9 H8.41 L8.46 5.2 H7.54Z" fill="#fff3df"/>
+  <circle cx="8" cy="3.23" r=".93" fill="#fff3d9"/>
+  <path fill="url(#sc-mini-ivory)" d="M8 4.65 C4.56 4.65 3.54 5.86 3.54 8.91
+    C3.54 11.99 4.2 12.99 8 12.99 C11.8 12.99 12.46 11.99 12.46 8.91
+    C12.46 5.86 11.44 4.65 8 4.65Z"/>
+  <path fill="url(#sc-mini-ivory)" d="M3.6 7 C2.87 7 2.22 7.94 2.22 9 C2.22 10.14 2.88 11 3.6 11
+    Q4 11 4 9 Q4 7 3.6 7Z M12.4 7 C13.13 7 13.78 7.94 13.78 9
+    C13.78 10.14 13.12 11 12.4 11 Q12 11 12 9 Q12 7 12.4 7Z"/>
+  <g fill="#fa7700">
+    <rect x="3" y="8" width=".70" height="2" rx=".35"/>
+    <rect x="12.3" y="8" width=".70" height="2" rx=".35"/>
+  </g>
+  <path fill="#25080e" d="M8 6.64 C5.18 6.64 4.4 6.98 4.4 9
+    C4.4 11.05 5.13 11.43 8 11.43 C10.87 11.43 11.6 11.05 11.6 9
+    C11.6 6.98 10.82 6.64 8 6.64Z"/>
+  <g fill="#ffebbc">
+    <rect x="5.97" y="8" width="1.06" height="2.05" rx=".53"/>
+    <rect x="8.97" y="8" width="1.06" height="2.05" rx=".53"/>
+  </g>
 </svg>

@@ -1,28 +1,39 @@
 :root {
   --sl-font: system-ui, sans-serif;
   --sl-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
-  --sl-color-accent-low: #102f3e;
-  --sl-color-accent: #72d3ec;
-  --sl-color-accent-high: #c8f0fa;
-  --silicord-grid: #72d3ec18;
-  --silicord-panel: #101e29;
-  --silicord-panel-edge: #345361;
+  --sl-color-accent-low: #3a241c;
+  --sl-color-accent: #ffac31;
+  --sl-color-accent-high: #ffc89f;
+  --sl-color-text-accent: var(--sl-color-accent);
+  --silicord-hero-gradient: linear-gradient(100deg, #ffac31, #ff7622 56%, #ff4025);
+  --silicord-action-ink: #241610;
+  --silicord-action-hover: #ff7622;
+  --silicord-grid: #ffac311c;
+  --silicord-panel: #261c1a;
+  --silicord-panel-edge: #a4644d;
 }
 
 :root[data-theme='light'] {
-  --sl-color-accent-low: #dcedf4;
-  --sl-color-accent: #126282;
-  --sl-color-accent-high: #10445a;
-  --silicord-grid: #12628213;
-  --silicord-panel: #f1f7fa;
-  --silicord-panel-edge: #a4bfcb;
+  --sl-color-accent-low: #ffe7d9;
+  --sl-color-accent: #a33217;
+  --sl-color-accent-high: #82251b;
+  --silicord-hero-gradient: linear-gradient(100deg, #b14912, #b7331e 56%, #a92332);
+  --silicord-action-ink: #fff4e8;
+  --silicord-action-hover: var(--sl-color-accent-high);
+  --silicord-grid: #a3321718;
+  --silicord-panel: #fff4e8;
+  --silicord-panel-edge: #a8664d;
 }
 
 .sl-markdown-content a:not(:where(.not-content *)) {
   text-underline-offset: 0.18em;
 }
 
-:where(a, button, summary, select):focus-visible {
+.sl-markdown-content a:hover:not(:where(.not-content *)) {
+  color: var(--sl-color-accent-high);
+}
+
+:where(a, button, input, summary, select):focus-visible {
   outline: 2px solid var(--sl-color-accent);
   outline-offset: 3px;
 }
@@ -43,6 +54,16 @@
   color: var(--sl-color-accent-high);
 }
 
+@media (forced-colors: none) {
+  @supports (background-clip: text) {
+    [data-has-hero] .hero h1 span {
+      background-image: var(--silicord-hero-gradient);
+      background-clip: text;
+      color: transparent;
+    }
+  }
+}
+
 [data-has-hero] .hero .tagline {
   max-inline-size: 47ch;
   font-size: clamp(1rem, 1.5vw, 1.2rem);
@@ -55,6 +76,24 @@
 
 [data-has-hero] .hero .actions a {
   border-radius: 0.5rem;
+}
+
+[data-has-hero] .hero .actions .primary {
+  color: var(--silicord-action-ink);
+}
+
+[data-has-hero] .hero .actions .primary:hover {
+  background-color: var(--silicord-action-hover);
+  border-color: var(--silicord-action-hover);
+}
+
+[data-has-hero] .hero .actions .secondary {
+  color: var(--sl-color-accent-high);
+  border-color: var(--silicord-panel-edge);
+}
+
+[data-has-hero] .hero .actions .secondary:hover {
+  background-color: var(--sl-color-accent-low);
 }
 
 [data-has-hero] .hero > .hero-html {

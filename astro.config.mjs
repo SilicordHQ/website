@@ -14,7 +14,7 @@ export default defineConfig({
       description: 'Documentation for Silicord, a Swift library for Discord bots on Apple Silicon.',
       defaultLocale: 'root',
       locales: { root: { label: 'English', lang: 'en' } },
-      logo: { src: './public/favicon.svg' },
+      logo: { src: './public/silicord.svg' },
       favicon: '/favicon.svg',
       customCss: ['./src/styles/theme.css'],
       components: { Search: './src/components/Search.astro' },
