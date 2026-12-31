@@ -21,4 +21,11 @@ These docs cover Silicord [v0.4.0](/project/releases/). Silicord is pre-1.0; che
 
 - [API reference](/reference/) links to the versioned Swift DocC, Markdown references, and tagged source.
 - [Versions and changelog](/project/releases/) and [release verification](/project/verification/) describe what shipped and how it was tested. Check the [support limits](/project/releases/#support-limits) for your use case.
-- [Contributing](/project/contributing/) directs documentation and framework changes to the right repositories.
+- [Contributing](/project/contributing/) directs changes to the right repositories.
+
+## Ecosystem and support
+
+- [Standalone examples](https://github.com/SilicordHQ/examples) are independent SwiftPM packages, separate from the tagged framework examples above.
+- [Bot template](https://github.com/SilicordHQ/bot-template) is a SwiftPM starter for your own slash-command bot.
+- [Community bot](https://github.com/SilicordHQ/community-bot) is the official Silicord Discord bot. Its [v0.1.0 release](https://github.com/SilicordHQ/community-bot/releases/tag/v0.1.0) is published on GitHub; it does not indicate whether the bot is running.
+- [Join the Silicord Discord](https://discord.gg/Pe9BpwgtZr) for non-sensitive questions and discussion, or see [support and issue reporting](https://github.com/SilicordHQ/.github/blob/main/SUPPORT.md).

@@ -26,6 +26,7 @@ export default defineConfig({
       ],
       social: [
         { icon: 'github', label: 'Silicord framework on GitHub', href: 'https://github.com/SilicordHQ/silicord' },
+        { icon: 'discord', label: 'Join the Silicord Discord', href: 'https://discord.gg/Pe9BpwgtZr' },
       ],
       editLink: { baseUrl: 'https://github.com/SilicordHQ/website/edit/main/' },
       sidebar: [
@@ -59,6 +60,14 @@ export default defineConfig({
         {
           label: 'Project information',
           items: [{ autogenerate: { directory: 'project' } }],
+        },
+        {
+          label: 'Ecosystem',
+          items: [
+            { label: 'Standalone examples', link: 'https://github.com/SilicordHQ/examples' },
+            { label: 'Bot template', link: 'https://github.com/SilicordHQ/bot-template' },
+            { label: 'Community bot', link: 'https://github.com/SilicordHQ/community-bot' },
+          ],
         },
       ],
     }),

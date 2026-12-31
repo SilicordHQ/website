@@ -2,6 +2,8 @@
 
 The documentation site for [Silicord](https://github.com/SilicordHQ/silicord), a Swift library for Discord bots on Apple Silicon. The current guides cover [v0.4.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.4.0). The initial content covered [v0.3.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.3.0) at `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3`. The framework and website are maintained in separate repositories.
 
+[Live documentation](https://silicord.netlify.app/) · [Discord community](https://discord.gg/Pe9BpwgtZr) · [Examples](https://github.com/SilicordHQ/examples) · [Bot template](https://github.com/SilicordHQ/bot-template) · [Community bot](https://github.com/SilicordHQ/community-bot)
+
 ## Local development
 
 The Node.js pin is `.node-version` (26.15.1). In a shell already initialized for fnm, select the repository pin and verify Node.js and npm before installing. The npm version is 11.21.3, pinned in `package.json` and `netlify.toml`.

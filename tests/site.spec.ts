@@ -66,9 +66,22 @@ test('mobile navigation and local search work', async ({ page }) => {
   await page.goto('/');
   await page.keyboard.press('Tab');
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
+  const ecosystem = page.getByRole('region', { name: 'Silicord ecosystem' });
+  await expect(ecosystem.getByRole('link', { name: 'Join the Silicord Discord' }))
+    .toHaveAttribute('href', 'https://discord.gg/Pe9BpwgtZr');
   await page.getByRole('link', { name: 'Browse all sections' }).click();
   await page.getByRole('button', { name: 'Menu' }).click();
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Installation', exact: true }).click();
+  const sidebar = page.getByRole('navigation', { name: 'Main' });
+  for (const [name, repository] of [
+    ['Standalone examples', 'examples'],
+    ['Bot template', 'bot-template'],
+    ['Community bot', 'community-bot'],
+  ]) {
+    const expected = `https://github.com/SilicordHQ/${repository}`;
+    await expect(sidebar.getByRole('link', { name, exact: true })).toBeVisible();
+    await expect(sidebar.getByRole('link', { name, exact: true })).toHaveAttribute('href', expected);
+  }
+  await sidebar.getByRole('link', { name: 'Installation', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Installation' })).toBeVisible();
   await page.getByRole('link', { name: 'Set up a Discord test application' }).click();
   await page.getByRole('link', { name: 'run the ping bot and slash command examples' }).click();
@@ -86,6 +99,10 @@ test('mobile navigation and local search work', async ({ page }) => {
 test('desktop sidebar, theme selection, and keyboard search work', async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 900 });
   await page.goto('/docs/');
+  await expect(page.getByRole('banner').getByRole('link', { name: 'Join the Silicord Discord' }))
+    .toHaveAttribute('href', 'https://discord.gg/Pe9BpwgtZr');
+  await expect(page.getByRole('main').getByRole('link', { name: 'v0.1.0 release' }))
+    .toHaveAttribute('href', 'https://github.com/SilicordHQ/community-bot/releases/tag/v0.1.0');
   const sidebar = page.getByRole('navigation', { name: 'Main' });
   for (const group of ['Getting started', 'Fundamentals', 'Guides', 'API reference', 'Project information']) {
     await expect(sidebar.getByText(group, { exact: true })).toBeVisible();
