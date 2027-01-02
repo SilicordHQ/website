@@ -1,0 +1,292 @@
+{
+  "abstract" : [
+    {
+      "text" : "A Discord channel identifier.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/ChannelID"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord9ChannelIDa",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "typealias"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ChannelID"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ChannelID"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "Snowflake.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Snowflake.swift#L121"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Type Alias",
+    "symbolKind" : "typealias",
+    "title" : "ChannelID"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "typealias"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ChannelID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord9SnowflakeV",
+              "text" : "Snowflake"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO",
+              "text" : "SnowflakeKind"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/Channel",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13SnowflakeKindO7ChannelO",
+              "text" : "Channel"
+            },
+            {
+              "kind" : "text",
+              "text" : ">"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/channelid"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/ChannelID": {
+  "abstract" : [
+    {
+      "text" : "A Discord channel identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ChannelID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/ChannelID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ChannelID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ChannelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/channelid"
+},
+"doc://Silicord/documentation/Silicord/Snowflake": {
+  "abstract" : [
+    {
+      "text" : "An unsigned 64-bit Discord identifier scoped to a resource kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/Snowflake",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Snowflake"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Snowflake",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflake"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind": {
+  "abstract" : [
+    {
+      "text" : "Type markers that distinguish Discord resource identifiers at compile time.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SnowflakeKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind"
+},
+"doc://Silicord/documentation/Silicord/SnowflakeKind/Channel": {
+  "abstract" : [
+    {
+      "text" : "The kind of a channel identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Channel"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/SnowflakeKind\/Channel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Channel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SnowflakeKind.Channel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/snowflakekind\/channel"
+}
+}
+}

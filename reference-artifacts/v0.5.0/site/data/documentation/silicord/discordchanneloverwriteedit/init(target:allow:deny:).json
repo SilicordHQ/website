@@ -1,0 +1,472 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelOverwriteEdit"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelOverwriteEdit\/init(target:allow:deny:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord27DiscordChannelOverwriteEditV6target5allow4denyAcA0bcD6TargetO_AA0B10GuildFieldOyAA0B14PermissionBitsVGAMtcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "target"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord29DiscordChannelOverwriteTargetO",
+        "text" : "DiscordChannelOverwriteTarget"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "allow"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord17DiscordGuildFieldO",
+        "text" : "DiscordGuildField"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+        "text" : "DiscordPermissionBits"
+      },
+      {
+        "kind" : "text",
+        "text" : ">, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "deny"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord17DiscordGuildFieldO",
+        "text" : "DiscordGuildField"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+        "text" : "DiscordPermissionBits"
+      },
+      {
+        "kind" : "text",
+        "text" : ">)"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordChannelPermissionOverwrite.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/REST\/DiscordChannelPermissionOverwrite.swift#L61"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(target:allow:deny:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "target"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelOverwriteTarget",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord29DiscordChannelOverwriteTargetO",
+              "text" : "DiscordChannelOverwriteTarget"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "allow"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildField",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord17DiscordGuildFieldO",
+              "text" : "DiscordGuildField"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPermissionBits",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+              "text" : "DiscordPermissionBits"
+            },
+            {
+              "kind" : "text",
+              "text" : "> = .omitted, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "deny"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildField",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord17DiscordGuildFieldO",
+              "text" : "DiscordGuildField"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPermissionBits",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+              "text" : "DiscordPermissionBits"
+            },
+            {
+              "kind" : "text",
+              "text" : "> = .omitted)"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordchanneloverwriteedit\/init(target:allow:deny:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelOverwriteEdit": {
+  "abstract" : [
+    {
+      "text" : "A permission overwrite to set or include in a guild channel request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelOverwriteEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelOverwriteEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelOverwriteEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannelOverwriteEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneloverwriteedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelOverwriteEdit/init(target:allow:deny:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "target"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord29DiscordChannelOverwriteTargetO",
+      "text" : "DiscordChannelOverwriteTarget"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "allow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordGuildFieldO",
+      "text" : "DiscordGuildField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+      "text" : "DiscordPermissionBits"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "deny"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord17DiscordGuildFieldO",
+      "text" : "DiscordGuildField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+      "text" : "DiscordPermissionBits"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelOverwriteEdit\/init(target:allow:deny:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(target:allow:deny:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneloverwriteedit\/init(target:allow:deny:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordChannelOverwriteTarget": {
+  "abstract" : [
+    {
+      "text" : "The role or member whose permissions are overridden in a channel.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelOverwriteTarget"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordChannelOverwriteTarget",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordChannelOverwriteTarget"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordChannelOverwriteTarget",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordchanneloverwritetarget"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildField": {
+  "abstract" : [
+    {
+      "text" : "A change to an optional, nullable guild resource setting.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildField"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildField",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildField"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildField",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildfield"
+},
+"doc://Silicord/documentation/Silicord/DiscordPermissionBits": {
+  "abstract" : [
+    {
+      "text" : "A lossless decimal Discord permission bitset, without a fixed numeric width.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPermissionBits"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPermissionBits",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPermissionBits"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPermissionBits",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpermissionbits"
+}
+}
+}

@@ -1,0 +1,921 @@
+{
+  "abstract" : [
+    {
+      "text" : "A complete definition for a slash command or a context menu command.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord35DiscordApplicationCommandDefinitionV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordApplicationCommandDefinition"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordApplicationCommandDefinition"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandDefinition.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Commands\/DiscordApplicationCommandDefinition.swift#L34"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordApplicationCommandDefinition"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordApplicationCommandDefinition"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Application-commands",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/ApplicationCommandID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandREST",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandScope",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArgument",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPatch",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommand",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError"
+      ],
+      "title" : "Application commands"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/init(_:name:defaultMemberPermissions:installationTypes:contexts:isAgeRestricted:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/contexts",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/defaultMemberPermissions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/installationTypes",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/isAgeRestricted",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/kind-swift.property",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/name"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/Kind-swift.enum"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordapplicationcommanddefinition"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/ApplicationCommandID": {
+  "abstract" : [
+    {
+      "text" : "A Discord application command identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationCommandID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/ApplicationCommandID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationCommandID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ApplicationCommandID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/applicationcommandid"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommand": {
+  "abstract" : [
+    {
+      "text" : "A command returned by Discord, including its server-assigned identity and revision.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommand"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition": {
+  "abstract" : [
+    {
+      "text" : "A complete definition for a slash command or a context menu command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandDefinition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/Kind-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The command kind and the fields it supports.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/Kind-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandDefinition.Kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/kind-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/contexts": {
+  "abstract" : [
+    {
+      "text" : "Invocation surfaces supported by the command. Omission leaves the default to Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contexts"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordCommandContextO",
+      "text" : "DiscordCommandContext"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/contexts",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contexts",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/contexts"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/defaultMemberPermissions": {
+  "abstract" : [
+    {
+      "text" : "The default member permission requirement. The decimal value ",
+      "type" : "text"
+    },
+    {
+      "code" : "\"0\"",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " disables",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "use by default except for administrators or members with an explicit override.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "defaultMemberPermissions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordCommandFieldO",
+      "text" : "DiscordCommandField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+      "text" : "DiscordPermissionBits"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/defaultMemberPermissions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "defaultMemberPermissions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/defaultmemberpermissions"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/init(_:name:defaultMemberPermissions:installationTypes:contexts:isAgeRestricted:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a definition. REST operations omit installation types and contexts on guild writes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord35DiscordApplicationCommandDefinitionV4KindO",
+      "text" : "Kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCommandTextV",
+      "text" : "DiscordCommandText"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "defaultMemberPermissions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordCommandFieldO",
+      "text" : "DiscordCommandField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+      "text" : "DiscordPermissionBits"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "installationTypes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord26DiscordCommandInstallationO",
+      "text" : "DiscordCommandInstallation"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "contexts"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordCommandContextO",
+      "text" : "DiscordCommandContext"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isAgeRestricted"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/init(_:name:defaultMemberPermissions:installationTypes:contexts:isAgeRestricted:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:name:defaultMemberPermissions:installationTypes:contexts:isAgeRestricted:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/init(_:name:defaultmemberpermissions:installationtypes:contexts:isagerestricted:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/installationTypes": {
+  "abstract" : [
+    {
+      "text" : "Installations supported by the command. Omission leaves the default to Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "installationTypes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord26DiscordCommandInstallationO",
+      "text" : "DiscordCommandInstallation"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/installationTypes",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "installationTypes",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/installationtypes"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/isAgeRestricted": {
+  "abstract" : [
+    {
+      "text" : "Whether Discord should restrict the command to age-appropriate surfaces.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isAgeRestricted"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/isAgeRestricted",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isAgeRestricted",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/isagerestricted"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/kind-swift.property": {
+  "abstract" : [
+    {
+      "text" : "Determines the invocation surface and available definition fields.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord35DiscordApplicationCommandDefinitionV4KindO",
+      "text" : "Kind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/kind-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/kind-swift.property"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition/name": {
+  "abstract" : [
+    {
+      "text" : "The canonical command name and its translations.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord18DiscordCommandTextV",
+      "text" : "DiscordCommandText"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition\/name",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "name",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition\/name"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPatch": {
+  "abstract" : [
+    {
+      "text" : "A partial edit to an existing command. Supply its current kind, not a new kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPatch"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPatch",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPatch"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPatch",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpatch"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions": {
+  "abstract" : [
+    {
+      "text" : "Command permission overrides returned for an application in a guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandREST": {
+  "abstract" : [
+    {
+      "text" : "Bot-authenticated application command operations. All writes are explicit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandREST"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandREST",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandREST"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandREST",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandrest"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandScope": {
+  "abstract" : [
+    {
+      "text" : "The registration scope of a Discord application command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandScope"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandScope",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandScope"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandScope",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandscope"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError": {
+  "abstract" : [
+    {
+      "text" : "A command request rejected locally before contacting Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandValidationError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandValidationError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandArgument": {
+  "abstract" : [
+    {
+      "text" : "A leaf argument with settings specific to its Discord option type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArgument"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArgument",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArgument"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandArgument",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandargument"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

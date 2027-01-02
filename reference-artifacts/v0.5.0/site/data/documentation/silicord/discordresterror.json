@@ -1,0 +1,562 @@
+{
+  "abstract" : [
+    {
+      "text" : "A local REST failure. Non-successful HTTP responses instead throw ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAPIError",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord16DiscordRESTErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordRESTError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordRESTError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordRESTError.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/REST\/DiscordRESTError.swift#L37"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordRESTError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordRESTError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/authenticationRejected",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/decodingFailed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/emptyResponse",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/encodingFailed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/invalidBody",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/invalidRoute",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/invalidToken",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/nonHTTPResponse",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/overloaded",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/transportFailure(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordresterror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordAPIError": {
+  "abstract" : [
+    {
+      "text" : "A non-successful HTTP response from Discord or its edge.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAPIError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAPIError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAPIError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAPIError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapierror"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError": {
+  "abstract" : [
+    {
+      "text" : "A local REST failure. Non-successful HTTP responses instead throw ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAPIError",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRESTError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRESTError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordRESTError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/authenticationRejected": {
+  "abstract" : [
+    {
+      "text" : "An HTTP 401 disabled this client. Use a new client with valid credentials.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "authenticationRejected"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/authenticationRejected",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.authenticationRejected",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/authenticationrejected"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/decodingFailed": {
+  "abstract" : [
+    {
+      "text" : "A successful response body could not be decoded as the requested type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "decodingFailed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/decodingFailed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.decodingFailed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/decodingfailed"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/emptyResponse": {
+  "abstract" : [
+    {
+      "text" : "A JSON response was requested but the successful response body was empty.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "emptyResponse"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/emptyResponse",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.emptyResponse",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/emptyresponse"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/encodingFailed": {
+  "abstract" : [
+    {
+      "text" : "The body could not be encoded as JSON.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "encodingFailed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/encodingFailed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.encodingFailed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/encodingfailed"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/invalidBody": {
+  "abstract" : [
+    {
+      "text" : "The media type is missing or unsafe for use in an HTTP header.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidBody"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/invalidBody",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.invalidBody",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/invalidbody"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/invalidRoute": {
+  "abstract" : [
+    {
+      "text" : "The route contains a missing or unsafe component.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidRoute"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/invalidRoute",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.invalidRoute",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/invalidroute"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/invalidToken": {
+  "abstract" : [
+    {
+      "text" : "The bot token is empty or unsafe for use in an HTTP header.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidToken"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/invalidToken",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.invalidToken",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/invalidtoken"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/nonHTTPResponse": {
+  "abstract" : [
+    {
+      "text" : "The transport did not return an HTTP response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "nonHTTPResponse"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/nonHTTPResponse",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.nonHTTPResponse",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/nonhttpresponse"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/overloaded": {
+  "abstract" : [
+    {
+      "text" : "The client reached its local queue or rate-limit state capacity.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "overloaded"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/overloaded",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.overloaded",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/overloaded"
+},
+"doc://Silicord/documentation/Silicord/DiscordRESTError/transportFailure(_:)": {
+  "abstract" : [
+    {
+      "text" : "The request could not complete. Only the URL error code, if available, is retained.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transportFailure"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10Foundation8URLErrorV",
+      "text" : "URLError"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10Foundation8URLErrorV4CodeV",
+      "text" : "Code"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRESTError\/transportFailure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordRESTError.transportFailure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordresterror\/transportfailure(_:)"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,519 @@
+{
+  "abstract" : [
+    {
+      "text" : "Thread state included for a resolved thread.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord25DiscordInteractionChannelV14ThreadMetadataV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ThreadMetadata"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ThreadMetadata"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionResolvedData.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Interactions\/DiscordInteractionResolvedData.swift#L23"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordInteractionChannel.ThreadMetadata"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ThreadMetadata"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/archiveTimestamp",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/autoArchiveDuration",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/creationTimestamp",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/isArchived",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/isInvitable",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/isLocked"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel": {
+  "abstract" : [
+    {
+      "text" : "A channel snapshot sent with an interaction. It contains only the fields Discord supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionChannel"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionChannel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionChannel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct": {
+  "abstract" : [
+    {
+      "text" : "Thread state included for a resolved thread.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ThreadMetadata"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ThreadMetadata"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionChannel.ThreadMetadata",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/archiveTimestamp": {
+  "abstract" : [
+    {
+      "text" : "The ISO 8601 archive status timestamp as supplied by Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "archiveTimestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/archiveTimestamp",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "archiveTimestamp",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/archivetimestamp"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/autoArchiveDuration": {
+  "abstract" : [
+    {
+      "text" : "Inactive minutes before the thread is hidden.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "autoArchiveDuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/autoArchiveDuration",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "autoArchiveDuration",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/autoarchiveduration"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/creationTimestamp": {
+  "abstract" : [
+    {
+      "text" : "The ISO 8601 creation timestamp, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "creationTimestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/creationTimestamp",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "creationTimestamp",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/creationtimestamp"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/isArchived": {
+  "abstract" : [
+    {
+      "text" : "Whether the thread is archived.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isArchived"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/isArchived",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isArchived",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/isarchived"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/isInvitable": {
+  "abstract" : [
+    {
+      "text" : "Whether non-moderators can invite users to a private thread.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isInvitable"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/isInvitable",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isInvitable",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/isinvitable"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionChannel/ThreadMetadata-swift.struct/isLocked": {
+  "abstract" : [
+    {
+      "text" : "Whether the thread is locked.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isLocked"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionChannel\/ThreadMetadata-swift.struct\/isLocked",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isLocked",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionchannel\/threadmetadata-swift.struct\/islocked"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

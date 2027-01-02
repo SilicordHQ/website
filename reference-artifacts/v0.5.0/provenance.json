@@ -1,0 +1,18 @@
+{
+  "version": "v0.5.0",
+  "frameworkRepository": "https://github.com/SilicordHQ/silicord",
+  "frameworkCommit": "f6c095426d717f9044f0deecb4c5dbc91ccc6904",
+  "swift": "Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)",
+  "xcode": "Xcode 27.3 (27C47)",
+  "module": "Silicord",
+  "hostingBasePath": "/reference/v0.5.0/",
+  "symbols": 1940,
+  "sourceLinks": 1875,
+  "sha256": "a3bbc5691dbcf6ab751551d2b03d064e14eb7355542c81cfc1c19d158f33bdee",
+  "markdown": {
+    "symbols": 1940,
+    "guides": 13,
+    "apiPages": 214,
+    "sha256": "e62fd5d52256fcccb828870e674d0cf3f9a389dc9b0216ee51c6b99abe99ce18"
+  }
+}

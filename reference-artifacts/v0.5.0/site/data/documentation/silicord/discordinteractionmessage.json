@@ -1,0 +1,841 @@
+{
+  "abstract" : [
+    {
+      "text" : "The supplied core fields of a resolved message, not a full REST message.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord25DiscordInteractionMessageV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionMessage"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionMessage"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionResolvedData.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Interactions\/DiscordInteractionResolvedData.swift#L205"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordInteractionMessage"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordInteractionMessage"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/attachments",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/author",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/channelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/content",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/editedTimestamp",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/flags",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/id",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/isPinned",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/isTTS",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/mentionedRoleIDs",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/mentionsEveryone",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/timestamp",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/type",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/webhookID"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractionmessage"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage": {
+  "abstract" : [
+    {
+      "text" : "The supplied core fields of a resolved message, not a full REST message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionMessage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/attachments": {
+  "abstract" : [
+    {
+      "text" : "Attachments on the message, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "attachments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord28DiscordInteractionAttachmentV",
+      "text" : "DiscordInteractionAttachment"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/attachments",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "attachments",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/attachments"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/author": {
+  "abstract" : [
+    {
+      "text" : "The message author, when supplied. The author may be a user or a webhook.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "author"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordGatewayMessageUpdateV",
+      "text" : "DiscordGatewayMessageUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordGatewayMessageUpdateV6AuthorV",
+      "text" : "Author"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/author",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "author",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/author"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/channelID": {
+  "abstract" : [
+    {
+      "text" : "The channel containing the message, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/channelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "channelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/channelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/content": {
+  "abstract" : [
+    {
+      "text" : "The text as sent, including the empty string, or nil if omitted.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "content"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/content",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "content",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/content"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/editedTimestamp": {
+  "abstract" : [
+    {
+      "text" : "The ISO 8601 edit timestamp, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "editedTimestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/editedTimestamp",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "editedTimestamp",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/editedtimestamp"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/flags": {
+  "abstract" : [
+    {
+      "text" : "Message flag bits, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "flags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/flags",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "flags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/flags"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/id": {
+  "abstract" : [
+    {
+      "text" : "The message’s identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9MessageIDa",
+      "text" : "MessageID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/id",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "id",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/id"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/isPinned": {
+  "abstract" : [
+    {
+      "text" : "Whether the message is pinned, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isPinned"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/isPinned",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isPinned",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/ispinned"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/isTTS": {
+  "abstract" : [
+    {
+      "text" : "Whether the message uses text-to-speech, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isTTS"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/isTTS",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isTTS",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/istts"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/mentionedRoleIDs": {
+  "abstract" : [
+    {
+      "text" : "The IDs of mentioned roles, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mentionedRoleIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord6RoleIDa",
+      "text" : "RoleID"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/mentionedRoleIDs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "mentionedRoleIDs",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/mentionedroleids"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/mentionsEveryone": {
+  "abstract" : [
+    {
+      "text" : "Whether the message mentions everyone, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mentionsEveryone"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/mentionsEveryone",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "mentionsEveryone",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/mentionseveryone"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/timestamp": {
+  "abstract" : [
+    {
+      "text" : "The ISO 8601 send timestamp, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/timestamp",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "timestamp",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/timestamp"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/type": {
+  "abstract" : [
+    {
+      "text" : "The numeric message type, including unrecognized codes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "type"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/type",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "type",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/type"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMessage/webhookID": {
+  "abstract" : [
+    {
+      "text" : "The originating webhook, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "webhookID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9WebhookIDa",
+      "text" : "WebhookID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMessage\/webhookID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "webhookID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmessage\/webhookid"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

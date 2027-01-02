@@ -1,0 +1,526 @@
+{
+  "abstract" : [
+    {
+      "text" : "The wire states of a Gateway field that can be both omitted and null.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord19DiscordGatewayFieldO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayField"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGatewayField"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGatewayMessageEvents.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Gateway\/DiscordGatewayMessageEvents.swift#L4"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordGatewayField"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGatewayField"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "genericParameter",
+              "text" : "Value"
+            },
+            {
+              "kind" : "text",
+              "text" : "> "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Value"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SQ",
+              "text" : "Equatable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Value"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Message-lifecycle-dispatches",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayObject",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageDelete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageDeleteBulk",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayChannelPinsUpdate"
+      ],
+      "title" : "Message lifecycle dispatches"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField\/null",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField\/omitted",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField\/value(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordgatewayfield"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayChannelPinsUpdate": {
+  "abstract" : [
+    {
+      "text" : "A CHANNEL_PINS_UPDATE dispatch, sent for pinning or unpinning, not deletion.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayChannelPinsUpdate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayChannelPinsUpdate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayChannelPinsUpdate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayChannelPinsUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaychannelpinsupdate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayField": {
+  "abstract" : [
+    {
+      "text" : "The wire states of a Gateway field that can be both omitted and null.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayField"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayField"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayField",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayfield"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayField/null": {
+  "abstract" : [
+    {
+      "text" : "Discord supplied an explicit JSON null.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "null"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField\/null",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayField.null",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayfield\/null"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayField/omitted": {
+  "abstract" : [
+    {
+      "text" : "Discord did not supply this field.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "omitted"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField\/omitted",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayField.omitted",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayfield\/omitted"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayField/value(_:)": {
+  "abstract" : [
+    {
+      "text" : "Discord supplied a non-null value, which may be empty.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "value"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordGatewayFieldO5Valuexmfp",
+      "text" : "Value"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayField\/value(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordGatewayField.value(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayfield\/value(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageDelete": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_DELETE dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageDelete"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageDelete",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageDelete"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageDelete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagedelete"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageDeleteBulk": {
+  "abstract" : [
+    {
+      "text" : "A MESSAGE_DELETE_BULK dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageDeleteBulk"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageDeleteBulk",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageDeleteBulk"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageDeleteBulk",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessagedeletebulk"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayMessageUpdate": {
+  "abstract" : [
+    {
+      "text" : "A partial MESSAGE_UPDATE dispatch. Only the message and channel IDs are required.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageUpdate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayMessageUpdate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayMessageUpdate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayMessageUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewaymessageupdate"
+},
+"doc://Silicord/documentation/Silicord/DiscordGatewayObject": {
+  "abstract" : [
+    {
+      "text" : "A nested Gateway resource without a dedicated Silicord model.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayObject"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGatewayObject",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGatewayObject"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGatewayObject",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordgatewayobject"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

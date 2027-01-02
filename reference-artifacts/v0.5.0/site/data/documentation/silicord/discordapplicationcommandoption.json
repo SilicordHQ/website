@@ -1,0 +1,1081 @@
+{
+  "abstract" : [
+    {
+      "text" : "An option in a returned command’s tree. Its fields are not writable definitions.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord31DiscordApplicationCommandOptionV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordApplicationCommandOption"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordApplicationCommandOption"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandRecord.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Commands\/DiscordApplicationCommandRecord.swift#L89"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordApplicationCommandOption"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordApplicationCommandOption"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/autocomplete",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/channelTypes",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/choices",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/description",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/descriptionLocalizations",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/fileTypes",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/isRequired",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/kind-swift.property",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/localizedDescription",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/localizedName",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/maxLength",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/maxValue",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/minLength",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/minValue",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/name",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/nameLocalizations",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/options",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/type"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/Kind-swift.enum"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordapplicationcommandoption"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption": {
+  "abstract" : [
+    {
+      "text" : "An option in a returned command’s tree. Its fields are not writable definitions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandOption"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandOption"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandOption",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/Kind-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "Discord’s documented option types.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/Kind-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandOption.Kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/kind-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/autocomplete": {
+  "abstract" : [
+    {
+      "text" : "Whether the option requests autocomplete, when Discord sends the field.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "autocomplete"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/autocomplete",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "autocomplete",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/autocomplete"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/channelTypes": {
+  "abstract" : [
+    {
+      "text" : "Numeric channel filters, including unrecognized codes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channelTypes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/channelTypes",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "channelTypes",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/channeltypes"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/choices": {
+  "abstract" : [
+    {
+      "text" : "Static choices, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "choices"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord31DiscordApplicationCommandChoiceV",
+      "text" : "DiscordApplicationCommandChoice"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/choices",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "choices",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/choices"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/description": {
+  "abstract" : [
+    {
+      "text" : "The canonical option description.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "description"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/description",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "description",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/description"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/descriptionLocalizations": {
+  "abstract" : [
+    {
+      "text" : "Full description localization dictionary, when returned.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "descriptionLocalizations"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordCommandFieldO",
+      "text" : "DiscordCommandField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "]>"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/descriptionLocalizations",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "descriptionLocalizations",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/descriptionlocalizations"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/fileTypes": {
+  "abstract" : [
+    {
+      "text" : "The file groups and extensions returned for an attachment option.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fileTypes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/fileTypes",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fileTypes",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/filetypes"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/init(from:)": {
+  "abstract" : [
+    {
+      "text" : "Decodes the supplied fields and retains the numeric type even when it is unknown.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/isRequired": {
+  "abstract" : [
+    {
+      "text" : "Whether the option is required, when Discord sends the field.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isRequired"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/isRequired",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isRequired",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/isrequired"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/kind-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The recognized option kind, if any.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord31DiscordApplicationCommandOptionV4KindO",
+      "text" : "Kind"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/kind-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/kind-swift.property"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/localizedDescription": {
+  "abstract" : [
+    {
+      "text" : "The description localized for the request, when returned.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "localizedDescription"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/localizedDescription",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "localizedDescription",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/localizeddescription"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/localizedName": {
+  "abstract" : [
+    {
+      "text" : "The name localized for the request, when returned.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "localizedName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/localizedName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "localizedName",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/localizedname"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/maxLength": {
+  "abstract" : [
+    {
+      "text" : "The maximum accepted text length, when set.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/maxLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxLength",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/maxlength"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/maxValue": {
+  "abstract" : [
+    {
+      "text" : "The maximum accepted numeric value, when set.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/maxValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxValue",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/maxvalue"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/minLength": {
+  "abstract" : [
+    {
+      "text" : "The minimum accepted text length, when set.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "minLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/minLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "minLength",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/minlength"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/minValue": {
+  "abstract" : [
+    {
+      "text" : "The minimum accepted numeric value, when set.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "minValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/minValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "minValue",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/minvalue"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/name": {
+  "abstract" : [
+    {
+      "text" : "The canonical option name.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/name",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "name",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/name"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/nameLocalizations": {
+  "abstract" : [
+    {
+      "text" : "Full name localization dictionary, when returned.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "nameLocalizations"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord19DiscordCommandFieldO",
+      "text" : "DiscordCommandField"
+    },
+    {
+      "kind" : "text",
+      "text" : "<["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "]>"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/nameLocalizations",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "nameLocalizations",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/namelocalizations"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/options": {
+  "abstract" : [
+    {
+      "text" : "Nested options, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "options"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord31DiscordApplicationCommandOptionV",
+      "text" : "DiscordApplicationCommandOption"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/options",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "options",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/options"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandOption/type": {
+  "abstract" : [
+    {
+      "text" : "The raw option type. Unknown values are preserved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "type"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandOption\/type",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "type",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandoption\/type"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

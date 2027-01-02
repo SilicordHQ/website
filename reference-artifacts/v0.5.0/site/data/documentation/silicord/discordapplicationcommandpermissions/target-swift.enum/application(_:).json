@@ -1,0 +1,288 @@
+{
+  "abstract" : [
+    {
+      "text" : "Defaults inherited by commands without their own permission overrides.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Target-swift.enum"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Target-swift.enum\/application(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord36DiscordApplicationCommandPermissionsV6TargetO11applicationyAeA9SnowflakeVyAA0H4KindO0C0OGcAEmF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "case"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "application"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+        "text" : "ApplicationID"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandPermissions.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Commands\/DiscordApplicationCommandPermissions.swift#L6"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Case",
+    "symbolKind" : "case",
+    "title" : "DiscordApplicationCommandPermissions.Target.application(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "case"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "application"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/ApplicationID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+              "text" : "ApplicationID"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordapplicationcommandpermissions\/target-swift.enum\/application(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/ApplicationID": {
+  "abstract" : [
+    {
+      "text" : "A Discord application identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/ApplicationID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ApplicationID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/applicationid"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions": {
+  "abstract" : [
+    {
+      "text" : "Command permission overrides returned for an application in a guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Target-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The owner of a permission entry set within the application.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Target"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Target-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Target"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Target",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/target-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions/Target-swift.enum/application(_:)": {
+  "abstract" : [
+    {
+      "text" : "Defaults inherited by commands without their own permission overrides.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "application"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions\/Target-swift.enum\/application(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions.Target.application(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions\/target-swift.enum\/application(_:)"
+}
+}
+}

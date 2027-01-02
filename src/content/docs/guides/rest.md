@@ -45,7 +45,8 @@ struct ReadTestChannel {
 
 - `message(_:in:)` fetches one message. `messages(in:cursor:limit:)` fetches one newest-first page. To read older pages, use the last message ID as a `.before` cursor. Stop when the page is empty or when you have enough history. This is not an atomic snapshot.
 - `createMessage(_:in:allowedMentions:)` sends plain text. By default it tells Discord not to parse mention categories. Opt in only to categories you intend to ping.
-- `editMessage(_:in:with:)` accepts a `DiscordMessageEdit` for text, mention policy, and retained attachments. A patch can omit a field, explicitly send null where supported, or supply a value. An empty attachment array removes all attachments. Edits suppress mention parsing by default and do not upload new files. Discord decides whether the resulting message is valid and the bot is allowed to edit it.
+- `editMessage(_:in:with:)` accepts a `DiscordMessageEdit` for text, mention policy, and retained attachments. A patch can omit a field, explicitly send null where supported, or supply a value. Edits suppress mention parsing by default.
+- To send, replace, or clear embeds, use `createChannelMessage(_:in:)` and `editChannelMessage(_:in:with:embeds:)`. Neither the text nor the rich APIs upload new files. See [Rich messages](/guides/rich-messages/) for embed validation and patch examples.
 - `deleteMessage(_:in:)` deletes one message. `bulkDeleteMessages(_:in:auditLogReason:)` is for guild channels. Silicord checks for 2 to 100 distinct IDs and rejects IDs older than two weeks by the local clock and their Snowflake timestamps. [Discord enforces the cutoff and `MANAGE_MESSAGES`](https://docs.discord.com/developers/resources/message#bulk-delete-messages), and is authoritative about channel eligibility and validity.
 
 ## Pins and pagination

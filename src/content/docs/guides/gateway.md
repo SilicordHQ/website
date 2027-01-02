@@ -3,7 +3,7 @@ title: Gateway
 description: Select intents, observe typed Discord events, and handle loss and shutdown.
 ---
 
-Silicord v0.4.0 connects to Discord Gateway v10 through one unsharded WebSocket using uncompressed JSON. It does not support session persistence, compression, ETF, sharding, or voice. For ownership differences between `withEvents`, `start()`, and `withInteractions`, see [Core concepts](/concepts/#choose-one-gateway-owner).
+Silicord v0.5.0 connects to Discord Gateway v10 through one unsharded WebSocket using uncompressed JSON. It does not support session persistence, compression, ETF, sharding, or voice. For ownership differences between `withEvents`, `start()`, and `withInteractions`, see [Core concepts](/concepts/#choose-one-gateway-owner).
 
 ## Select intents
 
@@ -62,11 +62,13 @@ func observeMessages(token: String, channel: ChannelID) async throws {
 }
 ```
 
-See [the partial edit example](/guides/examples/#observe-a-partial-message-edit) to inspect an update without treating it as a full message. Other typed message dispatches are `.messageUpdate`, `.messageDelete`, and `.messageDeleteBulk`. A reaction can produce `.messageReactionAdd`, `.messageReactionRemove`, `.messageReactionRemoveAll`, or `.messageReactionRemoveEmoji`. Add and remove payloads preserve the numeric reaction type and, when present, burst metadata. A reaction emoji is not necessarily a full custom emoji resource: Unicode has no ID and a custom emoji name can be missing.
+`.messageCreate` exposes a full `DiscordMessage`, including the [rich fields Discord supplies](/guides/rich-messages/#read-rich-fields-on-a-received-message). Other typed message dispatches are `.messageUpdate`, `.messageDelete`, and `.messageDeleteBulk`. See [the partial edit example](/guides/examples/#observe-a-partial-message-edit) to inspect an update without treating it as a full message.
+
+A reaction can produce `.messageReactionAdd`, `.messageReactionRemove`, `.messageReactionRemoveAll`, or `.messageReactionRemoveEmoji`. Add and remove payloads preserve the numeric reaction type and, when present, burst metadata. A reaction emoji is not necessarily a full custom emoji resource: Unicode has no ID and a custom emoji name can be missing.
 
 ## Guild resource dispatches
 
-v0.4.0 adds these 18 cases to `DiscordGatewayEvent.Payload`:
+v0.4.0 added these 18 cases to `DiscordGatewayEvent.Payload`:
 
 | Resource | Cases |
 | --- | --- |
@@ -76,13 +78,13 @@ v0.4.0 adds these 18 cases to `DiscordGatewayEvent.Payload`:
 | Guild member | `.guildMemberAdd`, `.guildMemberUpdate`, `.guildMemberRemove` |
 | Thread | `.threadCreate`, `.threadUpdate`, `.threadDelete`, `.threadListSync`, `.threadMemberUpdate`, `.threadMembersUpdate` |
 
-Update exhaustive switches and move these event names out of `.unknown` handlers. Configure and obtain approval for Guild Members when required before requesting it. Discord can send the bot's own guild member update without that intent. Without it, thread membership changes reported by `.threadMembersUpdate` are limited to the bot.
+If upgrading from before v0.4.0, update exhaustive switches and move these event names out of `.unknown` handlers. v0.5.0 adds no payload cases. Configure and obtain approval for Guild Members when required before requesting it. Discord can send the bot's own guild member update without that intent. Without it, thread membership changes reported by `.threadMembersUpdate` are limited to the bot.
 
 `.guildCreate` can indicate either availability or a temporary outage. Check `.guildDelete`'s disposition to distinguish unavailable from removed. A guild snapshot can omit collections, nested resources can lack a guild ID, and a member or channel update can carry only partial data. Do not replace previously known collections with an empty array just because they were omitted. In `.threadListSync`, omitted channel IDs mean guild-wide scope; supplied IDs limit which parent channels the sync covers. Thread member counts and lists must not be treated as a complete guild roster. Silicord does not cache resources or automatically request missing member data. Use [REST](/guides/guild-resources/) to reconcile accessible state when needed.
 
 ## Partial and unknown payloads
 
-`MESSAGE_UPDATE` gives a partial `DiscordGatewayMessageUpdate`. Only the message and channel IDs are required. Use nil for omission on ordinary optional fields and preserve actual values such as empty arrays or `false`. Nullable edit timestamp and referenced message fields use `DiscordGatewayField`: `.omitted` leaves the field alone, `.null` indicates an explicit null, and `.value` supplies a value. Pin updates also distinguish omission from null for the last pin timestamp. An empty content value alone does not prove someone deleted the text; [Discord can withhold message content](https://docs.discord.com/developers/events/gateway#message-content-intent). Nested structures without dedicated models can be represented as `DiscordGatewayObject`.
+`MESSAGE_UPDATE` gives a partial `DiscordGatewayMessageUpdate`. Only the message and channel IDs are required. Use nil for omission on ordinary optional fields and preserve actual values such as empty arrays or `false`. Nullable edit timestamp and referenced message fields use `DiscordGatewayField`: `.omitted` leaves the field alone, `.null` indicates an explicit null, and `.value` supplies a value. Pin updates also distinguish omission from null for the last pin timestamp. An empty content value alone does not prove someone deleted the text; [Discord can withhold message content](https://docs.discord.com/developers/events/gateway#message-content-intent). The update's own embeds and attachments remain optional arrays of `DiscordGatewayObject`, and its flags remain optional raw bits.
 
 An unsupported dispatch preserves its name and sequence in `.unknown`. Its optional body can be decoded when the original JSON envelope is at most 64 KiB. A valid dispatch whose known body cannot be decoded appears as `.malformed`; the sequence still advances. Treat it as missing data, not evidence that the resource did not change. `INTERACTION_CREATE` is the exception to raw fallback: even malformed or unsupported interaction variants produce [token-free typed observations](/guides/interactions/#observe-interactions-without-executing-them).
 

@@ -1,0 +1,830 @@
+{
+  "abstract" : [
+    {
+      "text" : "A token-free diagnostic. Does not include user errors, argument values, or server text.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord28DiscordInteractionDiagnosticV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionDiagnostic"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionDiagnostic"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionExecution.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Interactions\/DiscordInteractionExecution.swift#L143"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordInteractionDiagnostic"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordInteractionDiagnostic"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Interaction-execution-and-routing",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionHandlers",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionConfiguration",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionSession",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandAcknowledgment",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouter",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPreparedCommandRouter",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRegistration",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRoute",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSlashCommandRoute",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArguments",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandDeploymentError"
+      ],
+      "title" : "Interaction execution and routing"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/applicationID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/commandID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/interactionID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/kind-swift.property",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/sequence"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractiondiagnostic"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandAcknowledgment": {
+  "abstract" : [
+    {
+      "text" : "How a command is acknowledged before calling its handler.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandAcknowledgment"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandAcknowledgment",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandAcknowledgment"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandAcknowledgment",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandacknowledgment"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandArguments": {
+  "abstract" : [
+    {
+      "text" : "Validated leaf arguments keyed by their canonical names.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArguments"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArguments",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArguments"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandArguments",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandarguments"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandDeploymentError": {
+  "abstract" : [
+    {
+      "text" : "An explicit deploy stopped at an unsuccessful upsert or unusable REST response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandDeploymentError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandDeploymentError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandDeploymentError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandDeploymentError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommanddeploymenterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRegistration": {
+  "abstract" : [
+    {
+      "text" : "The identity of a command already registered with Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRegistration"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRegistration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRegistration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandRegistration",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandregistration"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRoute": {
+  "abstract" : [
+    {
+      "text" : "Connects one application command definition to its handlers.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRoute"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRoute",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRoute"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandRoute",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroute"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouter": {
+  "abstract" : [
+    {
+      "text" : "Validated command definitions and handlers, not yet bound to registered IDs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRouter"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouter",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRouter"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandRouter",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandrouter"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionConfiguration": {
+  "abstract" : [
+    {
+      "text" : "Per-run limits for interaction execution. The pending queues never block the Gateway.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionconfiguration"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic": {
+  "abstract" : [
+    {
+      "text" : "A token-free diagnostic. Does not include user errors, argument values, or server text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionDiagnostic"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionDiagnostic"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The stage and result of the failed or rejected operation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/applicationID": {
+  "abstract" : [
+    {
+      "text" : "The receiving application, if known.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/applicationID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/applicationid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/commandID": {
+  "abstract" : [
+    {
+      "text" : "The registered command, if known.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "commandID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord20ApplicationCommandIDa",
+      "text" : "ApplicationCommandID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/commandID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "commandID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/commandid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/interactionID": {
+  "abstract" : [
+    {
+      "text" : "The interaction, if known.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "interactionID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13InteractionIDa",
+      "text" : "InteractionID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/interactionID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "interactionID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/interactionid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/kind-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The sanitized result.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord28DiscordInteractionDiagnosticV4KindO",
+      "text" : "Kind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/kind-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.property"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/sequence": {
+  "abstract" : [
+    {
+      "text" : "The Gateway sequence of this receipt.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sequence"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int64V",
+      "text" : "Int64"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/sequence",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sequence",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/sequence"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionHandlers": {
+  "abstract" : [
+    {
+      "text" : "Optional handlers for the supported Gateway interaction kinds.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionHandlers"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionHandlers",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionHandlers"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionHandlers",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionhandlers"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionSession": {
+  "abstract" : [
+    {
+      "text" : "Optional observation streams for one interaction execution scope.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionSession"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionSession",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionSession"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionSession",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionsession"
+},
+"doc://Silicord/documentation/Silicord/DiscordPreparedCommandRouter": {
+  "abstract" : [
+    {
+      "text" : "An immutable snapshot of command handlers bound to Discord’s registered IDs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPreparedCommandRouter"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPreparedCommandRouter",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPreparedCommandRouter"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPreparedCommandRouter",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpreparedcommandrouter"
+},
+"doc://Silicord/documentation/Silicord/DiscordSlashCommandRoute": {
+  "abstract" : [
+    {
+      "text" : "The handlers on one invocable slash command path.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSlashCommandRoute"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSlashCommandRoute",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSlashCommandRoute"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordSlashCommandRoute",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordslashcommandroute"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

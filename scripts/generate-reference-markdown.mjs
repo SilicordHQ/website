@@ -3,7 +3,7 @@ import { basename, join } from 'node:path';
 
 const guideRoutes = [
   'installation', 'bot-setup', 'guides/examples', 'concepts', 'architecture', 'guides/rest',
-  'guides/guild-resources', 'guides/gateway', 'guides/interactions', 'guides/interaction-responses',
+  'guides/rich-messages', 'guides/guild-resources', 'guides/gateway', 'guides/interactions', 'guides/interaction-responses',
   'project/releases', 'project/verification',
 ];
 

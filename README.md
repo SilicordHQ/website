@@ -1,6 +1,6 @@
 # Silicord website
 
-The documentation site for [Silicord](https://github.com/SilicordHQ/silicord), a Swift library for Discord bots on Apple Silicon. The current guides cover [v0.4.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.4.0). The initial content covered [v0.3.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.3.0) at `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3`. The framework and website are maintained in separate repositories.
+The documentation site for [Silicord](https://github.com/SilicordHQ/silicord), a Swift library for Discord bots on Apple Silicon. The current guides cover [v0.5.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.5.0). The initial content covered [v0.3.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.3.0) at `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3`. The framework and website are maintained in separate repositories.
 
 [Live documentation](https://silicord.netlify.app/) · [Discord community](https://discord.gg/Pe9BpwgtZr) · [Examples](https://github.com/SilicordHQ/examples) · [Bot template](https://github.com/SilicordHQ/bot-template) · [Community bot](https://github.com/SilicordHQ/community-bot)
 

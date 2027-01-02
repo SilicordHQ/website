@@ -18,10 +18,10 @@ Use an Apple Silicon Mac with macOS 26.6 or later, the active Xcode toolchain re
 fnm use
 xcodebuild -version
 xcrun swift --version
-node scripts/generate-docc.mjs v0.4.0 51109908a048833a21a028fd79ecbb7cf58205e4
+node scripts/generate-docc.mjs v0.5.0 f6c095426d717f9044f0deecb4c5dbc91ccc6904
 ```
 
-The script fetches only the selected tag from `SilicordHQ/silicord` into a disposable checkout under `.astro/`, peels the tag, and checks the commit before building. It follows the [framework release script](https://github.com/SilicordHQ/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Scripts/verify-release.sh) to extract the public library graph with `--skip-synthesized-members`. Only `Silicord.symbols.json` and the existing catalog feed `docc convert`. No credential file is used and no framework executable is run.
+The script fetches only the selected tag from `SilicordHQ/silicord` into a disposable checkout under `.astro/`, peels the tag, and checks the commit before building. It follows the [framework release script](https://github.com/SilicordHQ/silicord/blob/f6c095426d717f9044f0deecb4c5dbc91ccc6904/Scripts/verify-release.sh) to extract the public library graph with `--skip-synthesized-members`. Only `Silicord.symbols.json` and the existing catalog feed `docc convert`. No credential file is used and no framework executable is run.
 
 DocC uses `--warnings-as-errors`, `--transform-for-static-hosting`, `--hosting-base-path /reference/<version>/`, and `--source-service github` with the canonical checkout path and a commit-pinned `blob/<sha>/` source URL. New versions use the organization repository for source links. Regenerating v0.3.0 and v0.4.0 uses their original source-link base to reproduce the recorded digests. `DOCC_JSON_PRETTYPRINT=YES` makes JSON key order stable. The generated symbol pages and renderer stay intact; the script writes a small redirect page at the version root because the DocC renderer has no module at its base URL.
 

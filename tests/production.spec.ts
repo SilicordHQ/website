@@ -24,7 +24,8 @@ test('static headers and metadata match the build context', async ({ page, reque
   const origin = productionSite(process.env);
   const headersFile = readFileSync('dist/_headers', 'utf8');
   for (const path of ['/', '/llms.txt', '/reference/v0.3.0/documentation/silicord/discordclient/',
-    '/reference/v0.4.0/documentation/silicord/discordclient/']) {
+    '/reference/v0.4.0/documentation/silicord/discordclient/',
+    '/reference/v0.5.0/documentation/silicord/discordoutboundembed/']) {
     const response = await request.get(path);
     expect(response.ok()).toBe(true);
     for (const [name, value] of Object.entries(siteHeaders)) {
@@ -36,7 +37,7 @@ test('static headers and metadata match the build context', async ({ page, reque
 
   await page.goto('/architecture/');
   await expect(page).toHaveTitle('Architecture | Silicord');
-  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Silicord v0\.4\.0/);
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Silicord v0\.5\.0/);
   const canonical = page.locator('link[rel="canonical"]');
   const socialUrl = page.locator('meta[property="og:url"]');
   const robots = await (await request.get('/robots.txt')).text();

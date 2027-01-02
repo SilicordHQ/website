@@ -1,0 +1,762 @@
+{
+  "abstract" : [
+    {
+      "text" : "A pinned message and its pin timestamp.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord17DiscordMessagePinV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordMessagePin"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordMessagePin"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordMessagePins.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/REST\/DiscordMessagePins.swift#L28"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordMessagePin"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordMessagePin"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Message-operations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmbed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachment",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageFlags",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCursor",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCreate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEditField",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinnedMessagePage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinCursor"
+      ],
+      "title" : "Message operations"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin\/init(from:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin\/message",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin\/pinnedAt"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordmessagepin"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordAttachment": {
+  "abstract" : [
+    {
+      "text" : "Attachment metadata on a received message or in resolved interaction data.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAttachment"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachment",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAttachment"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAttachment",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordattachment"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmbed": {
+  "abstract" : [
+    {
+      "text" : "An embed received on a message. This type is not a request body.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmbed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmbed",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmbed"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmbed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordembed"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessage": {
+  "abstract" : [
+    {
+      "text" : "A received message from REST, the Gateway, or an interaction response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessage"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageCreate": {
+  "abstract" : [
+    {
+      "text" : "A JSON request to create a message with text, rich embeds, or both.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCreate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCreate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCreate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageCreate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagecreate"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageCursor": {
+  "abstract" : [
+    {
+      "text" : "A single position in a channel’s message history.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCursor"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCursor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCursor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageCursor",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagecursor"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEdit": {
+  "abstract" : [
+    {
+      "text" : "A JSON message edit for text and existing attachments.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageEditField": {
+  "abstract" : [
+    {
+      "text" : "The three wire states of an optional, nullable message edit field.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEditField"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageEditField",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageEditField"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageEditField",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageeditfield"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageFlags": {
+  "abstract" : [
+    {
+      "text" : "Received message flags. Bits not named by Silicord are preserved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessageflags"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessagePin": {
+  "abstract" : [
+    {
+      "text" : "A pinned message and its pin timestamp.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessagePin"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessagePin"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessagePin",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagepin"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessagePin/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagepin\/init(from:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessagePin/message": {
+  "abstract" : [
+    {
+      "text" : "The pinned message.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "message"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord14DiscordMessageV",
+      "text" : "DiscordMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin\/message",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "message",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagepin\/message"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessagePin/pinnedAt": {
+  "abstract" : [
+    {
+      "text" : "The timestamp to use as a cursor, not the message’s creation time.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pinnedAt"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord16DiscordPinCursorV",
+      "text" : "DiscordPinCursor"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessagePin\/pinnedAt",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pinnedAt",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagepin\/pinnedat"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageRequestError": {
+  "abstract" : [
+    {
+      "text" : "A local validation failure for a message operation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagerequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed": {
+  "abstract" : [
+    {
+      "text" : "A rich embed for an outgoing JSON payload, separate from received ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmbed",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " values.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordOutboundEmbed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordOutboundEmbed"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed"
+},
+"doc://Silicord/documentation/Silicord/DiscordPinCursor": {
+  "abstract" : [
+    {
+      "text" : "An ISO 8601 pin timestamp used to request the next page of channel pins.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinCursor"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinCursor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinCursor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPinCursor",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpincursor"
+},
+"doc://Silicord/documentation/Silicord/DiscordPinnedMessagePage": {
+  "abstract" : [
+    {
+      "text" : "One page of pins returned by Discord’s channel pins endpoint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinnedMessagePage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPinnedMessagePage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPinnedMessagePage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPinnedMessagePage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpinnedmessagepage"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

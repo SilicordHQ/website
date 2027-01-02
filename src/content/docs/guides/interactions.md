@@ -1,6 +1,6 @@
 ---
 title: Commands and interactions
-description: Define and register commands, bind registered IDs, and run Gateway handlers in Silicord v0.4.0.
+description: Define and register commands, bind registered IDs, and run Gateway handlers in Silicord v0.5.0.
 ---
 
 Application commands have two separate lifecycles: registration makes a command available in Discord, and a running interaction handler responds when someone invokes it. Start with the [tagged slash bot](/guides/examples/#slash-commands) if you want to try both lifecycles before building your own routing.
@@ -75,7 +75,7 @@ func runStatusCommand(
 
 The prepared router checks application and registered command IDs, command kind, registration scope, canonical name, and branch path. It rejects missing required, duplicate, unknown, unsupported, or mistyped arguments before calling business logic. Slash handlers receive typed `DiscordCommandArguments` keyed by canonical name. A typed ID may have no corresponding entry in the invocation's resolved data. Resolved users, members, channels, roles, messages, or attachments can be partial, and the library does not fetch missing records.
 
-Use `withInteractions(DiscordInteractionHandlers(...))` for low-level typed handlers when you want to route and validate on your own. To implement autocomplete and initial replies, continue to [Interaction responses](/guides/interaction-responses/).
+Use `withInteractions(DiscordInteractionHandlers(...))` for low-level typed handlers when you want to route and validate on your own. Continue to [Interaction responses](/guides/interaction-responses/) for acknowledgment and autocomplete, or [Rich messages](/guides/rich-messages/#reply-to-an-interaction) for embeds in replies and follow-ups.
 
 ## Observe interactions without executing them
 

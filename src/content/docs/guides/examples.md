@@ -1,6 +1,6 @@
 ---
 title: Run the example bots
-description: Run the tagged Silicord v0.4.0 ping and slash bots in a dedicated test guild.
+description: Run the tagged Silicord v0.5.0 ping and slash bots in a dedicated test guild.
 ---
 
 Before running the examples, check the [toolchain requirements](/installation/) and [set up the test application, guild, intents, and environment](/bot-setup/). Run these executables one at a time so they do not compete for the same bot's Gateway connection.
@@ -8,17 +8,17 @@ Before running the examples, check the [toolchain requirements](/installation/) 
 From a development directory, get the published release:
 
 ```sh
-git clone --branch v0.4.0 --single-branch \
-  https://github.com/SilicordHQ/silicord.git silicord-v0.4.0
-cd silicord-v0.4.0
+git clone --branch v0.5.0 --single-branch \
+  https://github.com/SilicordHQ/silicord.git silicord-v0.5.0
+cd silicord-v0.5.0
 git rev-parse HEAD
 ```
 
-The revision should be `51109908a048833a21a028fd79ecbb7cf58205e4`. Run the following commands from this checkout, not the website or a consumer package.
+The revision should be `f6c095426d717f9044f0deecb4c5dbc91ccc6904`. Run the following commands from this checkout, not the website or a consumer package.
 
 ## Ping bot
 
-Start the [tagged ping bot](https://github.com/SilicordHQ/silicord/blob/v0.4.0/Sources/SilicordPingBot/PingBot.swift) with `DISCORD_BOT_TOKEN` and `DISCORD_TEST_CHANNEL_ID` exported:
+Start the [tagged ping bot](https://github.com/SilicordHQ/silicord/blob/v0.5.0/Sources/SilicordPingBot/PingBot.swift) with `DISCORD_BOT_TOKEN` and `DISCORD_TEST_CHANNEL_ID` exported:
 
 ```sh
 swift run silicord-ping-bot
@@ -30,7 +30,7 @@ To see the two sides of that flow in isolation, first [fetch bot and channel inf
 
 ## Slash commands
 
-With `DISCORD_BOT_TOKEN`, `DISCORD_APPLICATION_ID`, and `DISCORD_TEST_GUILD_ID` exported, deploy the [tagged slash bot's](https://github.com/SilicordHQ/silicord/blob/v0.4.0/Sources/SilicordSlashBot/SlashBot.swift) two commands to your dedicated test guild:
+With `DISCORD_BOT_TOKEN`, `DISCORD_APPLICATION_ID`, and `DISCORD_TEST_GUILD_ID` exported, deploy the [tagged slash bot's](https://github.com/SilicordHQ/silicord/blob/v0.5.0/Sources/SilicordSlashBot/SlashBot.swift) two commands to your dedicated test guild:
 
 ```sh
 swift run silicord-slash-bot --deploy
@@ -50,6 +50,8 @@ This mode lists the guild commands and binds the existing registered IDs before 
 2. Run `/silicord-later`. It defers an ephemeral response, waits briefly, and edits the original to say `Done.` The client may show a brief loading state.
 
 Stop the process with Ctrl-C. Stopping does not unregister the commands. See [command registration and routing](/guides/interactions/) before adapting this example, and [interaction responses](/guides/interaction-responses/) for autocomplete and deferral code.
+
+For embeds, try the [standalone message history example's `--embed-demo`](https://github.com/SilicordHQ/examples/tree/main/message-history), which posts an embed-only message and replaces the embed. It uses REST without a Gateway connection. For the Swift APIs, see [Rich messages](/guides/rich-messages/).
 
 ## Observe a partial message edit
 

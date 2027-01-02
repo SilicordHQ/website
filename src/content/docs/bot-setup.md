@@ -14,6 +14,8 @@ Use a dedicated test application, guild (Discord server), and ordinary guild tex
 
 For resource management, grant only the permissions for the [guild resource operations](/guides/guild-resources/) you use. Listing guild members needs application access to the privileged Guild Members intent even without a Gateway connection.
 
+To try [rich channel messages](/guides/rich-messages/#send-and-edit-a-channel-message), also grant **Embed Links** in the test channel. The REST example does not need a Gateway connection or Message Content Intent.
+
 Intents select event data; they do not grant channel permissions. For details on what each event needs, see the [Gateway guide](/guides/gateway/#select-intents).
 
 ## Set the process environment

@@ -1,0 +1,714 @@
+{
+  "abstract" : [
+    {
+      "text" : "An outbound embed value or embed array failed local validation.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord20DiscordOutboundEmbedV15ValidationErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ValidationError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ValidationError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordOutboundEmbed.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/REST\/DiscordOutboundEmbed.swift#L67"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordOutboundEmbed.ValidationError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ValidationError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/authorNameTooLong",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/descriptionTooLong",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/fieldNameTooLong(index:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/fieldValueTooLong(index:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/footerTextTooLong",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidAuthorIconURLScheme",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidAuthorURLScheme",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidFooterIconURLScheme",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidImageURLScheme",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidThumbnailURLScheme",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidTimestamp",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/titleTooLong",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/tooManyEmbeds",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/tooManyFields",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/totalTextTooLong"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordoutboundembed\/validationerror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmbed": {
+  "abstract" : [
+    {
+      "text" : "An embed received on a message. This type is not a request body.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmbed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmbed",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmbed"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmbed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordembed"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed": {
+  "abstract" : [
+    {
+      "text" : "A rich embed for an outgoing JSON payload, separate from received ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmbed",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " values.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordOutboundEmbed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordOutboundEmbed"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError": {
+  "abstract" : [
+    {
+      "text" : "An outbound embed value or embed array failed local validation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ValidationError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ValidationError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/authorNameTooLong": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "authorNameTooLong"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/authorNameTooLong",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.authorNameTooLong",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/authornametoolong"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/descriptionTooLong": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "descriptionTooLong"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/descriptionTooLong",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.descriptionTooLong",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/descriptiontoolong"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/fieldNameTooLong(index:)": {
+  "abstract" : [
+    {
+      "text" : "The zero-based index of the overlong field name.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fieldNameTooLong"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "index"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/fieldNameTooLong(index:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.fieldNameTooLong(index:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/fieldnametoolong(index:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/fieldValueTooLong(index:)": {
+  "abstract" : [
+    {
+      "text" : "The zero-based index of the overlong field value.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fieldValueTooLong"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "index"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/fieldValueTooLong(index:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.fieldValueTooLong(index:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/fieldvaluetoolong(index:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/footerTextTooLong": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "footerTextTooLong"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/footerTextTooLong",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.footerTextTooLong",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/footertexttoolong"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/invalidAuthorIconURLScheme": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidAuthorIconURLScheme"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidAuthorIconURLScheme",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.invalidAuthorIconURLScheme",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/invalidauthoriconurlscheme"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/invalidAuthorURLScheme": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidAuthorURLScheme"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidAuthorURLScheme",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.invalidAuthorURLScheme",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/invalidauthorurlscheme"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/invalidFooterIconURLScheme": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidFooterIconURLScheme"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidFooterIconURLScheme",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.invalidFooterIconURLScheme",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/invalidfootericonurlscheme"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/invalidImageURLScheme": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidImageURLScheme"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidImageURLScheme",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.invalidImageURLScheme",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/invalidimageurlscheme"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/invalidThumbnailURLScheme": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidThumbnailURLScheme"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidThumbnailURLScheme",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.invalidThumbnailURLScheme",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/invalidthumbnailurlscheme"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/invalidTimestamp": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidTimestamp"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/invalidTimestamp",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.invalidTimestamp",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/invalidtimestamp"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/titleTooLong": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "titleTooLong"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/titleTooLong",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.titleTooLong",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/titletoolong"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/tooManyEmbeds": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tooManyEmbeds"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/tooManyEmbeds",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.tooManyEmbeds",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/toomanyembeds"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/tooManyFields": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tooManyFields"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/tooManyFields",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.tooManyFields",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/toomanyfields"
+},
+"doc://Silicord/documentation/Silicord/DiscordOutboundEmbed/ValidationError/totalTextTooLong": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "totalTextTooLong"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordOutboundEmbed\/ValidationError\/totalTextTooLong",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordOutboundEmbed.ValidationError.totalTextTooLong",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordoutboundembed\/validationerror\/totaltexttoolong"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

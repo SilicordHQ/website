@@ -1,0 +1,559 @@
+{
+  "abstract" : [
+    {
+      "text" : "The stage and result of the failed or rejected operation.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord28DiscordInteractionDiagnosticV4KindO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Kind"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Kind"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionExecution.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Interactions\/DiscordInteractionExecution.swift#L145"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordInteractionDiagnostic.Kind"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Kind"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/deduplicationFull",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/deferralFailed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/duplicate",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/expired",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/handlerCancelled",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/handlerDidNotAcknowledge",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/handlerFailed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/malformed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/missed",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/overloaded",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/rejected(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic": {
+  "abstract" : [
+    {
+      "text" : "A token-free diagnostic. Does not include user errors, argument values, or server text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionDiagnostic"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionDiagnostic"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The stage and result of the failed or rejected operation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Kind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/deduplicationFull": {
+  "abstract" : [
+    {
+      "text" : "No more identities could be tracked without evicting an unexpired identity.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deduplicationFull"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/deduplicationFull",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.deduplicationFull",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/deduplicationfull"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/deferralFailed": {
+  "abstract" : [
+    {
+      "text" : "An automatic defer was not confirmed. The command handler was not started.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deferralFailed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/deferralFailed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.deferralFailed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/deferralfailed"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/duplicate": {
+  "abstract" : [
+    {
+      "text" : "A replay matched a tracked identity.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicate"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/duplicate",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.duplicate",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/duplicate"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/expired": {
+  "abstract" : [
+    {
+      "text" : "There was too little time to start a handler safely.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "expired"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/expired",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.expired",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/expired"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/handlerCancelled": {
+  "abstract" : [
+    {
+      "text" : "The handler threw cancellation while the interaction scope was still running.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handlerCancelled"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/handlerCancelled",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.handlerCancelled",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/handlercancelled"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/handlerDidNotAcknowledge": {
+  "abstract" : [
+    {
+      "text" : "A handler returned without starting a response.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handlerDidNotAcknowledge"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/handlerDidNotAcknowledge",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.handlerDidNotAcknowledge",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/handlerdidnotacknowledge"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/handlerFailed": {
+  "abstract" : [
+    {
+      "text" : "The handler threw. The error itself is deliberately omitted.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handlerFailed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/handlerFailed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.handlerFailed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/handlerfailed"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/malformed": {
+  "abstract" : [
+    {
+      "text" : "The decoded interaction could not be executed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "malformed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/malformed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.malformed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/malformed"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/missed": {
+  "abstract" : [
+    {
+      "text" : "No fallback was possible or an attempted fallback did not receive confirmation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "missed"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/missed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.missed",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/missed"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/overloaded": {
+  "abstract" : [
+    {
+      "text" : "An execution queue or response-state limit was reached.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "overloaded"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/overloaded",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.overloaded",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/overloaded"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionDiagnostic/Kind-swift.enum/rejected(_:)": {
+  "abstract" : [
+    {
+      "text" : "The invocation failed routing or argument validation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rejected"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord27DiscordInteractionRejectionO",
+      "text" : "DiscordInteractionRejection"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionDiagnostic\/Kind-swift.enum\/rejected(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordInteractionDiagnostic.Kind.rejected(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractiondiagnostic\/kind-swift.enum\/rejected(_:)"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

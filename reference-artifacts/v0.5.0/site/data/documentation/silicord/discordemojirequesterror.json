@@ -1,0 +1,504 @@
+{
+  "abstract" : [
+    {
+      "text" : "Local validation failures for emoji and reaction requests.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord24DiscordEmojiRequestErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordEmojiRequestError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordEmojiRequestError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordEmoji.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/REST\/DiscordEmoji.swift#L132"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordEmojiRequestError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordEmojiRequestError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/SH",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Reactions-and-emojis",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCustomEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildEmojiRoles"
+      ],
+      "title" : "Reactions and emojis"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidImageSize",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidName",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidReactionEmoji",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidReactionLimit"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordemojirequesterror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SH": {
+  "identifier" : "doc:\/\/Silicord\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordCustomEmoji": {
+  "abstract" : [
+    {
+      "text" : "A custom emoji owned by a guild or application.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCustomEmoji",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCustomEmoji"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCustomEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcustomemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiImage": {
+  "abstract" : [
+    {
+      "text" : "Encoded file data for a custom emoji upload.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiImage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiImage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiImage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmojiImage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojiimage"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiRequestError": {
+  "abstract" : [
+    {
+      "text" : "Local validation failures for emoji and reaction requests.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiRequestError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordEmojiRequestError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordEmojiRequestError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojirequesterror"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiRequestError/invalidImageSize": {
+  "abstract" : [
+    {
+      "text" : "Emoji image files must contain 1 to 262,144 bytes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidImageSize"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidImageSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiRequestError.invalidImageSize",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojirequesterror\/invalidimagesize"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiRequestError/invalidName": {
+  "abstract" : [
+    {
+      "text" : "Emoji names need at least two ASCII letters, digits, or underscores.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidName"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiRequestError.invalidName",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojirequesterror\/invalidname"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiRequestError/invalidReactionEmoji": {
+  "abstract" : [
+    {
+      "text" : "Supply raw Unicode or a custom emoji name and ID, not an escaped path or markup.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidReactionEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidReactionEmoji",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiRequestError.invalidReactionEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojirequesterror\/invalidreactionemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordEmojiRequestError/invalidReactionLimit": {
+  "abstract" : [
+    {
+      "text" : "The reacting users limit must be in 1…100.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidReactionLimit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordEmojiRequestError\/invalidReactionLimit",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordEmojiRequestError.invalidReactionLimit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordemojirequesterror\/invalidreactionlimit"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildEmojiRoles": {
+  "abstract" : [
+    {
+      "text" : "A change to the roles allowed to use a guild emoji.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildEmojiRoles"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildEmojiRoles",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildEmojiRoles"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildEmojiRoles",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildemojiroles"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionEmoji": {
+  "abstract" : [
+    {
+      "text" : "An emoji to use in a message reaction route.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionEmoji"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionEmoji",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionEmoji"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordReactionEmoji",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactionemoji"
+},
+"doc://Silicord/documentation/Silicord/DiscordReactionType": {
+  "abstract" : [
+    {
+      "text" : "The reaction kind to list. Discord defaults to normal reactions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionType"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordReactionType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordReactionType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordReactionType",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordreactiontype"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

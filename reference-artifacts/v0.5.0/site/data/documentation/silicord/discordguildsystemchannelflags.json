@@ -1,0 +1,1108 @@
+{
+  "abstract" : [
+    {
+      "text" : "Suppression flags for the guild’s system channel, including unrecognized bits.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGuildSystemChannelFlags"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordGuildSystemChannelFlags"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordGuildSettings.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/REST\/DiscordGuildSettings.swift#L53"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordGuildSystemChannelFlags"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordGuildSystemChannelFlags"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/Se",
+        "doc:\/\/Silicord\/SE",
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s25ExpressibleByArrayLiteralP",
+        "doc:\/\/Silicord\/s9OptionSetP",
+        "doc:\/\/Silicord\/SY",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP",
+        "doc:\/\/Silicord\/s10SetAlgebraP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Guild-resources-and-settings",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuild",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPartialGuild",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildPreview",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildIncidents",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRole",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSticker",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWidgetSettings",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWidget",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWidgetImageStyle",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildVanityURL",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWelcomeScreen",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildOnboarding",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildEdit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildField",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildImage"
+      ],
+      "title" : "Guild resources and settings"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/rawValue"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressGuildReminderNotifications",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressJoinNotificationReplies",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressJoinNotifications",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressPremiumSubscriptions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressRoleSubscriptionPurchaseNotificationReplies",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressRoleSubscriptionPurchaseNotifications"
+      ],
+      "title" : "Type Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordguildsystemchannelflags"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SE": {
+  "identifier" : "doc:\/\/Silicord\/SE",
+  "title" : "Swift.Encodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SY": {
+  "identifier" : "doc:\/\/Silicord\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/Se": {
+  "identifier" : "doc:\/\/Silicord\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuild": {
+  "abstract" : [
+    {
+      "text" : "The guild snapshot returned by Get Guild and Modify Guild, not a Gateway guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuild"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuild",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuild"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuild",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguild"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildEdit": {
+  "abstract" : [
+    {
+      "text" : "A partial update of the settings supported by Modify Guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildEdit"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildEdit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildEdit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildEdit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildedit"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildField": {
+  "abstract" : [
+    {
+      "text" : "A change to an optional, nullable guild resource setting.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildField"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildField",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildField"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildField",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildfield"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildImage": {
+  "abstract" : [
+    {
+      "text" : "Image bytes for a guild icon, splash, banner, or role icon.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildImage"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildImage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildImage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildImage",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildimage"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildIncidents": {
+  "abstract" : [
+    {
+      "text" : "The guild’s incident timestamps in ISO 8601, as supplied by Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildIncidents"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildIncidents",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildIncidents"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildIncidents",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildincidents"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildOnboarding": {
+  "abstract" : [
+    {
+      "text" : "The configuration returned by Get Guild Onboarding.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildOnboarding"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildOnboarding",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildOnboarding"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildOnboarding",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildonboarding"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildPreview": {
+  "abstract" : [
+    {
+      "text" : "A preview available to guild members or for discoverable guilds.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildPreview"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildPreview",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildPreview"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildPreview",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildpreview"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags": {
+  "abstract" : [
+    {
+      "text" : "Suppression flags for the guild’s system channel, including unrecognized bits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildSystemChannelFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/init(rawvalue:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/rawValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/rawValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/rawvalue"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/suppressGuildReminderNotifications": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "suppressGuildReminderNotifications"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressGuildReminderNotifications",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "suppressGuildReminderNotifications",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/suppressguildremindernotifications"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/suppressJoinNotificationReplies": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "suppressJoinNotificationReplies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressJoinNotificationReplies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "suppressJoinNotificationReplies",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/suppressjoinnotificationreplies"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/suppressJoinNotifications": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "suppressJoinNotifications"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressJoinNotifications",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "suppressJoinNotifications",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/suppressjoinnotifications"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/suppressPremiumSubscriptions": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "suppressPremiumSubscriptions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressPremiumSubscriptions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "suppressPremiumSubscriptions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/suppresspremiumsubscriptions"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/suppressRoleSubscriptionPurchaseNotificationReplies": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "suppressRoleSubscriptionPurchaseNotificationReplies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressRoleSubscriptionPurchaseNotificationReplies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "suppressRoleSubscriptionPurchaseNotificationReplies",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/suppressrolesubscriptionpurchasenotificationreplies"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildSystemChannelFlags/suppressRoleSubscriptionPurchaseNotifications": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "suppressRoleSubscriptionPurchaseNotifications"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord30DiscordGuildSystemChannelFlagsV",
+      "text" : "DiscordGuildSystemChannelFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildSystemChannelFlags\/suppressRoleSubscriptionPurchaseNotifications",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "suppressRoleSubscriptionPurchaseNotifications",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildsystemchannelflags\/suppressrolesubscriptionpurchasenotifications"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildVanityURL": {
+  "abstract" : [
+    {
+      "text" : "The guild’s vanity invite code and use count, not a complete invite.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildVanityURL"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildVanityURL",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildVanityURL"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildVanityURL",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildvanityurl"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildWelcomeScreen": {
+  "abstract" : [
+    {
+      "text" : "A guild’s welcome screen.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWelcomeScreen"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWelcomeScreen",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWelcomeScreen"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildWelcomeScreen",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildwelcomescreen"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildWidget": {
+  "abstract" : [
+    {
+      "text" : "The public view of a guild’s enabled widget.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWidget"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWidget",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWidget"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildWidget",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildwidget"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildWidgetImageStyle": {
+  "abstract" : [
+    {
+      "text" : "The PNG layout to request for a guild widget image.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWidgetImageStyle"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWidgetImageStyle",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWidgetImageStyle"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildWidgetImageStyle",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildwidgetimagestyle"
+},
+"doc://Silicord/documentation/Silicord/DiscordGuildWidgetSettings": {
+  "abstract" : [
+    {
+      "text" : "A guild’s widget configuration, not the public widget.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWidgetSettings"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordGuildWidgetSettings",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordGuildWidgetSettings"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordGuildWidgetSettings",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordguildwidgetsettings"
+},
+"doc://Silicord/documentation/Silicord/DiscordPartialGuild": {
+  "abstract" : [
+    {
+      "text" : "A current-user guild list entry with information relative to the bot.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPartialGuild"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordPartialGuild",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordPartialGuild"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordPartialGuild",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordpartialguild"
+},
+"doc://Silicord/documentation/Silicord/DiscordRole": {
+  "abstract" : [
+    {
+      "text" : "A role as supplied by guild REST endpoints and Gateway guild and role dispatches.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRole"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordRole",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordRole"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordRole",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordrole"
+},
+"doc://Silicord/documentation/Silicord/DiscordSticker": {
+  "abstract" : [
+    {
+      "text" : "A sticker included in a guild or guild preview.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSticker"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSticker",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSticker"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordSticker",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordsticker"
+},
+"doc://Silicord/s10SetAlgebraP": {
+  "identifier" : "doc:\/\/Silicord\/s10SetAlgebraP",
+  "title" : "Swift.SetAlgebra",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s25ExpressibleByArrayLiteralP": {
+  "identifier" : "doc:\/\/Silicord\/s25ExpressibleByArrayLiteralP",
+  "title" : "Swift.ExpressibleByArrayLiteral",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s9OptionSetP": {
+  "identifier" : "doc:\/\/Silicord\/s9OptionSetP",
+  "title" : "Swift.OptionSet",
+  "type" : "unresolvable"
+}
+}
+}

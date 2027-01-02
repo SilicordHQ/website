@@ -1,0 +1,993 @@
+{
+  "abstract" : [
+    {
+      "text" : "A command request rejected locally before contacting Discord.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord40DiscordApplicationCommandValidationErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordApplicationCommandValidationError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordApplicationCommandValidationError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandRequests.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Commands\/DiscordApplicationCommandRequests.swift#L4"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordApplicationCommandValidationError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordApplicationCommandValidationError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Application-commands",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/ApplicationCommandID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandREST",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandScope",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArgument",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPatch",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommand",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions"
+      ],
+      "title" : "Application commands"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/commandTooLarge",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/duplicateCommand",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/duplicateLocalizedOptionName",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/duplicateOptionName",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/emptyBranch",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidAttachmentFilters",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidDescription",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidLocale(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidName",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidNumericRange",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidStringChoice",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidStringLength",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/privateChannelRequiresUserInstall",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/requiredOptionAfterOptional",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/tooManyChoices",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/tooManyCommands",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/tooManyOptions"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordapplicationcommandvalidationerror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/ApplicationCommandID": {
+  "abstract" : [
+    {
+      "text" : "A Discord application command identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationCommandID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/ApplicationCommandID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationCommandID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ApplicationCommandID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/applicationcommandid"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommand": {
+  "abstract" : [
+    {
+      "text" : "A command returned by Discord, including its server-assigned identity and revision.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommand"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandDefinition": {
+  "abstract" : [
+    {
+      "text" : "A complete definition for a slash command or a context menu command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandDefinition",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandDefinition"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandDefinition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommanddefinition"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPatch": {
+  "abstract" : [
+    {
+      "text" : "A partial edit to an existing command. Supply its current kind, not a new kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPatch"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPatch",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPatch"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPatch",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpatch"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandPermissions": {
+  "abstract" : [
+    {
+      "text" : "Command permission overrides returned for an application in a guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandPermissions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandPermissions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandPermissions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandpermissions"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandREST": {
+  "abstract" : [
+    {
+      "text" : "Bot-authenticated application command operations. All writes are explicit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandREST"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandREST",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandREST"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandREST",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandrest"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandScope": {
+  "abstract" : [
+    {
+      "text" : "The registration scope of a Discord application command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandScope"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandScope",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandScope"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandScope",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandscope"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError": {
+  "abstract" : [
+    {
+      "text" : "A command request rejected locally before contacting Discord.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandValidationError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordApplicationCommandValidationError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/commandTooLarge": {
+  "abstract" : [
+    {
+      "text" : "The known text contribution of a slash command exceeds 8,000 characters.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "commandTooLarge"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/commandTooLarge",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.commandTooLarge",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/commandtoolarge"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/duplicateCommand": {
+  "abstract" : [
+    {
+      "text" : "A bulk overwrite contains the same canonical name and type more than once.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicateCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/duplicateCommand",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.duplicateCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/duplicatecommand"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/duplicateLocalizedOptionName": {
+  "abstract" : [
+    {
+      "text" : "A localized option name conflicts with another option’s default or same-locale name.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicateLocalizedOptionName"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/duplicateLocalizedOptionName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.duplicateLocalizedOptionName",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/duplicatelocalizedoptionname"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/duplicateOptionName": {
+  "abstract" : [
+    {
+      "text" : "Two sibling options have the same canonical name.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicateOptionName"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/duplicateOptionName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.duplicateOptionName",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/duplicateoptionname"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/emptyBranch": {
+  "abstract" : [
+    {
+      "text" : "A branch list or a subcommand group has no children.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "emptyBranch"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/emptyBranch",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.emptyBranch",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/emptybranch"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidAttachmentFilters": {
+  "abstract" : [
+    {
+      "text" : "An attachment option has more than ten filters or an extension is not dot-prefixed and nonempty.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidAttachmentFilters"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidAttachmentFilters",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidAttachmentFilters",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invalidattachmentfilters"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidDescription": {
+  "abstract" : [
+    {
+      "text" : "A base or localized description is not 1 to 100 characters.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidDescription"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidDescription",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidDescription",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invaliddescription"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidLocale(_:)": {
+  "abstract" : [
+    {
+      "text" : "The localization key is not a documented Discord locale.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidLocale"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidLocale(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidLocale(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invalidlocale(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidName": {
+  "abstract" : [
+    {
+      "text" : "A base or localized name violates the applicable command, option, or choice rules.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidName"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidName",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invalidname"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidNumericRange": {
+  "abstract" : [
+    {
+      "text" : "An integer or number bound or choice is outside the documented range, or the bounds are reversed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidNumericRange"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidNumericRange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidNumericRange",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invalidnumericrange"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidStringChoice": {
+  "abstract" : [
+    {
+      "text" : "A supplied string choice value exceeds 100 characters.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidStringChoice"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidStringChoice",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidStringChoice",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invalidstringchoice"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/invalidStringLength": {
+  "abstract" : [
+    {
+      "text" : "String length constraints are out of range or reversed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidStringLength"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/invalidStringLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.invalidStringLength",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/invalidstringlength"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/privateChannelRequiresUserInstall": {
+  "abstract" : [
+    {
+      "text" : "Private channel use was requested with explicit installation types that exclude user install.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "privateChannelRequiresUserInstall"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/privateChannelRequiresUserInstall",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.privateChannelRequiresUserInstall",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/privatechannelrequiresuserinstall"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/requiredOptionAfterOptional": {
+  "abstract" : [
+    {
+      "text" : "A required argument follows an optional argument.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "requiredOptionAfterOptional"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/requiredOptionAfterOptional",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.requiredOptionAfterOptional",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/requiredoptionafteroptional"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/tooManyChoices": {
+  "abstract" : [
+    {
+      "text" : "An option has more than 25 choices.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tooManyChoices"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/tooManyChoices",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.tooManyChoices",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/toomanychoices"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/tooManyCommands": {
+  "abstract" : [
+    {
+      "text" : "A bulk overwrite exceeds Discord’s per-scope count for a supported type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tooManyCommands"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/tooManyCommands",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.tooManyCommands",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/toomanycommands"
+},
+"doc://Silicord/documentation/Silicord/DiscordApplicationCommandValidationError/tooManyOptions": {
+  "abstract" : [
+    {
+      "text" : "A sibling option list exceeds Discord’s limit of 25 entries.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tooManyOptions"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordApplicationCommandValidationError\/tooManyOptions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordApplicationCommandValidationError.tooManyOptions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordapplicationcommandvalidationerror\/toomanyoptions"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandArgument": {
+  "abstract" : [
+    {
+      "text" : "A leaf argument with settings specific to its Discord option type.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArgument"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandArgument",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandArgument"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandArgument",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandargument"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

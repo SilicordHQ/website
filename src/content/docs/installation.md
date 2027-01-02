@@ -1,9 +1,9 @@
 ---
 title: Installation
-description: Set up a SwiftPM executable that depends on Silicord v0.4.0.
+description: Set up a SwiftPM executable that depends on Silicord v0.5.0.
 ---
 
-Silicord [v0.4.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.4.0) requires an Apple Silicon Mac (arm64), macOS 26.6 or later, and an Xcode toolchain with Swift 6.4 or later. Use a native arm64 shell, not an Intel toolchain running under Rosetta.
+Silicord [v0.5.0](https://github.com/SilicordHQ/silicord/releases/tag/v0.5.0) requires an Apple Silicon Mac (arm64), macOS 26.6 or later, and an Xcode toolchain with Swift 6.4 or later. Use a native arm64 shell, not an Intel toolchain running under Rosetta.
 
 ```sh
 uname -m
@@ -26,7 +26,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/SilicordHQ/silicord.git",
-            exact: "0.4.0"
+            exact: "0.5.0"
         )
     ],
     targets: [
@@ -44,3 +44,4 @@ Use the [read-only REST example](/guides/rest/#read-only-example) as an entry po
 
 - [Set up a Discord test application](/bot-setup/) before calling the API.
 - [Run the tagged examples](/guides/examples/) to try a bot without creating your own Swift package. Those executables belong to the framework checkout, not your consumer package.
+- [Send and edit rich messages](/guides/rich-messages/) in your package once you can connect to the test application.

@@ -1,0 +1,1162 @@
+{
+  "abstract" : [
+    {
+      "text" : "Source and caller information common to supported command interactions.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord26DiscordInteractionMetadataV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionMetadata"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordInteractionMetadata"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordInteractionObservation.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Interactions\/DiscordInteractionObservation.swift#L38"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DiscordInteractionMetadata"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordInteractionMetadata"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Interaction-observations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/InteractionID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionObservation",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionInstallationOwners",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionSummary",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInvokedCommand",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSlashCommandInvocation",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordUserCommandInvocation",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCommandInvocation",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteInvocation",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResolvedData"
+      ],
+      "title" : "Interaction observations"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/applicationID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/applicationPermissions",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/attachmentSizeLimit",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/authorizingInstallationOwners",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/caller",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/channel",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/channelID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/context",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/contextType",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/guildID",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/guildLocale",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/id",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/locale",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/member"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordinteractionmetadata"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordAutocompleteInvocation": {
+  "abstract" : [
+    {
+      "text" : "A slash command autocomplete request. Required arguments may not have been entered yet.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteInvocation"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAutocompleteInvocation",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAutocompleteInvocation"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAutocompleteInvocation",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordautocompleteinvocation"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionInstallationOwners": {
+  "abstract" : [
+    {
+      "text" : "The owners of installations that authorized a particular interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionInstallationOwners"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionInstallationOwners",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionInstallationOwners"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionInstallationOwners",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractioninstallationowners"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata": {
+  "abstract" : [
+    {
+      "text" : "Source and caller information common to supported command interactions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionMetadata"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionMetadata"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionMetadata",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/applicationID": {
+  "abstract" : [
+    {
+      "text" : "The application that received the interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13ApplicationIDa",
+      "text" : "ApplicationID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/applicationID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/applicationid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/applicationPermissions": {
+  "abstract" : [
+    {
+      "text" : "The application’s permissions at the invocation location, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applicationPermissions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordPermissionBitsV",
+      "text" : "DiscordPermissionBits"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/applicationPermissions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applicationPermissions",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/applicationpermissions"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/attachmentSizeLimit": {
+  "abstract" : [
+    {
+      "text" : "The attachment limit in bytes at the invocation location, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "attachmentSizeLimit"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/attachmentSizeLimit",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "attachmentSizeLimit",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/attachmentsizelimit"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/authorizingInstallationOwners": {
+  "abstract" : [
+    {
+      "text" : "The installation owners that authorized this interaction, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "authorizingInstallationOwners"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord36DiscordInteractionInstallationOwnersV",
+      "text" : "DiscordInteractionInstallationOwners"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/authorizingInstallationOwners",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "authorizingInstallationOwners",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/authorizinginstallationowners"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/caller": {
+  "abstract" : [
+    {
+      "text" : "The user who invoked the interaction, not necessarily the authorizing installation owner.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "caller"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord11DiscordUserV",
+      "text" : "DiscordUser"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/caller",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "caller",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/caller"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/channel": {
+  "abstract" : [
+    {
+      "text" : "The partial invocation channel, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channel"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord25DiscordInteractionChannelV",
+      "text" : "DiscordInteractionChannel"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/channel",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "channel",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/channel"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/channelID": {
+  "abstract" : [
+    {
+      "text" : "The invocation channel ID, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "channelID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord9ChannelIDa",
+      "text" : "ChannelID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/channelID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "channelID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/channelid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/context": {
+  "abstract" : [
+    {
+      "text" : "The invocation context, when supplied and recognized.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "context"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord21DiscordCommandContextO",
+      "text" : "DiscordCommandContext"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/context",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "context",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/context"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/contextType": {
+  "abstract" : [
+    {
+      "text" : "The original numeric invocation context, including unrecognized codes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contextType"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/contextType",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contextType",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/contexttype"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/guildID": {
+  "abstract" : [
+    {
+      "text" : "The guild where the interaction occurred, not the command’s registration guild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord7GuildIDa",
+      "text" : "GuildID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/guildID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/guildid"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/guildLocale": {
+  "abstract" : [
+    {
+      "text" : "The invocation guild’s preferred locale, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "guildLocale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/guildLocale",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "guildLocale",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/guildlocale"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/id": {
+  "abstract" : [
+    {
+      "text" : "The interaction’s identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord13InteractionIDa",
+      "text" : "InteractionID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/id",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "id",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/id"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/locale": {
+  "abstract" : [
+    {
+      "text" : "The caller’s selected Discord locale, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "locale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/locale",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "locale",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/locale"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionMetadata/member": {
+  "abstract" : [
+    {
+      "text" : "The caller’s guild member information and effective permissions, when supplied.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "member"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8Silicord24DiscordInteractionMemberV",
+      "text" : "DiscordInteractionMember"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionMetadata\/member",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "member",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionmetadata\/member"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionObservation": {
+  "abstract" : [
+    {
+      "text" : "A token-free observation of an INTERACTION_CREATE dispatch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionObservation"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionObservation",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionObservation"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionObservation",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionobservation"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionOption": {
+  "abstract" : [
+    {
+      "text" : "An argument or selected branch sent with a command or autocomplete interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionOption"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionOption",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionOption"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionOption",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionoption"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionResolvedData": {
+  "abstract" : [
+    {
+      "text" : "Resources Discord included with a command. Nil maps were omitted; missing entries stay unresolved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResolvedData"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionResolvedData",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionResolvedData"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionResolvedData",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionresolveddata"
+},
+"doc://Silicord/documentation/Silicord/DiscordInteractionSummary": {
+  "abstract" : [
+    {
+      "text" : "Safe identifiers and numeric discriminators from an unsupported or malformed interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionSummary"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInteractionSummary",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInteractionSummary"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInteractionSummary",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinteractionsummary"
+},
+"doc://Silicord/documentation/Silicord/DiscordInvokedCommand": {
+  "abstract" : [
+    {
+      "text" : "The invoked command’s registration identity, separate from where it was invoked.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInvokedCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordInvokedCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordInvokedCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordInvokedCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordinvokedcommand"
+},
+"doc://Silicord/documentation/Silicord/DiscordMessageCommandInvocation": {
+  "abstract" : [
+    {
+      "text" : "A message context menu invocation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCommandInvocation"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordMessageCommandInvocation",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordMessageCommandInvocation"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordMessageCommandInvocation",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordmessagecommandinvocation"
+},
+"doc://Silicord/documentation/Silicord/DiscordSlashCommandInvocation": {
+  "abstract" : [
+    {
+      "text" : "A submitted slash command.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSlashCommandInvocation"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordSlashCommandInvocation",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordSlashCommandInvocation"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordSlashCommandInvocation",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordslashcommandinvocation"
+},
+"doc://Silicord/documentation/Silicord/DiscordUserCommandInvocation": {
+  "abstract" : [
+    {
+      "text" : "A user context menu invocation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordUserCommandInvocation"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordUserCommandInvocation",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordUserCommandInvocation"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordUserCommandInvocation",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordusercommandinvocation"
+},
+"doc://Silicord/documentation/Silicord/InteractionID": {
+  "abstract" : [
+    {
+      "text" : "A Discord interaction identifier.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InteractionID"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/InteractionID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InteractionID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InteractionID",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/interactionid"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

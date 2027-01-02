@@ -1,0 +1,323 @@
+{
+  "abstract" : [
+    {
+      "text" : "A filename filter for an attachment argument. Filters do not inspect file contents.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord23DiscordAttachmentFilterO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordAttachmentFilter"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordAttachmentFilter"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordApplicationCommandDefinition.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Commands\/DiscordApplicationCommandDefinition.swift#L138"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordAttachmentFilter"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordAttachmentFilter"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/audio",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/fileExtension(_:)",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/image",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/video"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordattachmentfilter"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordAttachmentFilter": {
+  "abstract" : [
+    {
+      "text" : "A filename filter for an attachment argument. Filters do not inspect file contents.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAttachmentFilter"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordAttachmentFilter"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordAttachmentFilter",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordattachmentfilter"
+},
+"doc://Silicord/documentation/Silicord/DiscordAttachmentFilter/audio": {
+  "abstract" : [
+    {
+      "text" : "Discord’s audio extension group.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "audio"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/audio",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAttachmentFilter.audio",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordattachmentfilter\/audio"
+},
+"doc://Silicord/documentation/Silicord/DiscordAttachmentFilter/fileExtension(_:)": {
+  "abstract" : [
+    {
+      "text" : "A nonempty, dot-prefixed filename extension, such as ",
+      "type" : "text"
+    },
+    {
+      "code" : "\".pdf\"",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fileExtension"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/fileExtension(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAttachmentFilter.fileExtension(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordattachmentfilter\/fileextension(_:)"
+},
+"doc://Silicord/documentation/Silicord/DiscordAttachmentFilter/image": {
+  "abstract" : [
+    {
+      "text" : "Discord’s image extension group.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "image"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/image",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAttachmentFilter.image",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordattachmentfilter\/image"
+},
+"doc://Silicord/documentation/Silicord/DiscordAttachmentFilter/video": {
+  "abstract" : [
+    {
+      "text" : "Discord’s video extension group.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "video"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordAttachmentFilter\/video",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordAttachmentFilter.video",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordattachmentfilter\/video"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

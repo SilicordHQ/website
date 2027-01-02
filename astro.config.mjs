@@ -47,6 +47,7 @@ export default defineConfig({
           label: 'Guides',
           items: [
             { slug: 'guides/rest' },
+            { slug: 'guides/rich-messages' },
             { slug: 'guides/guild-resources' },
             { slug: 'guides/gateway' },
             { slug: 'guides/interactions' },

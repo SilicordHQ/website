@@ -74,13 +74,14 @@ test('the version root and direct public symbol URLs work from static files', as
 });
 
 test('the latest DocC supports direct resource deep links and refresh', async ({ page, request }) => {
-  const root = '/reference/v0.4.0';
+  const root = '/reference/v0.5.0';
   const module = `${root}/documentation/silicord`;
-  const pin = '51109908a048833a21a028fd79ecbb7cf58205e4';
+  const pin = 'f6c095426d717f9044f0deecb4c5dbc91ccc6904';
 
   await page.goto('/reference/');
   const versions = page.getByRole('main').locator('table a[href$="/documentation/silicord/"]');
-  await expect(versions).toHaveCount(2);
+  await expect(versions).toHaveCount(3);
+  await expect(versions.nth(1)).toHaveAttribute('href', '/reference/v0.4.0/documentation/silicord/');
   await expect(versions.first()).toHaveAttribute('href', `${module}/`);
   await versions.first().click();
   await expect(page.getByRole('heading', { name: 'Silicord', exact: true, level: 1 })).toBeVisible();
@@ -88,6 +89,11 @@ test('the latest DocC supports direct resource deep links and refresh', async ({
   await expect(page).toHaveURL(`${module}/`);
 
   for (const [path, name] of [
+    ['discordoutboundembed', 'DiscordOutboundEmbed'],
+    ['discordmessagecreate', 'DiscordMessageCreate'],
+    ['discordembed', 'DiscordEmbed'],
+    ['discordattachment', 'DiscordAttachment'],
+    ['discordcommandresponder/replywithmessage(_:visibility:)', 'replyWithMessage(_:visibility:)'],
     ['discordguild', 'DiscordGuild'],
     ['discordguildmember', 'DiscordGuildMember'],
     ['discordrole', 'DiscordRole'],

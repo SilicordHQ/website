@@ -13,7 +13,7 @@ description: Understand client responsibilities, identifier types, connection ow
 
 Silicord represents Discord's [Snowflake IDs](https://docs.discord.com/developers/reference#snowflakes) as typed values. A `ChannelID` and a `GuildID` may both start as decimal strings, but Swift prevents passing one where the other is required. Parse configuration with the appropriate failable initializer, such as `ChannelID(string)`; parsing does not verify that a resource exists or that the bot can access it. An `ApplicationID` identifies an app, whereas the bot account's ID is a `UserID`.
 
-Typed resources reflect the data Discord supplied. For example, a `DiscordMessage` fetched over REST is not interchangeable with a `DiscordGatewayMessageUpdate`. In an update, omitted, null, and empty fields may mean different things. [Handle partial payloads](/guides/gateway/#partial-and-unknown-payloads) before updating a cache.
+Typed resources reflect the data Discord supplied. A `DiscordMessage` fetched over REST can contain typed embeds, attachment metadata, and flags, but is not interchangeable with a `DiscordGatewayMessageUpdate`. In an update, omitted, null, and empty fields may mean different things. [Handle partial payloads](/guides/gateway/#partial-and-unknown-payloads) before updating a cache. For writes, use the separate [rich message request types](/guides/rich-messages/).
 
 ## Choose one Gateway owner
 

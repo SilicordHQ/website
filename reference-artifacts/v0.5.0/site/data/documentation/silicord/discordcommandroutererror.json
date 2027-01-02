@@ -1,0 +1,378 @@
+{
+  "abstract" : [
+    {
+      "text" : "A router definition or registration mismatch found before routing.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/Silicord\/documentation\/Silicord"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8Silicord25DiscordCommandRouterErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DiscordCommandRouterError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "Silicord"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DiscordCommandRouterError"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "DiscordCommandRouter.swift",
+      "url" : "https:\/\/github.com\/SilicordHQ\/silicord\/blob\/f6c095426d717f9044f0deecb4c5dbc91ccc6904\/Sources\/Silicord\/Commands\/DiscordCommandRouter.swift#L112"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "DiscordCommandRouterError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DiscordCommandRouterError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/Silicord\/SQ",
+        "doc:\/\/Silicord\/s5ErrorP",
+        "doc:\/\/Silicord\/SH",
+        "doc:\/\/Silicord\/s8SendableP",
+        "doc:\/\/Silicord\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/duplicateDefinition",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/duplicateRegistration",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/invalidAutocompleteOption",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/invalidRegistration",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/invalidSlashPath",
+        "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/wrongHandlerKind"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/silicord\/discordcommandroutererror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://Silicord/SH": {
+  "identifier" : "doc:\/\/Silicord\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/SQ": {
+  "identifier" : "doc:\/\/Silicord\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://Silicord/documentation/Silicord": {
+  "abstract" : [
+    {
+      "text" : "Build Discord bots on Apple Silicon using a shared REST client and a Gateway connection.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "Silicord",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError": {
+  "abstract" : [
+    {
+      "text" : "A router definition or registration mismatch found before routing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRouterError"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DiscordCommandRouterError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError/duplicateDefinition": {
+  "abstract" : [
+    {
+      "text" : "Two definitions used the same canonical name and command kind.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicateDefinition"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/duplicateDefinition",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError.duplicateDefinition",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror\/duplicatedefinition"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError/duplicateRegistration": {
+  "abstract" : [
+    {
+      "text" : "A command ID or a canonical command in a registration scope was bound more than once.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "duplicateRegistration"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/duplicateRegistration",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError.duplicateRegistration",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror\/duplicateregistration"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError/invalidAutocompleteOption": {
+  "abstract" : [
+    {
+      "text" : "An autocomplete handler did not refer to an autocomplete-enabled argument.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidAutocompleteOption"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/invalidAutocompleteOption",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError.invalidAutocompleteOption",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror\/invalidautocompleteoption"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError/invalidRegistration": {
+  "abstract" : [
+    {
+      "text" : "A registration did not correspond to this router’s application and definitions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidRegistration"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/invalidRegistration",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError.invalidRegistration",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror\/invalidregistration"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError/invalidSlashPath": {
+  "abstract" : [
+    {
+      "text" : "A slash path was missing, duplicated, or not invocable in the definition.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidSlashPath"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/invalidSlashPath",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError.invalidSlashPath",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror\/invalidslashpath"
+},
+"doc://Silicord/documentation/Silicord/DiscordCommandRouterError/wrongHandlerKind": {
+  "abstract" : [
+    {
+      "text" : "The supplied handler kind did not match the command definition.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "wrongHandlerKind"
+    }
+  ],
+  "identifier" : "doc:\/\/Silicord\/documentation\/Silicord\/DiscordCommandRouterError\/wrongHandlerKind",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "DiscordCommandRouterError.wrongHandlerKind",
+  "type" : "topic",
+  "url" : "\/documentation\/silicord\/discordcommandroutererror\/wronghandlerkind"
+},
+"doc://Silicord/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/Silicord\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s5ErrorP": {
+  "identifier" : "doc:\/\/Silicord\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://Silicord/s8SendableP": {
+  "identifier" : "doc:\/\/Silicord\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

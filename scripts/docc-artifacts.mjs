@@ -7,7 +7,7 @@ export const artifacts = new URL('../reference-artifacts/', import.meta.url);
 export const frameworkRepository = 'https://github.com/SilicordHQ/silicord';
 const historicalRepository = 'https://github.com/itssuross/silicord';
 const historicalVersions = new Set(['v0.3.0', 'v0.4.0']);
-const stableRelease = 'v0.4.0';
+const stableRelease = 'v0.5.0';
 export const releasePattern = /^v\d+\.\d+\.\d+$/;
 export const commitPattern = /^[0-9a-f]{40}$/;
 
@@ -102,6 +102,7 @@ Silicord covers a subset of Discord v10 REST and Gateway APIs. Gateway is unshar
 ## Guides
 
 - [REST](/guides/rest/) and [guild resources and threads](/guides/guild-resources/).
+- [Rich messages](/guides/rich-messages/): embeds, edits, and interaction replies.
 - [Gateway](/guides/gateway/): intents, lifecycle, and typed payloads.
 - [Commands and interactions](/guides/interactions/) and [responses](/guides/interaction-responses/).
 - [Architecture](/architecture/) and [release history](/project/releases/).

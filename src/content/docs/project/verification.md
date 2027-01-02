@@ -5,6 +5,21 @@ sidebar:
   order: 2
 ---
 
+## v0.5.0 release evidence
+
+The [qualification record](https://github.com/SilicordHQ/silicord/blob/v0.5.0/Docs/ReleaseVerification.md#v050-qualification-missions-036-and-037) covers 301 offline tests in each of debug, release, AddressSanitizer and ThreadSanitizer. A dedicated Discord guild verified rich messages, ephemeral replies, embed-only deferred completion, distinct follow-ups and cleanup. The host ran macOS 27.3.1 and Swift 6.4.4. The macOS 26.6 target was checked at build time only.
+
+Median decode times on the same Apple M4, in microseconds per message:
+
+| Fixture | v0.4.0 | v0.5.0 candidate | Change |
+| --- | ---: | ---: | ---: |
+| Plain REST model | 4.493 | 5.033 | +12.0% |
+| Plain Gateway | 6.956 | 7.620 | +9.5% |
+| Rich REST model | 5.866 | 15.900 | +171.1% |
+| Rich Gateway | 8.475 | 18.611 | +119.6% |
+
+The plain input included zero flags and empty arrays. The rich input included an embed and attachment that v0.4.0 skipped. With a large embed and an attachment, the median increase in resident memory while filling the Gateway buffer rose from 2.13 to 4.13 MiB. The buffer holds at most 256 events, not a fixed number of bytes. These are fixture measurements, not production predictions.
+
 ## v0.4.0 release evidence
 
 The [pinned qualification and release record](https://github.com/SilicordHQ/silicord/blob/51109908a048833a21a028fd79ecbb7cf58205e4/Docs/ReleaseVerification.md#v040-qualification-mission-028) reports warnings-as-errors builds, offline correctness and sanitizer runs, and an independent consumer. Qualification ran on arm64 macOS 26.7.5, Xcode 27.3, and Swift 6.4.4. The macOS 26.6 deployment floor was checked at build time, not on a 26.6 runtime.
@@ -52,4 +67,6 @@ Global deployment, induced network failure or rate limiting, and a macOS 26.6 ru
 
 ## Website examples
 
-The Swift examples on this site were compiled in an independent SwiftPM consumer using Swift 6.4.4 on arm64 macOS 26.7.5. The consumer resolved the published v0.3.0 tag to `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3` and targeted macOS 26.6. Both tagged bot executables also built during WEB-003. These checks did not run the examples against Discord or test a macOS 26.6 runtime.
+The v0.5.0 [installation manifest](/installation/) and Swift examples compiled together in a fresh SwiftPM consumer pinned to the published tag, in debug and release with warnings as errors. Compilation did not run the examples against Discord.
+
+The original v0.3.0 Swift examples were compiled in an independent SwiftPM consumer using Swift 6.4.4 on arm64 macOS 26.7.5. The consumer resolved the published v0.3.0 tag to `ac74bcd4f06e9d5569d4e934052e25fabe6ef2d3` and targeted macOS 26.6. Both tagged bot executables also built during WEB-003. These checks did not run the examples against Discord or test a macOS 26.6 runtime.

@@ -3,13 +3,13 @@ title: Interaction responses
 description: Reply, defer, and handle autocomplete under Discord deadlines and Silicord's bounded execution model.
 ---
 
-This page assumes you have [registered commands and bound their IDs](/guides/interactions/#bind-and-run-commands). In v0.4.0, execution is Gateway-only. It supports slash, user, and message command responses and slash autocomplete, not component or modal responses.
+This page assumes you have [registered commands and bound their IDs](/guides/interactions/#bind-and-run-commands). In v0.5.0, execution is Gateway-only. It supports slash, user, and message command responses and slash autocomplete, not component or modal responses.
 
 ## Acknowledge before doing slow work
 
-Manual acknowledgment is the default. Await `reply(_:visibility:allowedMentions:)` for an immediate text response or `deferReply(visibility:)` before slow work. `.channel` is non-ephemeral and `.ephemeral` requests a response visible only to the invoking user. Discord is authoritative about actual visibility. Await the initial response before returning from the handler.
+Manual acknowledgment is the default. Await `reply(_:visibility:allowedMentions:)` for an immediate text response, `replyWithMessage(_:visibility:)` to include embeds, or `deferReply(visibility:)` before slow work. `.channel` is non-ephemeral and `.ephemeral` requests a response visible only to the invoking user. Discord is authoritative about actual visibility. Await the initial response before returning from the handler.
 
-After deferring, call `editOriginal(_:)` with nonempty text to complete the loading response **before** creating follow-ups. You can fetch or delete the original with `original()` or `deleteOriginal()`; follow-up operations are `createFollowUp`, `followUp`, `editFollowUp`, and `deleteFollowUp`. Edits do not change visibility. By default, new and edited text do not parse mentions.
+After deferring, complete the loading response **before** creating follow-ups. Call `editOriginal(_:)` with nonempty text, or use `editOriginalMessage(_:embeds:)` to supply text, embeds, or both. Fetch or delete the original with `original()` or `deleteOriginal()`. For text follow-ups, use `createFollowUp` and `editFollowUp`; for embeds, use `createFollowUpMessage` and `editFollowUpMessage`. Use `followUp` and `deleteFollowUp` with either kind. Edits preserve visibility, and new and edited messages disable mention parsing by default. See the [rich interaction example](/guides/rich-messages/#reply-to-an-interaction).
 
 If a handler should always defer, set the route's acknowledgment policy instead of calling `deferReply` inside it. Silicord reserves a worker and requires a confirmed defer before running the handler. This function returns a route to add to a `DiscordCommandRouter`. Register and bind it as in the [routing example](/guides/interactions/#bind-and-run-commands). The sleep stands in for cancellable work.
 
